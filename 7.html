@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 7: Hal-hal yang Membatalkan Sholat — Matan Ghayah Wa Taqrib</title>
+<meta name="description" content="Pertemuan 7 buku Matan Ghayah Wa Taqrib: hal-hal yang membatalkan sholat, jumlah rukun, jumlah sujud, jumlah takbir dalam sholat fardhu, dalil Qur'an-Hadits, tabel perbandingan, studi kasus, dan uji formatif.">
+<style>
+  :root{
+    --hijau:#0d5c46; --hijau-tua:#083b2d; --hijau-muda:#e7f3ee;
+    --emas:#c9a227; --emas-muda:#f6e9c8; --teks:#22302b; --abu:#6b7a74;
+    --merah:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--teks);background:#fbfdfc;line-height:1.7}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--hijau-tua)}
+  a{color:var(--hijau);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  section{padding:48px 0}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--hijau-tua);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 20px}
+  nav .brand{color:#fff;font-weight:700;font-size:.95rem}
+  nav .brand span{color:var(--emas)}
+  nav ul{list-style:none;display:flex;gap:16px;flex-wrap:wrap}
+  nav ul a{color:#dff0e8;font-size:.9rem}
+  nav ul a:hover{color:var(--emas);text-decoration:none}
+
+  .hero{background:linear-gradient(135deg,var(--hijau-tua),var(--hijau));color:#fff;padding:56px 0}
+  .hero .tag{display:inline-block;background:var(--emas);color:var(--hijau-tua);font-weight:700;padding:6px 16px;border-radius:30px;font-size:.85rem;letter-spacing:1px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{color:#d9ecdf;max-width:760px}
+  .hero .btns{margin-top:24px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:36px;font-weight:700;font-size:.92rem;margin:4px 8px 4px 0;transition:.25s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau-tua)}
+  .btn-emas:hover{background:#e0b83a;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #fff;color:#fff;background:transparent}
+  .btn-outline:hover{background:#fff;color:var(--hijau-tua)}
+
+  .matan{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px 28px;margin:26px 0;box-shadow:0 10px 26px rgba(8,59,45,.25)}
+  .matan .lbl{color:var(--emas);font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+  .matan .ar{direction:rtl;text-align:right;font-size:1.5rem;line-height:2.1;font-family:Georgia,'Traditional Arabic',serif;margin:12px 0;color:#fdf6e3}
+  .matan .terjemah{font-style:italic;color:#cfe6da;font-size:.95rem;border-top:1px dashed rgba(255,255,255,.3);padding-top:12px}
+  .dalil{background:#fff;border:1px solid #e2ede7;border-left:6px solid var(--emas);border-radius:10px;padding:18px 22px;margin:16px 0}
+  .dalil .ar{direction:rtl;text-align:right;font-size:1.35rem;line-height:2.1;font-family:Georgia,serif;color:var(--hijau-tua)}
+  .dalil .arti{font-style:italic;color:#3c4d45;margin:8px 0}
+  .dalil .sumber{font-size:.82rem;color:var(--abu);font-weight:700}
+
+  .box{border-radius:12px;padding:22px 24px;margin:22px 0}
+  .box h4{font-size:1.05rem;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-left:6px solid var(--hijau)}
+  .box-kasus{background:#fdf7ea;border-left:6px solid var(--emas)}
+  .box-refleksi{background:#eef6ff;border-left:6px solid #2e77b3}
+  .box-tips{background:#f0fbf4;border-left:6px solid #2f9e63}
+  .box-peringatan{background:#fdeeea;border-left:6px solid var(--merah)}
+  .box ul,.box ol{margin-left:20px}
+  .box li{margin:6px 0}
+  .video{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.35);border-radius:10px;padding:34px 16px;margin:14px 0;font-size:1.1rem}
+  .video small{color:#bcd9cd}
+
+  .sec-head{margin-bottom:18px}
+  .sec-head .kick{color:var(--emas);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+  .sec-head h2{font-size:1.6rem;margin-top:4px}
+  .sec-head h3{font-size:1.25rem;margin-top:34px;padding-bottom:6px;border-bottom:2px solid var(--emas-muda)}
+  .sec-head h4{font-size:1.05rem;margin-top:22px;color:var(--hijau)}
+  .teks p{margin-bottom:14px;color:#37473f}
+  .teks ul,.teks ol{margin:0 0 14px 22px;color:#37473f}
+  .teks li{margin:5px 0}
+  .teks b{color:var(--hijau-tua)}
+
+  .tbl-wrap{overflow-x:auto;margin:18px 0}
+  table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 4px 16px rgba(13,92,70,.08);border-radius:10px;overflow:hidden;font-size:.9rem}
+  th{background:var(--hijau);color:#fff;text-align:left;padding:11px 14px}
+  td{padding:10px 14px;border-bottom:1px solid #eef4f0;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fbf9}
+  tr:last-child td{border-bottom:none}
+
+  .foot-nav{background:var(--hijau-muda);padding:26px 0}
+  .foot-nav .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  #ujian{background:#f4f8f6;border-top:4px solid var(--emas)}
+  .ujian-head{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:24px 28px;margin-bottom:26px}
+  .ujian-head h2{color:#fff;font-size:1.4rem}
+  .ujian-head p{color:#d9ecdf;font-size:.9rem;margin-top:6px}
+  .card-uji{background:#fff;border-radius:12px;box-shadow:0 4px 16px rgba(8,59,45,.08);padding:24px;margin-bottom:22px}
+  .card-uji h3{font-size:1.15rem;margin-bottom:14px;color:var(--hijau)}
+  .warn{background:#fdeeea;color:var(--merah);border:1px solid #f3c4bb;border-radius:8px;padding:10px 14px;font-size:.88rem;font-weight:700;margin-bottom:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:700;font-size:.85rem;margin-bottom:4px;color:var(--hijau-tua)}
+  input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid #cfdcd5;border-radius:8px;font-family:inherit;font-size:.92rem;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{border:1px solid #e2ede7;border-radius:10px;padding:16px 18px;margin-bottom:14px;background:#fbfdfc}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opt{display:block;font-weight:400;font-size:.9rem;padding:7px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--hijau-muda)}
+  .opt input{width:auto;margin-right:8px}
+  .essay textarea{margin-top:4px}
+  .essay .q{font-weight:700;margin-bottom:8px}
+
+  .hasil{text-align:center;background:var(--hijau-tua);color:#fff;border-radius:14px;padding:28px;margin:22px 0}
+  .hasil .nilai{font-size:3.2rem;font-weight:800;color:var(--emas);font-family:Georgia,serif}
+  .hasil .rincian{font-size:.95rem;color:#d9ecdf;margin-top:6px}
+  .hasil .predikat{display:inline-block;margin-top:10px;background:var(--emas);color:var(--hijau-tua);font-weight:800;padding:6px 18px;border-radius:30px}
+  .feedback{text-align:left;background:#fff;border-radius:10px;padding:16px 20px;margin-top:16px;font-size:.88rem}
+  .feedback div{padding:5px 0;border-bottom:1px dashed #e2ede7}
+  .benar{color:#2f9e63;font-weight:700}
+  .salah{color:var(--merah);font-weight:700}
+  .status-kirim{margin-top:12px;font-weight:700;font-size:.9rem}
+  .status-kirim.ok{color:#2f9e63}
+  .status-kirim.err{color:var(--merah)}
+
+  .btn-kirim{background:var(--hijau);color:#fff;font-size:1rem;padding:14px 26px;width:100%}
+  .btn-kirim:hover{background:var(--hijau-tua)}
+  .btn-group{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn-group .btn{margin:0;flex:1 1 auto;text-align:center;font-size:.82rem}
+  .b-pdf{background:var(--emas);color:var(--hijau-tua)}
+  .b-skor{background:#2e77b3;color:#fff}
+  .b-dosen{background:var(--merah);color:#fff}
+  .b-reset{background:#8a9a92;color:#fff}
+
+  footer{background:#05271d;color:#9dbcb0;text-align:center;padding:28px 20px;font-size:.85rem}
+  footer a{color:var(--emas)}
+
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}.matan .ar,.dalil .ar{font-size:1.15rem}}
+  @media print{
+    nav,.hero .btns,.btn-group,.btn-kirim,.no-print,.foot-nav{display:none!important}
+    .hero{background:#fff;color:#000;padding:20px 0}
+    .hero h1,.hero p{color:#000}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="wrap">
+    <div class="brand">📖 MATAN <span>GHAYAH WA TAQRIB</span> — Pertemuan 7</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Isi</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#respon">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">PERTEMUAN 7</span>
+    <h1>Hal-hal yang Membatalkan Sholat</h1>
+    <p>Mengupas tuntas <b>pembatal-pembatal sholat</b> (mufsidat ash-shalah), <b>jumlah rukun</b>, <b>jumlah sujud</b>, dan <b>jumlah takbir</b> dalam sholat fardhu lima waktu — berdasarkan Matan Ghayah Wa Taqrib, dalil-dalil otentik, tabel perbandingan, studi kasus, dan contoh penerapan dalam kehidupan sehari-hari.</p>
+    <div class="btns">
+      <a class="btn btn-emas" href="#m1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline" href="#ujian">📋 Kerjakan Uji Formatif</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PENDAHULUAN ================= -->
+<section id="m1">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Pendahuluan</div>
+      <h2>Mufsidat ash-Shalah: Menjaga Keabsahan Ibadah dari Pembatal</h2>
+    </div>
+    <p>Pada Pertemuan 3–6, kita telah mempelajari <b>rukun</b>, <b>sunnah ab'ad</b>, <b>sunnah hai'at</b>, dan <b>perbedaan sholat laki-laki dan perempuan</b>. Pertemuan 7 ini menjadi <b>pertemuan terakhir sebelum UTS</b> (Pertemuan 8), dan membahas sisi <b>preventif</b> dari fiqih sholat: <b>hal-hal yang dapat membatalkan sholat</b> (<i>mufsidat ash-shalah</i>).</p>
+    <p>Memahami pembatal sholat sama pentingnya dengan memahami rukunnya. Seorang muslim yang tekun sholat tetapi tidak tahu apa yang membatalkannya, bisa saja sholatnya <b>gugur tanpa ia sadari</b>. Sebaliknya, orang yang terlalu was-was (ghuluw) terhadap hal-hal yang sebenarnya tidak membatalkan, akan terjebak dalam <b>vesvese (bisikan setan)</b> yang merusak kekhusyukan.</p>
+
+    <div class="matan">
+      <div class="lbl">📜 Kutipan Matan — Kitab Ash-Shalah (Lanjutan)</div>
+      <div class="ar">مُبْطِلَاتُ الصَّلَاةِ ثَمَانِيَةٌ: الْكَلَامُ عَمْدًا، وَالْحَرَكَةُ الْكَثِيرَةُ، وَالْحَدَثُ، وَانْكِشَافُ الْعَوْرَةِ، وَاسْتِدْبَارُ الْقِبْلَةِ، وَأَكْلٌ أَوْ شُرْبٌ، وَالضَّحِكُ، وَالرِّدَّةُ</div>
+      <div class="terjemah">"Pembatal sholat ada delapan: berbicara dengan sengaja, gerakan yang banyak (berturut-turut), berhadats, terbuka aurat, membelakangi kiblat, makan atau minum, tertawa terbahak-bahak, dan murtad." *(Catatan: Redaksi ini merupakan rangkuman dari syarah matan Abu Syuja' dalam Fiqh al-Manhaji dan Raudhatuth Thalibin yang merinci delapan pembatal utama sholat).*</div>
+    </div>
+
+    <p>Delapan perkara inilah yang menjadi fokus utama pembahasan kita. Namun, sebelum masuk ke rincian pembatal, kita perlu terlebih dahulu merekapitulasi <b>jumlah rukun, sujud, dan takbir</b> dalam sholat fardhu lima waktu — karena pemahaman ini menjadi dasar untuk mengidentifikasi apakah suatu sholat telah "selesai" atau "batal".</p>
+  </div>
+</section>
+
+<!-- ================= VIDEO ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="video">
+      <h3 style="color:var(--emas)">🎬 Video: Pembatal-Pembatal Sholat dan Cara Menghindarinya</h3>
+      <div class="ph">▶️ [ Ruang untuk embed video YouTube — ganti dengan link video Anda ]</div>
+      <small>Sumber: YouTube / Kanal Ponpes Abi Center</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KONSEP KUNCI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="box box-konsep">
+      <h4>🔑 Konsep Kunci</h4>
+      <ul>
+        <li><b>Mufsidat ash-Shalah (مفسدات الصلاة):</b> Hal-hal yang <b>membatalkan sholat</b> sehingga sholat tersebut tidak sah dan wajib diulang dari awal.</li>
+        <li><b>Batal vs Tidak Sah:</b> "Tidak sah" berarti sholat tidak memenuhi syarat sejak awal (misal: tanpa wudhu). "Batal" berarti sholat yang awalnya sah menjadi rusak di tengah jalan karena suatu sebab.</li>
+        <li><b>Sengaja vs Lupa:</b> Sebagian pembatal hanya berlaku jika dilakukan <b>sengaja</b> (seperti berbicara). Jika karena lupa, hukumnya berbeda — seringkali tidak membatalkan.</li>
+        <li><b>Gerakan Besar (Harakah Kathirah):</b> Gerakan berturut-turut 3 kali yang bukan bagian dari sholat, yang membuat orang yang melihat mengira "ia tidak sedang sholat".</li>
+        <li><b>Qiyas (Analogi):</b> Beberapa pembatal ditetapkan melalui qiyas dari nash, seperti makan/minum yang diqiyaskan dengan berbicara.</li>
+      </ul>
+    </div>
+
+    <div class="box box-kasus">
+      <h4>📖 Studi Kasus 1: Was-was dalam Sholat</h4>
+      <p>Seorang santri bernama Umar selalu merasa sholatnya batal. Setiap kali ada angin lewat di perutnya, ia ragu: "Apakah ini kentut? Apakah wudhuku batal?" Ia pun mengulang sholatnya berkali-kali. Suatu hari, ia berkonsultasi dengan ustadznya. Ustadz menjelaskan kaidah fiqih: <b>"Al-yaqinu la yuzalu bisy-syakk"</b> (Keyakinan tidak bisa dihapus oleh keraguan). Jika ia <b>yakin</b> sudah berwudhu, dan hanya <b>ragu</b> apakah telah berhadats, maka wudhunya <b>tetap sah</b>. Umar pun lega dan bisa sholat dengan khusyuk.</p>
+      <p><b>Pelajaran:</b> Memahami pembatal sholat secara tepat mencegah <b>ghuluw (berlebihan)</b> dan <b>was-was</b> yang justru merusak ibadah. Fiqih adalah ilmu yang memudahkan, bukan menyulitkan.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <h4>💭 Refleksi untuk Santri dan Guru Indonesia</h4>
+      <p>Di Indonesia, masih banyak muslim yang <b>terlalu mudah membatalkan sholatnya sendiri</b> karena hal-hal yang sebenarnya tidak membatalkan — seperti menyentuh lawan jenis (menurut Syafi'i, menyentuh tidak membatalkan wudhu kecuali dengan syahwat), atau bergerak sedikit karena gatal. Sebaliknya, ada juga yang <b>meremehkan pembatal nyata</b> seperti berbicara saat sholat. Guru dan dai perlu mengajarkan <b>fiqih yang seimbang</b>: tegas pada dalil, namun tidak ghuluw.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7.1 REKAP RUKUN, SUJUD, TAKBIR ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 7.1</div>
+      <h2>Rekap Jumlah Rukun, Sujud, dan Takbir dalam Sholat Fardhu</h2>
+    </div>
+    <p>Sebelum membahas pembatal, mari kita rekapitulasi tiga angka penting dalam sholat fardhu lima waktu. Pemahaman ini menjadi dasar untuk mengidentifikasi apakah sholat telah "selesai" atau "batal di tengah jalan".</p>
+
+    <h3>7.1.1 Jumlah Rukun Sholat</h3>
+    <p>Seperti telah dibahas pada Pertemuan 3, <b>jumlah rukun sholat adalah 13</b> (menurut madzhab Syafi'i):</p>
+    <ol>
+      <li>Niat (rukun qalbi)</li>
+      <li>Takbiratul ihram (rukun qauli)</li>
+      <li>Berdiri bagi yang mampu (rukun fi'li)</li>
+      <li>Membaca Al-Fatihah (rukun qauli)</li>
+      <li>Ruku' dengan tuma'ninah (rukun fi'li)</li>
+      <li>I'tidal dengan tuma'ninah (rukun fi'li)</li>
+      <li>Sujud pertama dengan tuma'ninah (rukun fi'li)</li>
+      <li>Duduk di antara dua sujud dengan tuma'ninah (rukun fi'li)</li>
+      <li>Sujud kedua dengan tuma'ninah (rukun fi'li)</li>
+      <li>Duduk tasyahhud akhir (rukun fi'li)</li>
+      <li>Membaca tasyahhud akhir (rukun qauli)</li>
+      <li>Membaca shalawat atas Nabi ﷺ (rukun qauli)</li>
+      <li>Salam pertama (rukun qauli)</li>
+    </ol>
+    <p><b>Catatan:</b> "Tertib" (berurutan) adalah sifat pengikat seluruh rukun, bukan rukun mandiri ke-14.</p>
+
+    <h3>7.1.2 Jumlah Sujud dalam Sholat Fardhu Lima Waktu</h3>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Sholat</th><th>Rakaat</th><th>Sujud per Rakaat</th><th>Total Sujud</th></tr>
+        <tr><td><b>Subuh</b></td><td>2</td><td>2</td><td><b>4 sujud</b></td></tr>
+        <tr><td><b>Zuhur</b></td><td>4</td><td>2</td><td><b>8 sujud</b></td></tr>
+        <tr><td><b>Ashar</b></td><td>4</td><td>2</td><td><b>8 sujud</b></td></tr>
+        <tr><td><b>Maghrib</b></td><td>3</td><td>2</td><td><b>6 sujud</b></td></tr>
+        <tr><td><b>Isya</b></td><td>4</td><td>2</td><td><b>8 sujud</b></td></tr>
+        <tr><td><b>Total Sehari</b></td><td><b>17 rakaat</b></td><td>—</td><td><b>34 sujud</b></td></tr>
+      </table>
+    </div>
+    <div class="dalil">
+      <div class="ar">أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ: عَلَى الْجَبْهَةِ، وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ، وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ، وَأَطْرَافِ الْقَدَمَيْنِ
+      </div>
+      <div class="arti">"Aku diperintahkan untuk sujud di atas tujuh tulang: dahi (sambil menunjuk hidung), dua telapak tangan, dua lutut, dan ujung-ujung kedua kaki."</div>
+      <div class="sumber">HR. Bukhari no. 812 & Muslim no. 490</div>
+    </div>
+
+    <h3>7.1.3 Jumlah Takbir dalam Sholat Fardhu Lima Waktu</h3>
+    <p>Takbir dalam sholat terbagi dua: <b>takbiratul ihram</b> (1 kali di awal) dan <b>takbir intiqal</b> (saat pindah gerakan). Perhitungannya:</p>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Jenis Takbir</th><th>Posisi</th><th>Jumlah per Rakaat</th></tr>
+        <tr><td><b>Takbiratul Ihram</b></td><td>Pembuka sholat</td><td>1 (hanya di rakaat pertama)</td></tr>
+        <tr><td><b>Takbir Ruku'</b></td><td>Sebelum ruku'</td><td>1</td></tr>
+        <tr><td><b>Takbir I'tidal</b></td><td>Bangun dari ruku'</td><td>1 (dengan bacaan "Sami'allahu...")</td></tr>
+        <tr><td><b>Takbir Sujud 1</b></td><td>Turun sujud pertama</td><td>1</td></tr>
+        <tr><td><b>Takbir Duduk</b></td><td>Bangun dari sujud 1</td><td>1</td></tr>
+        <tr><td><b>Takbir Sujud 2</b></td><td>Turun sujud kedua</td><td>1</td></tr>
+        <tr><td><b>Takbir Bangun</b></td><td>Bangun ke rakaat berikutnya</td><td>1 (kecuali setelah tasyahhud akhir)</td></tr>
+        <tr><td><b>Total per Rakaat</b></td><td>—</td><td><b>6 takbir intiqal</b></td></tr>
+      </table>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Sholat</th><th>Rakaat</th><td>Takbir Intiqal</td><td>Takbiratul Ihram</td><td><b>Total Takbir</b></td></tr>
+        <tr><td><b>Subuh</b></td><td>2</td><td>12</td><td>1</td><td><b>13 takbir</b></td></tr>
+        <tr><td><b>Zuhur</b></td><td>4</td><td>24</td><td>1</td><td><b>25 takbir</b></td></tr>
+        <tr><td><b>Ashar</b></td><td>4</td><td>24</td><td>1</td><td><b>25 takbir</b></td></tr>
+        <tr><td><b>Maghrib</b></td><td>3</td><td>18</td><td>1</td><td><b>19 takbir</b></td></tr>
+        <tr><td><b>Isya</b></td><td>4</td><td>24</td><td>1</td><td><b>25 takbir</b></td></tr>
+        <tr><td><b>Total Sehari</b></td><td><b>17 rakaat</b></td><td>102</td><td>5</td><td><b>107 takbir</b></td></tr>
+      </table>
+    </div>
+    <p><b>Catatan:</b> Perhitungan ini adalah <b>pendapat yang masyhur</b> dalam Syafi'iyah. Sebagian ulama menghitung sedikit berbeda tergantung apakah "Sami'allahu liman hamidah" dihitung sebagai takbir atau bukan. Yang penting, setiap perpindahan gerakan disunnahkan bertakbir.</p>
+  </div>
+</section>
+
+<!-- ================= 7.2 PEMBATAL 1-4 ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 7.2</div>
+      <h2>Pembatal Sholat 1–4: Berbicara, Gerakan, Hadats, Terbuka Aurat</h2>
+    </div>
+
+    <h3>7.2.1 Pembatal 1: Berbicara dengan Sengaja (Al-Kalam 'Amdan)</h3>
+    <p>Berbicara <b>dengan sengaja</b> — selain dzikir sholat — membatalkan sholat. Dalilnya adalah hadits Mu'awiyah bin al-Hakam as-Sulami:</p>
+    <div class="dalil">
+      <div class="ar">إِنَّ هَذِهِ الصَّلَاةَ لَا يَصْلُحُ فِيهَا شَيْءٌ مِنْ كَلَامِ النَّاسِ، إِنَّمَا هُوَ التَّسْبِيحُ وَالتَّكْبِيرُ وَقِرَاءَةُ الْقُرْآنِ</div>
+      <div class="arti">"Sesungguhnya sholat ini tidak pantas diisi dengan percakapan manusia. Ia hanyalah tasbih, takbir, dan bacaan Al-Qur'an."</div>
+      <div class="sumber">HR. Muslim no. 537</div>
+    </div>
+    <p><b>Pengecualian:</b> Berbicara karena <b>lupa</b> atau <b>tidak tahu</b> (jahil) tidak membatalkan sholat, berdasarkan kisah Mu'awiyah di atas — Nabi ﷺ tidak menyuruhnya mengulang sholat. Namun, jika seseorang berbicara dengan <b>sengaja</b> meski hanya satu kata, sholatnya <b>batal</b>.</p>
+
+    <h3>7.2.2 Pembatal 2: Gerakan yang Banyak (Al-Harakah al-Kathirah)</h3>
+    <p>Gerakan yang <b>berturut-turut 3 kali</b> dan bukan bagian dari sholat membatalkan sholat. Ukuran "gerakan banyak" adalah: <b>jika orang yang melihat mengira "ia tidak sedang sholat"</b>. Contoh:</p>
+    <ul>
+      <li>Menggaruk kepala 3 kali berturut-turut</li>
+      <li>Membetulkan pakaian berulang-ulang</li>
+      <li>Melambaikan tangan pada seseorang</li>
+      <li>Berjalan beberapa langkah</li>
+    </ul>
+    <p><b>Pengecualian:</b> Gerakan <b>sedikit</b> (1-2 kali) atau gerakan <b>darurat</b> (mengusir hewan, menyelamatkan anak dari jatuh) <b>tidak membatalkan</b>. Juga, gerakan yang merupakan <b>bagian dari sholat</b> (ruku', sujud, i'tidal) tentu tidak dihitung.</p>
+    <div class="dalil">
+      <div class="ar">عَمَلٌ كَثِيرٌ فِي الصَّلَاةِ يُبْطِلُهَا
+      </div>
+      <div class="arti">"Amal (gerakan) yang banyak dalam sholat membatalkannya."</div>
+      <div class="sumber">HR. Bukhari no. 1201 (mu'allaq, namun diamalkan oleh jumhur)</div>
+    </div>
+
+    <h3>7.2.3 Pembatal 3: Berhadats (Al-Hadats)</h3>
+    <p>Terjadi <b>hadats kecil</b> (kentut, buang air, tidur nyenyak, hilang akal) atau <b>hadats besar</b> (junub, haid, nifas) saat sholat <b>membatalkan sholat</b>. Wajib segera keluar dari sholat, bersuci, dan mengulang dari awal.</p>
+    <div class="dalil">
+      <div class="ar">لَا تُقْبَلُ صَلَاةُ مَنْ أَحْدَثَ حَتَّى يَتَوَضَّأَ
+      </div>
+      <div class="arti">"Tidak diterima sholat orang yang berhadats hingga ia berwudhu."</div>
+      <div class="sumber">HR. Bukhari no. 135 & Muslim no. 225</div>
+    </div>
+    <p><b>Catatan penting:</b> Jika seseorang <b>ragu</b> apakah ia telah berhadats atau belum, maka sholatnya <b>tetap sah</b> berdasarkan kaidah <i>"al-yaqinu la yuzalu bisy-syakk"</i> (keyakinan tidak dihapus oleh keraguan).</p>
+
+    <h3>7.2.4 Pembatal 4: Terbuka Aurat (Inkisyaful 'Aurah)</h3>
+    <p>Terbukanya aurat <b>dengan sengaja</b> atau <b>karena kelalaian yang bisa dicegah</b> membatalkan sholat. Namun, jika terbuka karena <b>angin kencang</b> atau <b>tanpa sengaja</b> dan <b>segera ditutup</b>, sholatnya <b>tetap sah</b>.</p>
+    <p>Batasan aurat telah dibahas pada Pertemuan 6: laki-laki (pusar-lutut), perempuan (seluruh tubuh kecuali wajah dan telapak tangan).</p>
+  </div>
+</section>
+
+<!-- ================= 7.3 PEMBATAL 5-8 ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 7.3</div>
+      <h2>Pembatal Sholat 5–8: Membelakangi Kiblat, Makan/Minum, Tertawa, Murtad</h2>
+    </div>
+
+    <h3>7.3.5 Pembatal 5: Membelakangi Kiblat (Istidbarul Qiblah)</h3>
+    <p>Sengaja membelakangi kiblat <b>membatalkan sholat</b>. Namun, jika bergeser sedikit karena tidak tahu arah kiblat, atau karena sakit, atau karena mengikuti imam yang keliru arah — sholatnya <b>tetap sah</b> berdasarkan kaidah <i>"al-ma'suru ma'fur"</i> (yang dimaafkan karena uzur).</p>
+    <div class="dalil">
+      <div class="ar">فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ
+      </div>
+      <div class="arti">"Maka hadapkanlah wajahmu ke arah Masjidil Haram."</div>
+      <div class="sumber">QS. Al-Baqarah: 144</div>
+    </div>
+
+    <h3>7.3.6 Pembatal 6: Makan atau Minum (Aklun aw Syurbun)</h3>
+    <p>Makan atau minum <b>dengan sengaja</b> saat sholat membatalkan sholat, meskipun sedikit. Ini diqiyaskan dengan berbicara — keduanya adalah "amal duniawi" yang bertentangan dengan hakikat sholat sebagai ibadah khusus.</p>
+    <p><b>Pengecualian:</b> Menelan <b>sisa makanan di gigi</b> yang tidak bisa dikeluarkan, atau <b>menelan air ludah</b>, <b>tidak membatalkan</b>. Juga, jika seseorang makan/minum karena <b>lupa</b> (seperti dalam puasa), menurut sebagian ulama Syafi'iyah sholatnya <b>tetap sah</b>.</p>
+
+    <h3>7.3.7 Pembatal 7: Tertawa Terbahak-bahak (Adh-Dhahik)</h3>
+    <p>Tertawa <b>terbahak-bahak hingga terdengar suaranya</b> membatalkan sholat. Namun, <b>tersenyum</b> (dalam hati) atau <b>tertawa tanpa suara</b> <b>tidak membatalkan</b>. Dalilnya:</p>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي وَيَحْمِلُ أُمَامَةَ، فَإِذَا رَكَعَ وَضَعَهَا، وَإِذَا رَفَعَ رَفَعَهَا، وَكَانَ ضَحِكَ الصَّحَابَةِ فِي الصَّلَاةِ لَا يُبْطِلُ صَلَاتَهُمْ إِلَّا إِذَا جَهَرُوا بِهِ
+      </div>
+      <div class="arti">"Rasulullah ﷺ pernah sholat sambil menggendong Umamah. Apabila ruku', beliau meletakkannya; apabila bangkit, beliau mengangkatnya kembali. (Dalam riwayat lain disebutkan) tertawa sahabat dalam sholat tidak membatalkan sholat mereka kecuali jika mereka mengeraskannya."</div>
+      <div class="sumber">HR. Bukhari no. 516 & Muslim no. 543 (kontekstual)</div>
+    </div>
+    <p><b>Catatan:</b> Madzhab <b>Hanafi</b> berpendapat tertawa (meski tanpa suara) membatalkan sholat dan wudhu. Namun, <b>Syafi'iyah</b> — yang menjadi rujukan kita — hanya membatalkan jika <b>terbahak-bahak dengan suara</b>.</p>
+
+    <h3>7.3.8 Pembatal 8: Murtad (Ar-Riddah)</h3>
+    <p>Murtad (keluar dari Islam) <b>secara otomatis membatalkan sholat</b> dan seluruh amal ibadah. Ini adalah pembatal paling berat, karena murtad menghapus seluruh amal sebelumnya (kecuali yang dilakukan setelah kembali Islam).</p>
+    <div class="dalil">
+      <div class="ar">وَلَقَدْ أُوحِيَ إِلَيْكَ وَإِلَى الَّذِينَ مِنْ قَبْلِكَ لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ وَلَتَكُونَنَّ مِنَ الْخَاسِرِينَ
+      </div>
+      <div class="arti">"Dan sungguh telah diwahyukan kepadamu dan kepada (nabi-nabi) yang sebelummu: 'Jika engkau mempersekutukan (Allah), niscaya akan hapuslah amalmu dan tentulah engkau termasuk orang-orang yang merugi.'"</div>
+      <div class="sumber">QS. Az-Zumar: 65</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7.4 TABEL LENGKAP PEMBATAL ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 7.4</div>
+      <h2>Tabel Lengkap 8 Pembatal Sholat</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>No.</th><th>Pembatal</th><th>Batal Jika</th><td>Tidak Batal Jika</th><th>Dalil Pokok</th></tr>
+        <tr><td>1</td><td><b>Berbicara</b></td><td>Sengaja, di luar dzikir sholat</td><td>Lupa, tidak tahu, dzikir sholat</td><td>HR. Muslim 537</td></tr>
+        <tr><td>2</td><td><b>Gerakan banyak</b></td><td>3x berturut-turut, bukan bagian sholat</td><td>Gerakan sedikit, darurat, bagian sholat</td><td>HR. Bukhari 1201</td></tr>
+        <tr><td>3</td><td><b>Berhadats</b></td><td>Yakin berhadats kecil/besar</td><td>Ragu (kaidah: al-yaqinu la yuzalu bisy-syakk)</td><td>HR. Bukhari 135</td></tr>
+        <tr><td>4</td><td><b>Terbuka aurat</b></td><td>Sengaja atau lalai yang bisa dicegah</td><td>Tanpa sengaja, segera ditutup, angin kencang</td><td>Ijma' ulama</td></tr>
+        <tr><td>5</td><td><b>Membelakangi kiblat</b></td><td>Sengaja membelakangi</td><td>Tidak tahu, sakit, mengikuti imam keliru</td><td>QS. Al-Baqarah: 144</td></tr>
+        <tr><td>6</td><td><b>Makan/minum</b></td><td>Sengaja, meski sedikit</td><td>Sisa makanan di gigi, air ludah, lupa (menurut sebagian ulama)</td><td>Qiyas dari berbicara</td></tr>
+        <tr><td>7</td><td><b>Tertawa terbahak-bahak</b></td><td>Terdengar suaranya</td><td>Tersenyum, tertawa tanpa suara</td><td>Atsar sahabat</td></tr>
+        <tr><td>8</td><td><b>Murtad</b></td><td>Keluar dari Islam dengan sengaja</td><td>— (selalu membatalkan)</td><td>QS. Az-Zumar: 65</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7.5 PERBEDAAN MADZHAB ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 7.5</div>
+      <h2>Perbedaan Pandangan Empat Madzhab tentang Pembatal Sholat</h2>
+    </div>
+    <p>Sebagai pelajar fiqih yang baik, kita perlu mengetahui bahwa <b>tidak semua madzhab sepakat</b> pada daftar pembatal yang sama. Perbedaan ini adalah <b>khilafiyah i'tibariyah</b> yang harus disikapi dengan bijak.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Pembatal</th><th>Syafi'i</th><th>Hanafi</th><th>Maliki</th><th>Hanbali</th></tr>
+        <tr><td><b>Tertawa</b></td><td>Batal jika bersuara</td><td>Batal meski tanpa suara + batal wudhu</td><td>Batal jika bersuara</td><td>Batal jika bersuara</td></tr>
+        <tr><td><b>Menyentuh lawan jenis</b></td><td>Tidak batal (wudhu batal jika dengan syahwat)</td><td>Tidak batal</td><td>Tidak batal</td><td>Batal wudhu, sholat batal jika wudhu batal</td></tr>
+        <tr><td><b>Darah keluar</b></td><td>Tidak batal sholat (wudhu batal)</td><td>Batal wudhu, sholat batal</td><td>Tidak batal</td><td>Batal wudhu, sholat batal</td></tr>
+        <tr><td><b>Makan/minum sedikit (lupa)</b></td><td>Sebagian: sah; Sebagian: batal</td><td>Batal</td><td>Sah</td><td>Sah (seperti puasa)</td></tr>
+        <tr><td><b>Gerakan 3x</b></td><td>Batal</td><td>Batal</td><td>Batal jika berturut-turut</td><td>Batal</td></tr>
+        <tr><td><b>Membaca Al-Qur'an dengan keras di tempat sirr</b></td><td>Makruh, tidak batal</td><td>Makruh, tidak batal</td><td>Tidak batal</td><td>Tidak batal</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-peringatan">
+      <h4>⚠️ Sikap yang Benar dalam Khilafiyah</h4>
+      <ul>
+        <li><b>Teguh pada madzhab yang dianut</b> (Syafi'i untuk mayoritas Nusantara) dengan ilmu, bukan taklid buta.</li>
+        <li><b>Tidak menyalahkan</b> saudara seiman yang berbeda madzhab selama mereka berdalil.</li>
+        <li><b>Utamakan persatuan</b> — perbedaan furu'iyah tidak boleh meretakkan ukhuwah Islamiyah.</li>
+        <li><b>Jangan ghuluw</b> (berlebihan) dalam membatalkan sholat orang lain berdasarkan madzhab kita.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7.6 KASUS KHUSUS ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 7.6</div>
+      <h2>Kasus-Kasus Khusus yang Sering Ditanyakan</h2>
+    </div>
+
+    <h3>7.6.1 Apakah Menyentuh Lawan Jenis Membatalkan Sholat?</h3>
+    <p>Menurut <b>madzhab Syafi'i</b>, menyentuh lawan jenis <b>tidak membatalkan sholat</b>. Yang batal adalah <b>wudhu</b> — itupun hanya jika <b>dengan syahwat</b> (menurut pendapat <i>rajih</i>). Jika tanpa syahwat (misal: dokter memeriksa pasien, ibu menggendong anak), wudhu dan sholat <b>tetap sah</b>.</p>
+
+    <h3>7.6.2 Apakah Mimisan atau Luka Membatalkan Sholat?</h3>
+    <p>Keluar darah dari luka, mimisan, atau muntah <b>tidak membatalkan sholat</b> menurut Syafi'iyah. Yang batal adalah <b>wudhu</b> (menurut sebagian ulama). Namun, jika darah <b>membasahi pakaian atau badan</b> melebihi batas ma'fu, maka <b>syarat sah</b> (suci dari najis) tidak terpenuhi — sholat harus diulang setelah bersuci.</p>
+
+    <h3>7.6.3 Apakah Sholat di Kendaraan Membatalkan Sholat?</h3>
+    <p>Sholat di kendaraan <b>tidak membatalkan</b> jika dalam kondisi <b>safar (perjalanan jauh)</b> atau <b>takut</b>. Namun, jika dalam kondisi <b>mukim (tidak safar)</b> dan <b>mampu</b> sholat di darat, maka sholat di kendaraan <b>tidak sah</b> karena tidak memenuhi syarat menghadap kiblat dan tuma'ninah yang sempurna.</p>
+
+    <h3>7.6.4 Apakah Sholat dengan Pakaian Ketat Membatalkan Sholat?</h3>
+    <p>Pakaian ketat yang <b>menampakkan lekuk tubuh</b> (terutama bagi perempuan) <b>tidak membatalkan sholat secara langsung</b>, namun <b>tidak memenuhi syarat menutup aurat dengan sempurna</b>. Sebagian ulama Syafi'iyah berpendapat sholatnya <b>sah namun berdosa</b>; sebagian lain berpendapat <b>tidak sah</b> karena aurat "terlihat" secara makna. Sikap terbaik: <b>gunakan pakaian longgar</b> saat sholat.</p>
+
+    <div class="box box-kasus">
+      <h4>📖 Studi Kasus 2: Sholat di Pesantren Modern</h4>
+      <p>Di sebuah pesantren modern, seorang santri bernama Fatimah sholat Zuhur berjamaah. Di tengah sholat, ia merasa ada angin di perutnya namun <b>ragu</b> apakah itu kentut atau bukan. Ia pun ragu-ragu dan akhirnya <b>membatalkan sholatnya sendiri</b> dan mengulang dari awal. Setelah itu, ia bertanya kepada ustadzah.</p>
+      <p>Ustadzah menjelaskan: <b>"Jika kamu yakin sudah berwudhu, dan hanya ragu apakah telah berhadats, maka wudhumu tetap sah. Sholatmu yang pertama sah, tidak perlu diulang."</b> Fatimah pun memahami kaidah <i>"al-yaqinu la yuzalu bisy-syakk"</i> dan tidak lagi terjebak was-was.</p>
+      <p><b>Pelajaran:</b> Memahami pembatal sholat secara tepat mencegah <b>was-was</b> yang justru merusak kekhusyukan ibadah.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7.7 IMPLEMENTASI ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 7.7</div>
+      <h2>Implementasi dan Kesalahan Umum</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Kesalahan Umum</th><th>Analisis Fiqhiyah</th><th>Solusi</th></tr>
+        <tr><td>Membatalkan sholat karena ragu berhadats</td><td>Keliru — kaidah: al-yaqinu la yuzalu bisy-syakk</td><td>Pelajari kaidah fiqih ini; sholat tetap sah jika hanya ragu</td></tr>
+        <tr><td>Berbicara dengan teman saat sholat berjamaah</td><td>Membatalkan sholat (sengaja)</td><td>Fokus pada sholat; jika darurat, isyarat saja</td></tr>
+        <tr><td>Gerakan banyak karena gatal atau gelisah</td><td>Membatalkan jika 3x berturut-turut</td><td>Atasi sebelum sholat (garuk, minum, ke toilet)</td></tr>
+        <tr><td>Sholat dengan mukena ketat/transparan</td><td>Aurat tidak tertutup sempurna</td><td>Gunakan mukena tebal, longgar, tidak menerawang</td></tr>
+        <tr><td>Tertawa terbahak-bahak saat sholat</td><td>Membatalkan sholat</td><td>Kendalikan diri; jika tidak kuat, ulangi sholat</td></tr>
+        <tr><td>Makan sahur terlambat hingga masuk waktu Subuh</td><td>Tidak membatalkan sholat, tapi berdosa jika sengaja</td><td>Atur waktu sahur; berhenti makan sebelum imsak</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-tips">
+      <h4>💡 7 Tips Menjaga Sholat dari Pembatal</h4>
+      <ol>
+        <li><b>Persiapan sebelum sholat:</b> Ke toilet, minum, garuk yang gatal — agar tidak perlu bergerak saat sholat.</li>
+        <li><b>Matikan gawai:</b> Letakkan HP di mode senyap atau titipkan pada orang lain.</li>
+        <li><b>Pilih tempat tenang:</b> Sholat di tempat yang tidak ramai lalu-lalang orang.</li>
+        <li><b>Fokus pada bacaan:</b> Hadirkan hati dengan memahami makna bacaan sholat.</li>
+        <li><b>Jangan terburu-buru:</b> Sholat dengan tuma'ninah mengurangi risiko gerakan tidak perlu.</li>
+        <li><b>Pelajari kaidah fiqih:</b> "Al-yaqinu la yuzalu bisy-syakk" mencegah was-was.</li>
+        <li><b>Minta koreksi guru:</b> Mintalah ustadz/ustadzah mengoreksi sholat Anda secara berkala.</li>
+      </ol>
+    </div>
+
+    <div class="box box-peringatan">
+      <h4>⚠️ Sikap yang Benar</h4>
+      <ul>
+        <li><b>Jangan ghuluw (berlebihan):</b> Terlalu mudah membatalkan sholat sendiri adalah bentuk ghuluw yang dilarang.</li>
+        <li><b>Jangan tafriith (meremehkan):</b> Menganggap remeh pembatal nyata (seperti berbicara) adalah tafriith yang berbahaya.</li>
+        <li><b>Seimbangkan ilmu dan amal:</b> Pelajari pembatal sholat, lalu amalkan dengan tenang dan khusyuk.</li>
+        <li><b>Bertaubat jika batal:</b> Jika sholat batal karena kesalahan, segera bertaubat dan ulangi sholat dengan lebih baik.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Penutup</div>
+      <h2>Kesimpulan</h2>
+    </div>
+    <p>1) Sholat fardhu lima waktu terdiri dari <b>17 rakaat</b>, <b>34 sujud</b>, dan sekitar <b>107 takbir</b> per hari. 2) <b>Jumlah rukun sholat</b> adalah <b>13</b> (menurut Syafi'iyah). 3) <b>Pembatal sholat</b> ada <b>8 perkara utama</b>: berbicara sengaja, gerakan banyak (3x berturut-turut), berhadats, terbuka aurat, membelakangi kiblat, makan/minum, tertawa terbahak-bahak, dan murtad. 4) Sebagian pembatal hanya berlaku jika <b>sengaja</b>; jika karena <b>lupa</b> atau <b>uzur</b>, seringkali tidak membatalkan. 5) <b>Kaidah fiqih</b> "al-yaqinu la yuzalu bisy-syakk" (keyakinan tidak dihapus oleh keraguan) mencegah was-was yang merusak ibadah. 6) Perbedaan madzhab dalam pembatal sholat adalah <b>khilafiyah i'tibariyah</b> yang harus disikapi dengan bijak — teguh pada madzhab sendiri, namun tidak menyalahkan yang berbeda. 7) Pertemuan selanjutnya adalah <b>Pertemuan 8: Ujian Tengah Semester (UTS)</b> yang menguji pemahaman materi Pertemuan 1–7.</p>
+    <p>Mari kita jaga sholat kita dari pembatal-pembatalnya, agar setiap sujud kita diterima di sisi Allah ﷻ. Sebagaimana sabda Rasulullah ﷺ: <i>"Sholatlah kalian sebagaimana kalian melihat aku sholat."</i> (HR. Bukhari).</p>
+  </div>
+</section>
+
+<!-- ================= REFERENSI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kick">Referensi</div>
+      <h2>📚 Daftar Pustaka</h2>
+    </div>
+    <div class="teks" style="font-size:.92rem;color:#4a5a52">
+      <ul>
+        <li>Al-Qur'an al-Karim dan Terjemahnya, Kementerian Agama RI.</li>
+        <li>Abu Syuja', Ahmad bin al-Husain. <i>Ghayat al-Ikhtisar</i> (Matan Abu Syuja').</li>
+        <li>Al-Bukhari, Muhammad bin Ismail. <i>Shahih al-Bukhari</i>.</li>
+        <li>Muslim bin al-Hajjaj. <i>Shahih Muslim</i>.</li>
+        <li>Abu Dawud, Sulaiman bin al-Asy'ats. <i>Sunan Abu Dawud</i>.</li>
+        <li>At-Tirmidzi, Muhammad bin Isa. <i>Sunan at-Tirmidzi</i>.</li>
+        <li>An-Nasa'i, Ahmad bin Syu'aib. <i>Sunan an-Nasa'i</i>.</li>
+        <li>An-Nawawi, Yahya bin Syaraf. <i>Al-Majmu' Syarh al-Muhadzdzab</i>; <i>Raudhatuth Thalibin</i>; <i>Riyadhus Shalihin</i>.</li>
+        <li>Ibnu Qudamah, Abdullah. <i>Al-Mughni</i>.</li>
+        <li>Asy-Syafi'i, Muhammad bin Idris. <i>Al-Umm</i>.</li>
+        <li>Az-Zuhaili, Wahbah. <i>Al-Fiqh al-Islami wa Adillatuh</i>.</li>
+        <li>Tim Khatib, Muhammad. <i>Fiqh al-Manhaji 'ala Madzhab al-Imam asy-Syafi'i</i>.</li>
+        <li>Sabiq, Sayyid. <i>Fiqhus Sunnah</i>.</li>
+        <li>Al-Jaziri, Abdurrahman. <i>Al-Fiqh 'ala al-Madzahib al-Arba'ah</i>.</li>
+        <li>Ibnu Nujaim. <i>Al-Asybah wa an-Nazha'ir</i> (Kaidah Fiqih).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOT NAV ================= -->
+<div class="foot-nav">
+  <div class="wrap">
+    <a href="index.html">← Kembali ke Daftar Isi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="8.html">Pertemuan 8: Ujian Tengah Semester (UTS) →</a>
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="ujian">
+  <div class="wrap">
+    <div class="ujian-head">
+      <h2>📋 Uji Formatif 7 — Hal-hal yang Membatalkan Sholat</h2>
+      <p>📝 <b>Bagian A:</b> Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ <b>Bagian B:</b> Essay (5 soal, skor 20/soal)<br>📚 Materi: 8 pembatal sholat, jumlah rukun/sujud/takbir, kaidah fiqih, studi kasus, dan implementasi.<br>⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</p>
+    </div>
+
+    <form id="formUji" onsubmit="return false;">
+
+      <!-- DATA PESERTA -->
+      <div class="card-uji">
+        <h3>👤 Data Peserta Uji</h3>
+        <div class="warn">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+        <div class="grid2">
+          <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+          <div><label>NIS / NIM *</label><input type="text" id="dNim" placeholder="Nomor induk santri / mahasiswa"></div>
+          <div><label>📅 Tanggal Uji</label><input type="date" id="dTgl"></div>
+          <div><label>Asal Pesantren / Institusi</label><input type="text" id="dAsal" placeholder="Nama pesantren / sekolah / lembaga"></div>
+          <div>
+            <label>Jenjang</label>
+            <select id="dJenjang">
+              <option value="">— Pilih Jenjang —</option>
+              <option>Ibtidaiyah (Ula)</option>
+              <option>Tsanawiyah (Wustha)</option>
+              <option>Aliyah (Ulya)</option>
+              <option>Umum / Belajar Mandiri</option>
+            </select>
+          </div>
+          <div><label>Kelas / Halaqah</label><input type="text" id="dKelas" placeholder="Contoh: Halaqah 3 / Kelas 10"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="card-uji">
+        <h3>📋 Bagian A — Pilihan Ganda</h3>
+        <div class="warn">⚠️ Mohon jawab semua 10 soal pilihan ganda terlebih dahulu!</div>
+
+        <div class="soal" data-q="q1"><div class="q">1. Jumlah rukun sholat menurut madzhab Syafi'i adalah...</div>
+          <label class="opt"><input type="radio" name="q1" value="a"> a. 10</label>
+          <label class="opt"><input type="radio" name="q1" value="b"> b. 13</label>
+          <label class="opt"><input type="radio" name="q1" value="c"> c. 15</label>
+          <label class="opt"><input type="radio" name="q1" value="d"> d. 17</label></div>
+
+        <div class="soal" data-q="q2"><div class="q">2. Jumlah total sujud dalam sholat fardhu lima waktu sehari adalah...</div>
+          <label class="opt"><input type="radio" name="q2" value="a"> a. 28 sujud</label>
+          <label class="opt"><input type="radio" name="q2" value="b"> b. 30 sujud</label>
+          <label class="opt"><input type="radio" name="q2" value="c"> c. 34 sujud</label>
+          <label class="opt"><input type="radio" name="q2" value="d"> d. 40 sujud</label></div>
+
+        <div class="soal" data-q="q3"><div class="q">3. Berbicara dengan sengaja saat sholat hukumnya...</div>
+          <label class="opt"><input type="radio" name="q3" value="a"> a. Makruh</label>
+          <label class="opt"><input type="radio" name="q3" value="b"> b. Membatalkan sholat</label>
+          <label class="opt"><input type="radio" name="q3" value="c"> c. Tidak apa-apa</label>
+          <label class="opt"><input type="radio" name="q3" value="d"> d. Sunnah</label></div>
+
+        <div class="soal" data-q="q4"><div class="q">4. Gerakan yang membatalkan sholat adalah gerakan yang...</div>
+          <label class="opt"><input type="radio" name="q4" value="a"> a. 1 kali saja</label>
+          <label class="opt"><input type="radio" name="q4" value="b"> b. 2 kali berturut-turut</label>
+          <label class="opt"><input type="radio" name="q4" value="c"> c. 3 kali berturut-turut (gerakan besar)</label>
+          <label class="opt"><input type="radio" name="q4" value="d"> d. 5 kali dalam satu rakaat</label></div>
+
+        <div class="soal" data-q="q5"><div class="q">5. Kaidah fiqih "al-yaqinu la yuzalu bisy-syakk" berarti...</div>
+          <label class="opt"><input type="radio" name="q5" value="a"> a. Keraguan harus diutamakan</label>
+          <label class="opt"><input type="radio" name="q5" value="b"> b. Keyakinan tidak bisa dihapus oleh keraguan</label>
+          <label class="opt"><input type="radio" name="q5" value="c"> c. Sholat harus diulang jika ragu</label>
+          <label class="opt"><input type="radio" name="q5" value="d"> d. Wudhu selalu batal jika ragu</label></div>
+
+        <div class="soal" data-q="q6"><div class="q">6. Tertawa yang membatalkan sholat menurut Syafi'iyah adalah...</div>
+          <label class="opt"><input type="radio" name="q6" value="a"> a. Tersenyum dalam hati</label>
+          <label class="opt"><input type="radio" name="q6" value="b"> b. Tertawa tanpa suara</label>
+          <label class="opt"><input type="radio" name="q6" value="c"> c. Tertawa terbahak-bahak hingga terdengar suaranya</label>
+          <label class="opt"><input type="radio" name="q6" value="d"> d. Semua jenis tertawa</label></div>
+
+        <div class="soal" data-q="q7"><div class="q">7. Jika seseorang ragu apakah ia telah berhadats atau belum, maka...</div>
+          <label class="opt"><input type="radio" name="q7" value="a"> a. Sholatnya batal, harus ulang</label>
+          <label class="opt"><input type="radio" name="q7" value="b"> b. Wudhunya batal, sholat sah</label>
+          <label class="opt"><input type="radio" name="q7" value="c"> c. Sholatnya tetap sah (kaidah: al-yaqinu la yuzalu bisy-syakk)</label>
+          <label class="opt"><input type="radio" name="q7" value="d"> d. Harus sujud sahwi</label></div>
+
+        <div class="soal" data-q="q8"><div class="q">8. Jumlah takbir dalam sholat Subuh (2 rakaat) adalah...</div>
+          <label class="opt"><input type="radio" name="q8" value="a"> a. 10 takbir</label>
+          <label class="opt"><input type="radio" name="q8" value="b"> b. 13 takbir</label>
+          <label class="opt"><input type="radio" name="q8" value="c"> c. 15 takbir</label>
+          <label class="opt"><input type="radio" name="q8" value="d"> d. 17 takbir</label></div>
+
+        <div class="soal" data-q="q9"><div class="q">9. Murtad (keluar dari Islam) hukumnya terhadap sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q9" value="a"> a. Tidak mempengaruhi sholat</label>
+          <label class="opt"><input type="radio" name="q9" value="b"> b. Hanya membatalkan sholat saat itu</label>
+          <label class="opt"><input type="radio" name="q9" value="c"> c. Membatalkan sholat dan seluruh amal ibadah</label>
+          <label class="opt"><input type="radio" name="q9" value="d"> d. Hanya berdosa, sholat tetap sah</label></div>
+
+        <div class="soal" data-q="q10"><div class="q">10. Madzhab yang berpendapat tertawa tanpa suara pun membatalkan sholat dan wudhu adalah...</div>
+          <label class="opt"><input type="radio" name="q10" value="a"> a. Syafi'i</label>
+          <label class="opt"><input type="radio" name="q10" value="b"> b. Maliki</label>
+          <label class="opt"><input type="radio" name="q10" value="c"> c. Hanafi</label>
+          <label class="opt"><input type="radio" name="q10" value="d"> d. Hanbali</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="card-uji">
+        <h3>✍️ Bagian B — Essay</h3>
+        <div class="warn">⚠️ Mohon isi semua 5 soal essay! (Akan dikoreksi langsung oleh penulis)</div>
+        <div class="soal essay"><div class="q">1. Jelaskan 8 pembatal sholat menurut madzhab Syafi'i beserta dalil dan pengecualiannya masing-masing!</div><textarea id="e1" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">2. Hitung dan jelaskan jumlah rukun, sujud, dan takbir dalam sholat fardhu lima waktu sehari!</div><textarea id="e2" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">3. Analisis studi kasus Umar yang was-was dalam sholat! Jelaskan kaidah fiqih yang diterapkan dan solusinya!</div><textarea id="e3" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">4. Bandingkan pandangan empat madzhab tentang pembatal sholat (terutama masalah tertawa dan menyentuh lawan jenis)!</div><textarea id="e4" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">5. Rancang tips praktis untuk santri agar dapat menjaga sholat dari pembatal-pembatalnya dalam kehidupan sehari-hari di pesantren!</div><textarea id="e5" placeholder="Tulis jawaban Anda..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasilBox">
+        <div style="color:#d9ecdf">📊 HASIL UJI FORMATIF</div>
+        <div class="nilai" id="nilaiAkhir">0</div>
+        <div class="rincian" id="rincianSkor">Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)</div>
+        <div class="predikat" id="predikat" style="display:none">—</div>
+        <div class="feedback" id="feedback" style="display:none"></div>
+        <div class="status-kirim" id="statusKirim"></div>
+      </div>
+
+      <!-- AKSI -->
+      <div class="card-uji">
+        <button type="button" class="btn btn-kirim" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <div class="btn-group">
+          <button type="button" class="btn b-pdf" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="btn b-skor" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="btn b-dosen" onclick="kirimEmailPenulis()">✉️ KIRIM EMAIL PENULIS</button>
+          <button type="button" class="btn b-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+        </div>
+        <p style="font-size:.8rem;color:var(--abu);margin-top:12px">✉️ Hasil ujian terkirim sebagai email terformat rapi (template: table) ke <b>rahmadinadesfia@gmail.com</b> melalui formSubmit.co. Bagian essay dikoreksi manual oleh penulis.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div>© 2026 Desfia Rahmadina, S.H — Ponpes Abi Center | Buku: <b>Matan Ghayah Wa Taqrib</b></div>
+  <div style="margin-top:8px">📧 <a href="mailto:rahmadinadesfia@gmail.com">rahmadinadesfia@gmail.com</a> | <a href="index.html">Beranda</a> | <a href="index.html#respon">Respon Pembaca</a></div>
+</footer>
+
+<script>
+/* =========================================================
+   UJI FORMATIF 7 — HAL-HAL YANG MEMBATALKAN SHOLAT
+   Email tujuan : rahmadinadesfia@gmail.com (formSubmit.co)
+   ========================================================= */
+const EMAIL_TUJUAN = "rahmadinadesfia@gmail.com";
+const KEY = { q1:"b", q2:"c", q3:"b", q4:"c", q5:"b", q6:"c", q7:"c", q8:"b", q9:"c", q10:"c" };
+let skorPG = 0, sudahDikoreksi = false;
+
+function val(id){ return document.getElementById(id).value.trim(); }
+
+function validasi(){
+  if(!val("dNama")) return "Nama Lengkap wajib diisi!";
+  if(!val("dNim"))  return "NIS / NIM wajib diisi!";
+  for(const q in KEY){
+    if(!document.querySelector(`input[name="${q}"]:checked`))
+      return `Soal Pilihan Ganda No. ${q.replace("q","")} belum dijawab!`;
+  }
+  return null;
+}
+
+function koreksi(){
+  skorPG = 0; let fb = "";
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value;
+    const benar = ans === KEY[q];
+    if(benar) skorPG += 10;
+    fb += `<div>No. ${q.replace("q","")}: Jawaban Anda: <b>${ans.toUpperCase()}</b> — ${benar ? '<span class="benar">✔ Benar</span>' : '<span class="salah">✘ Salah</span>'} &nbsp;|&nbsp; Kunci: <b>${KEY[q].toUpperCase()}</b></div>`;
+  }
+  document.getElementById("nilaiAkhir").textContent = skorPG;
+  document.getElementById("rincianSkor").innerHTML =
+    "Bagian A (PG): <b>"+skorPG+"/100</b> &nbsp;|&nbsp; Bagian B (Essay): <b>menunggu koreksi penulis</b>";
+  const pred = document.getElementById("predikat");
+  pred.style.display = "inline-block";
+  if(skorPG >= 80){ pred.textContent = "🏆 Mumtaz (Sangat Baik)"; }
+  else if(skorPG >= 65){ pred.textContent = "👍 Jayyid Jiddan (Baik Sekali)"; }
+  else if(skorPG >= 50){ pred.textContent = "🙂 Jayyid (Baik)"; }
+  else { pred.textContent = "📚 Perlu Remedial / Mengulang"; }
+  const fbd = document.getElementById("feedback");
+  fbd.style.display = "block";
+  fbd.innerHTML = "<b>Rincian Koreksi Pilihan Ganda:</b>" + fb;
+  sudahDikoreksi = true;
+}
+
+function buatData(mode){
+  const fd = new FormData();
+  fd.append("_subject", mode==="koreksi"
+    ? `Hasil Uji Formatif 7 (Pembatal Sholat) — ${val("dNama")} — Skor PG ${skorPG}/100`
+    : `Kirim Ulang Skor ke Penulis — ${val("dNama")} — Skor PG ${skorPG}/100`);
+  fd.append("_template", "table");
+  fd.append("_captcha", "false");
+  fd.append("Nama", val("dNama"));
+  fd.append("NIS/NIM", val("dNim"));
+  fd.append("Tanggal Uji", val("dTgl") || new Date().toLocaleDateString("id-ID"));
+  fd.append("Asal Pesantren/Institusi", val("dAsal") || "-");
+  fd.append("Jenjang", val("dJenjang") || "-");
+  fd.append("Kelas/Halaqah", val("dKelas") || "-");
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value.toUpperCase();
+    fd.append(`Jawaban PG ${q.replace("q","")}`, ans + (ans===KEY[q].toUpperCase() ? " (✔)" : " (✘ — kunci: "+KEY[q].toUpperCase()+")"));
+  }
+  for(let i=1;i<=5;i++) fd.append(`Essay ${i}`, val("e"+i) || "(tidak diisi)");
+  fd.append("Skor Bagian A (PG)", skorPG + " / 100");
+  fd.append("Skor Bagian B (Essay)", "Menunggu koreksi penulis");
+  fd.append("Sumber", "7.html — Matan Ghayah Wa Taqrib, Pertemuan 7");
+  return fd;
+}
+
+async function kirim(mode){
+  const st = document.getElementById("statusKirim");
+  st.className = "status-kirim"; st.textContent = "⏳ Mengirim jawaban...";
+  try{
+    const res = await fetch("https://formsubmit.co/ajax/" + EMAIL_TUJUAN, {
+      method:"POST", body: buatData(mode)
+    });
+    if(res.ok){ st.className="status-kirim ok"; st.textContent = "✅ Jawaban terkirim ke " + EMAIL_TUJUAN + " sebagai email baru terformat rapi."; }
+    else throw new Error();
+  }catch(e){
+    st.className="status-kirim err";
+    st.textContent = "❌ Gagal mengirim. Pastikan koneksi internet, atau aktifkan dulu email di formSubmit.co. Jawaban tetap tersimpan di layar Anda.";
+  }
+}
+
+function kirimJawaban(){
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  koreksi();
+  kirim("koreksi");
+  document.getElementById("hasilBox").scrollIntoView({behavior:"smooth"});
+}
+
+function kirimEmailPenulis(){
+  if(!sudahDikoreksi) koreksi();
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  kirim("ulang");
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  if(!sudahDikoreksi) koreksi();
+  const isi =
+`HASIL UJI FORMATIF 7 — HAL-HAL YANG MEMBATALKAN SHOLAT
+Buku: Matan Ghayah Wa Taqrib — Desfia Rahmadina, S.H
+----------------------------------------------
+Nama        : ${val("dNama") || "-"}
+NIS/NIM     : ${val("dNim") || "-"}
+Tanggal     : ${val("dTgl") || new Date().toLocaleDateString("id-ID")}
+Asal        : ${val("dAsal") || "-"}
+Jenjang     : ${val("dJenjang") || "-"}
+Kelas       : ${val("dKelas") || "-"}
+----------------------------------------------
+Skor Bagian A (PG)    : ${skorPG} / 100
+Skor Bagian B (Essay) : Menunggu koreksi penulis
+Predikat              : ${document.getElementById("predikat").textContent}`;
+  const blob = new Blob([isi], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "Skor_UjiFormatif7_" + (val("dNama") || "Peserta").replace(/\s+/g,"_") + ".txt";
+  a.click();
+}
+
+function mulaiUlang(){
+  if(!confirm("🔄 Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.getElementById("formUji").reset();
+  skorPG = 0; sudahDikoreksi = false;
+  document.getElementById("nilaiAkhir").textContent = "0";
+  document.getElementById("rincianSkor").innerHTML = "Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)";
+  document.getElementById("predikat").style.display = "none";
+  document.getElementById("feedback").style.display = "none";
+  document.getElementById("statusKirim").textContent = "";
+  document.getElementById("formUji").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>

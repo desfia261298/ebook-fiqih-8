@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester (UTS) — Matan Ghayah Wa Taqrib</title>
+<meta name="description" content="Ujian Tengah Semester buku Matan Ghayah Wa Taqrib: 20 PG, 10 PG Kompleks, 5 Benar/Salah, 5 Menjodohkan — materi Pertemuan 1-7.">
+<style>
+  :root{
+    --hijau:#0d5c46; --hijau-tua:#083b2d; --hijau-muda:#e7f3ee;
+    --emas:#c9a227; --emas-muda:#f6e9c8; --teks:#22302b; --abu:#6b7a74;
+    --merah:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--teks);background:#fbfdfc;line-height:1.7}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--hijau-tua)}
+  a{color:var(--hijau);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  section{padding:48px 0}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--hijau-tua);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 20px}
+  nav .brand{color:#fff;font-weight:700;font-size:.95rem}
+  nav .brand span{color:var(--emas)}
+  nav ul{list-style:none;display:flex;gap:16px;flex-wrap:wrap}
+  nav ul a{color:#dff0e8;font-size:.9rem}
+  nav ul a:hover{color:var(--emas);text-decoration:none}
+
+  .hero{background:linear-gradient(135deg,var(--hijau-tua),var(--hijau));color:#fff;padding:56px 0}
+  .hero .tag{display:inline-block;background:var(--emas);color:var(--hijau-tua);font-weight:700;padding:6px 16px;border-radius:30px;font-size:.85rem;letter-spacing:1px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{color:#d9ecdf;max-width:760px}
+  .hero .btns{margin-top:24px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:36px;font-weight:700;font-size:.92rem;margin:4px 8px 4px 0;transition:.25s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau-tua)}
+  .btn-emas:hover{background:#e0b83a;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #fff;color:#fff;background:transparent}
+  .btn-outline:hover{background:#fff;color:var(--hijau-tua)}
+
+  .sec-head{margin-bottom:18px}
+  .sec-head .kick{color:var(--emas);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+  .sec-head h2{font-size:1.6rem;margin-top:4px}
+  .sec-head h3{font-size:1.25rem;margin-top:34px;padding-bottom:6px;border-bottom:2px solid var(--emas-muda)}
+  .teks p{margin-bottom:14px;color:#37473f}
+  .teks b{color:var(--hijau-tua)}
+
+  .foot-nav{background:var(--hijau-muda);padding:26px 0}
+  .foot-nav .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  #ujian{background:#f4f8f6;border-top:4px solid var(--emas)}
+  .ujian-head{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:24px 28px;margin-bottom:26px}
+  .ujian-head h2{color:#fff;font-size:1.4rem}
+  .ujian-head p{color:#d9ecdf;font-size:.9rem;margin-top:6px}
+  .card-uji{background:#fff;border-radius:12px;box-shadow:0 4px 16px rgba(8,59,45,.08);padding:24px;margin-bottom:22px}
+  .card-uji h3{font-size:1.15rem;margin-bottom:14px;color:var(--hijau)}
+  .warn{background:#fdeeea;color:var(--merah);border:1px solid #f3c4bb;border-radius:8px;padding:10px 14px;font-size:.88rem;font-weight:700;margin-bottom:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:700;font-size:.85rem;margin-bottom:4px;color:var(--hijau-tua)}
+  input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid #cfdcd5;border-radius:8px;font-family:inherit;font-size:.92rem;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{border:1px solid #e2ede7;border-radius:10px;padding:16px 18px;margin-bottom:14px;background:#fbfdfc}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opt{display:block;font-weight:400;font-size:.9rem;padding:7px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--hijau-muda)}
+  .opt input{width:auto;margin-right:8px}
+  .essay textarea{margin-top:4px}
+  .essay .q{font-weight:700;margin-bottom:8px}
+
+  .hasil{text-align:center;background:var(--hijau-tua);color:#fff;border-radius:14px;padding:28px;margin:22px 0}
+  .hasil .nilai{font-size:3.2rem;font-weight:800;color:var(--emas);font-family:Georgia,serif}
+  .hasil .rincian{font-size:.95rem;color:#d9ecdf;margin-top:6px}
+  .hasil .predikat{display:inline-block;margin-top:10px;background:var(--emas);color:var(--hijau-tua);font-weight:800;padding:6px 18px;border-radius:30px}
+  .feedback{text-align:left;background:#fff;border-radius:10px;padding:16px 20px;margin-top:16px;font-size:.88rem}
+  .feedback div{padding:5px 0;border-bottom:1px dashed #e2ede7}
+  .benar{color:#2f9e63;font-weight:700}
+  .salah{color:var(--merah);font-weight:700}
+  .status-kirim{margin-top:12px;font-weight:700;font-size:.9rem}
+  .status-kirim.ok{color:#2f9e63}
+  .status-kirim.err{color:var(--merah)}
+
+  .btn-kirim{background:var(--hijau);color:#fff;font-size:1rem;padding:14px 26px;width:100%}
+  .btn-kirim:hover{background:var(--hijau-tua)}
+  .btn-group{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn-group .btn{margin:0;flex:1 1 auto;text-align:center;font-size:.82rem}
+  .b-pdf{background:var(--emas);color:var(--hijau-tua)}
+  .b-skor{background:#2e77b3;color:#fff}
+  .b-dosen{background:var(--merah);color:#fff}
+  .b-reset{background:#8a9a92;color:#fff}
+
+  footer{background:#05271d;color:#9dbcb0;text-align:center;padding:28px 20px;font-size:.85rem}
+  footer a{color:var(--emas)}
+
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.hero .btns,.btn-group,.btn-kirim,.no-print,.foot-nav{display:none!important}
+    .hero{background:#fff;color:#000;padding:20px 0}
+    .hero h1,.hero p{color:#000}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="wrap">
+    <div class="brand">📖 MATAN <span>GHAYAH WA TAQRIB</span> — UTS</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Isi</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#respon">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">PERTEMUAN 8</span>
+    <h1>Ujian Tengah Semester (UTS)</h1>
+    <p>Evaluasi komprehensif materi <b>Pertemuan 1–7</b>: Sholat Wajib 5 Waktu, Syarat Wajib & Sah, Rukun Sholat, Sunnah Ab'ad & Hai'at, Perbedaan Sholat Laki-laki & Perempuan, serta Hal-hal yang Membatalkan Sholat. Terdiri dari <b>20 Pilihan Ganda</b>, <b>10 Pilihan Ganda Kompleks</b>, <b>5 Benar/Salah</b>, dan <b>5 Menjodohkan</b>.</p>
+    <div class="btns">
+      <a class="btn btn-emas" href="#ujian">📋 Mulai Ujian</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= UJIAN ================= -->
+<section id="ujian">
+  <div class="wrap">
+    <div class="ujian-head">
+      <h2>📋 Ujian Tengah Semester — Matan Ghayah Wa Taqrib</h2>
+      <p>📝 <b>Bagian A:</b> Pilihan Ganda (20 soal, skor 2/soal = 40) &nbsp;|&nbsp; 📊 <b>Bagian B:</b> Pilihan Ganda Kompleks (10 soal, skor 3/soal = 30)<br>✅ <b>Bagian C:</b> Benar/Salah (5 soal, skor 2/soal = 10) &nbsp;|&nbsp; 🔗 <b>Bagian D:</b> Menjodohkan (5 soal, skor 4/soal = 20)<br>📚 <b>Total Skor:</b> 100 | ⏱️ <b>Waktu:</b> 90 menit<br>📖 <b>Materi:</b> Pertemuan 1–7 (Sholat Wajib 5 Waktu s.d. Pembatal Sholat)<br>⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</p>
+    </div>
+
+    <form id="formUji" onsubmit="return false;">
+
+      <!-- DATA PESERTA -->
+      <div class="card-uji">
+        <h3>👤 Data Peserta Ujian</h3>
+        <div class="warn">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+        <div class="grid2">
+          <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+          <div><label>NIS / NIM *</label><input type="text" id="dNim" placeholder="Nomor induk santri / mahasiswa"></div>
+          <div><label>📅 Tanggal Ujian</label><input type="date" id="dTgl"></div>
+          <div><label>Asal Pesantren / Institusi</label><input type="text" id="dAsal" placeholder="Nama pesantren / sekolah / lembaga"></div>
+          <div>
+            <label>Jenjang</label>
+            <select id="dJenjang">
+              <option value="">— Pilih Jenjang —</option>
+              <option>Ibtidaiyah (Ula)</option>
+              <option>Tsanawiyah (Wustha)</option>
+              <option>Aliyah (Ulya)</option>
+              <option>Umum / Belajar Mandiri</option>
+            </select>
+          </div>
+          <div><label>Kelas / Halaqah</label><input type="text" id="dKelas" placeholder="Contoh: Halaqah 3 / Kelas 10"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="card-uji">
+        <h3>📋 Bagian A — Pilihan Ganda (20 Soal)</h3>
+        <div class="warn">⚠️ Mohon jawab semua 20 soal pilihan ganda!</div>
+
+        <div class="soal" data-q="a1"><div class="q">1. Sholat lima waktu diwajibkan pada peristiwa...</div>
+          <label class="opt"><input type="radio" name="a1" value="a"> a. Fathu Makkah</label>
+          <label class="opt"><input type="radio" name="a1" value="b"> b. Isra Mi'raj</label>
+          <label class="opt"><input type="radio" name="a1" value="c"> c. Lailatul Qadr</label>
+          <label class="opt"><input type="radio" name="a1" value="d"> d. Hijrah ke Madinah</label></div>
+
+        <div class="soal" data-q="a2"><div class="q">2. Yang BUKAN termasuk syarat wajib sholat adalah...</div>
+          <label class="opt"><input type="radio" name="a2" value="a"> a. Islam</label>
+          <label class="opt"><input type="radio" name="a2" value="b"> b. Baligh</label>
+          <label class="opt"><input type="radio" name="a2" value="c"> c. Menutup aurat</label>
+          <label class="opt"><input type="radio" name="a2" value="d"> d. Berakal</label></div>
+
+        <div class="soal" data-q="a3"><div class="q">3. Jumlah rukun sholat menurut madzhab Syafi'i adalah...</div>
+          <label class="opt"><input type="radio" name="a3" value="a"> a. 10</label>
+          <label class="opt"><input type="radio" name="a3" value="b"> b. 13</label>
+          <label class="opt"><input type="radio" name="a3" value="c"> c. 15</label>
+          <label class="opt"><input type="radio" name="a3" value="d"> d. 17</label></div>
+
+        <div class="soal" data-q="a4"><div class="q">4. Sunnah ab'ad yang ditinggalkan karena lupa memerlukan...</div>
+          <label class="opt"><input type="radio" name="a4" value="a"> a. Mengulang sholat</label>
+          <label class="opt"><input type="radio" name="a4" value="b"> b. Sujud sahwi</label>
+          <label class="opt"><input type="radio" name="a4" value="c"> c. Tidak perlu apa-apa</label>
+          <label class="opt"><input type="radio" name="a4" value="d"> d. Qadha sholat</label></div>
+
+        <div class="soal" data-q="a5"><div class="q">5. Mengangkat tangan saat takbiratul ihram termasuk sunnah...</div>
+          <label class="opt"><input type="radio" name="a5" value="a"> a. Ab'ad</label>
+          <label class="opt"><input type="radio" name="a5" value="b"> b. Hai'at</label>
+          <label class="opt"><input type="radio" name="a5" value="c"> c. Rukun</label>
+          <label class="opt"><input type="radio" name="a5" value="d"> d. Wajib</label></div>
+
+        <div class="soal" data-q="a6"><div class="q">6. Aurat perempuan dalam sholat adalah...</div>
+          <label class="opt"><input type="radio" name="a6" value="a"> a. Pusar hingga lutut</label>
+          <label class="opt"><input type="radio" name="a6" value="b"> b. Seluruh tubuh kecuali wajah dan telapak tangan</label>
+          <label class="opt"><input type="radio" name="a6" value="c"> c. Seluruh tubuh termasuk wajah</label>
+          <label class="opt"><input type="radio" name="a6" value="d"> d. Lutut hingga mata kaki</label></div>
+
+        <div class="soal" data-q="a7"><div class="q">7. Pembatal sholat yang terjadi karena gerakan berturut-turut 3 kali disebut...</div>
+          <label class="opt"><input type="radio" name="a7" value="a"> a. Al-Kalam</label>
+          <label class="opt"><input type="radio" name="a7" value="b"> b. Al-Harakah al-Kathirah</label>
+          <label class="opt"><input type="radio" name="a7" value="c"> c. Al-Hadats</label>
+          <label class="opt"><input type="radio" name="a7" value="d"> d. Ar-Riddah</label></div>
+
+        <div class="soal" data-q="a8"><div class="q">8. Sholat Subuh terdiri dari...</div>
+          <label class="opt"><input type="radio" name="a8" value="a"> a. 2 rakaat</label>
+          <label class="opt"><input type="radio" name="a8" value="b"> b. 3 rakaat</label>
+          <label class="opt"><input type="radio" name="a8" value="c"> c. 4 rakaat</label>
+          <label class="opt"><input type="radio" name="a8" value="d"> d. 5 rakaat</label></div>
+
+        <div class="soal" data-q="a9"><div class="q">9. Qunut Subuh hukumnya dalam madzhab Syafi'i adalah...</div>
+          <label class="opt"><input type="radio" name="a9" value="a"> a. Wajib</label>
+          <label class="opt"><input type="radio" name="a9" value="b"> b. Sunnah ab'ad</label>
+          <label class="opt"><input type="radio" name="a9" value="c"> c. Sunnah hai'at</label>
+          <label class="opt"><input type="radio" name="a9" value="d"> d. Mubah</label></div>
+
+        <div class="soal" data-q="a10"><div class="q">10. Posisi duduk tasyahhud akhir perempuan adalah...</div>
+          <label class="opt"><input type="radio" name="a10" value="a"> a. Iftirasy</label>
+          <label class="opt"><input type="radio" name="a10" value="b"> b. Tawarruk modifikasi</label>
+          <label class="opt"><input type="radio" name="a10" value="c"> c. Bersila</label>
+          <label class="opt"><input type="radio" name="a10" value="d"> d. Tegak</label></div>
+
+        <div class="soal" data-q="a11"><div class="q">11. Kaidah fiqih "al-yaqinu la yuzalu bisy-syakk" berarti...</div>
+          <label class="opt"><input type="radio" name="a11" value="a"> a. Keraguan harus diutamakan</label>
+          <label class="opt"><input type="radio" name="a11" value="b"> b. Keyakinan tidak dihapus oleh keraguan</label>
+          <label class="opt"><input type="radio" name="a11" value="c"> c. Sholat harus diulang jika ragu</label>
+          <label class="opt"><input type="radio" name="a11" value="d"> d. Wudhu selalu batal jika ragu</label></div>
+
+        <div class="soal" data-q="a12"><div class="q">12. Jumlah total sujud dalam sholat fardhu lima waktu sehari adalah...</div>
+          <label class="opt"><input type="radio" name="a12" value="a"> a. 28</label>
+          <label class="opt"><input type="radio" name="a12" value="b"> b. 30</label>
+          <label class="opt"><input type="radio" name="a12" value="c"> c. 34</label>
+          <label class="opt"><input type="radio" name="a12" value="d"> d. 40</label></div>
+
+        <div class="soal" data-q="a13"><div class="q">13. Shalawat Ibrahimiyah dibaca pada...</div>
+          <label class="opt"><input type="radio" name="a13" value="a"> a. Tasyahhud awal</label>
+          <label class="opt"><input type="radio" name="a13" value="b"> b. Tasyahhud akhir</label>
+          <label class="opt"><input type="radio" name="a13" value="c"> c. Setelah salam</label>
+          <label class="opt"><input type="radio" name="a13" value="d"> d. Sebelum takbir</label></div>
+
+        <div class="soal" data-q="a14"><div class="q">14. Urutan shaf berjamaah yang benar adalah...</div>
+          <label class="opt"><input type="radio" name="a14" value="a"> a. Perempuan, anak-anak, laki-laki</label>
+          <label class="opt"><input type="radio" name="a14" value="b"> b. Laki-laki, anak-anak, perempuan</label>
+          <label class="opt"><input type="radio" name="a14" value="c"> c. Anak-anak, laki-laki, perempuan</label>
+          <label class="opt"><input type="radio" name="a14" value="d"> d. Laki-laki, perempuan, anak-anak</label></div>
+
+        <div class="soal" data-q="a15"><div class="q">15. Tertawa yang membatalkan sholat menurut Syafi'iyah adalah...</div>
+          <label class="opt"><input type="radio" name="a15" value="a"> a. Tersenyum dalam hati</label>
+          <label class="opt"><input type="radio" name="a15" value="b"> b. Tertawa tanpa suara</label>
+          <label class="opt"><input type="radio" name="a15" value="c"> c. Tertawa terbahak-bahak hingga terdengar suaranya</label>
+          <label class="opt"><input type="radio" name="a15" value="d"> d. Semua jenis tertawa</label></div>
+
+        <div class="soal" data-q="a16"><div class="q">16. Rukun qalbi (rukun hati) dalam sholat adalah...</div>
+          <label class="opt"><input type="radio" name="a16" value="a"> a. Niat</label>
+          <label class="opt"><input type="radio" name="a16" value="b"> b. Takbir</label>
+          <label class="opt"><input type="radio" name="a16" value="c"> c. Fatihah</label>
+          <label class="opt"><input type="radio" name="a16" value="d"> d. Salam</label></div>
+
+        <div class="soal" data-q="a17"><div class="q">17. Madzhab yang berpendapat tertawa tanpa suara membatalkan sholat adalah...</div>
+          <label class="opt"><input type="radio" name="a17" value="a"> a. Syafi'i</label>
+          <label class="opt"><input type="radio" name="a17" value="b"> b. Maliki</label>
+          <label class="opt"><input type="radio" name="a17" value="c"> c. Hanafi</label>
+          <label class="opt"><input type="radio" name="a17" value="d"> d. Hanbali</label></div>
+
+        <div class="soal" data-q="a18"><div class="q">18. Sunnah rawatib muakkadah setiap hari berjumlah...</div>
+          <label class="opt"><input type="radio" name="a18" value="a"> a. 8 rakaat</label>
+          <label class="opt"><input type="radio" name="a18" value="b"> b. 10 rakaat</label>
+          <label class="opt"><input type="radio" name="a18" value="c"> c. 12 rakaat</label>
+          <label class="opt"><input type="radio" name="a18" value="d"> d. 14 rakaat</label></div>
+
+        <div class="soal" data-q="a19"><div class="q">19. Jika seseorang ragu apakah telah berhadats, maka...</div>
+          <label class="opt"><input type="radio" name="a19" value="a"> a. Sholat batal</label>
+          <label class="opt"><input type="radio" name="a19" value="b"> b. Wudhu batal</label>
+          <label class="opt"><input type="radio" name="a19" value="c"> c. Sholat tetap sah</label>
+          <label class="opt"><input type="radio" name="a19" value="d"> d. Harus sujud sahwi</label></div>
+
+        <div class="soal" data-q="a20"><div class="q">20. Murtad (keluar dari Islam) hukumnya terhadap sholat adalah...</div>
+          <label class="opt"><input type="radio" name="a20" value="a"> a. Tidak mempengaruhi</label>
+          <label class="opt"><input type="radio" name="a20" value="b"> b. Hanya membatalkan sholat saat itu</label>
+          <label class="opt"><input type="radio" name="a20" value="c"> c. Membatalkan sholat dan seluruh amal</label>
+          <label class="opt"><input type="radio" name="a20" value="d"> d. Hanya berdosa</label></div>
+      </div>
+
+      <!-- BAGIAN B: PILIHAN GANDA KOMPLEKS -->
+      <div class="card-uji">
+        <h3>📊 Bagian B — Pilihan Ganda Kompleks (10 Soal)</h3>
+        <div class="warn">⚠️ Pilih SEMUA jawaban yang benar (bisa lebih dari satu)!</div>
+
+        <div class="soal" data-q="b1"><div class="q">1. Manakah yang termasuk syarat wajib sholat? (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b1" value="a"> a. Islam</label>
+          <label class="opt"><input type="checkbox" name="b1" value="b"> b. Baligh</label>
+          <label class="opt"><input type="checkbox" name="b1" value="c"> c. Berakal</label>
+          <label class="opt"><input type="checkbox" name="b1" value="d"> d. Menutup aurat</label>
+          <label class="opt"><input type="checkbox" name="b1" value="e"> e. Suci dari haid dan nifas</label></div>
+
+        <div class="soal" data-q="b2"><div class="q">2. Manakah yang termasuk rukun qauli (rukun ucapan)? (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b2" value="a"> a. Takbiratul ihram</label>
+          <label class="opt"><input type="checkbox" name="b2" value="b"> b. Membaca Al-Fatihah</label>
+          <label class="opt"><input type="checkbox" name="b2" value="c"> c. Ruku'</label>
+          <label class="opt"><input type="checkbox" name="b2" value="d"> d. Tasyahhud akhir</label>
+          <label class="opt"><input type="checkbox" name="b2" value="e"> e. Salam</label></div>
+
+        <div class="soal" data-q="b3"><div class="q">3. Manakah yang termasuk sunnah ab'ad? (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b3" value="a"> a. Tasyahhud awal</label>
+          <label class="opt"><input type="checkbox" name="b3" value="b"> b. Qunut Subuh</label>
+          <label class="opt"><input type="checkbox" name="b3" value="c"> c. Mengangkat tangan</label>
+          <label class="opt"><input type="checkbox" name="b3" value="d"> d. Shalawat Ibrahimiyah</label>
+          <label class="opt"><input type="checkbox" name="b3" value="e"> e. Bersedekap</label></div>
+
+        <div class="soal" data-q="b4"><div class="q">4. Manakah yang termasuk pembatal sholat? (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b4" value="a"> a. Berbicara dengan sengaja</label>
+          <label class="opt"><input type="checkbox" name="b4" value="b"> b. Gerakan banyak 3x berturut-turut</label>
+          <label class="opt"><input type="checkbox" name="b4" value="c"> c. Tersenyum dalam hati</label>
+          <label class="opt"><input type="checkbox" name="b4" value="d"> d. Berhadats</label>
+          <label class="opt"><input type="checkbox" name="b4" value="e"> e. Murtad</label></div>
+
+        <div class="soal" data-q="b5"><div class="q">5. Perbedaan sholat laki-laki dan perempuan terletak pada... (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b5" value="a"> a. Batasan aurat</label>
+          <label class="opt"><input type="checkbox" name="b5" value="b"> b. Posisi ruku' dan sujud</label>
+          <label class="opt"><input type="checkbox" name="b5" value="c"> c. Jumlah rakaat</label>
+          <label class="opt"><input type="checkbox" name="b5" value="d"> d. Aturan suara (jahr/sirr)</label>
+          <label class="opt"><input type="checkbox" name="b5" value="e"> e. Pengaturan shaf</label></div>
+
+        <div class="soal" data-q="b6"><div class="q">6. Manakah yang termasuk sunnah hai'at? (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b6" value="a"> a. Mengangkat tangan saat takbir</label>
+          <label class="opt"><input type="checkbox" name="b6" value="b"> b. Bersedekap</label>
+          <label class="opt"><input type="checkbox" name="b6" value="c"> c. Membaca amin</label>
+          <label class="opt"><input type="checkbox" name="b6" value="d"> d. Tasyahhud awal</label>
+          <label class="opt"><input type="checkbox" name="b6" value="e"> e. Duduk iftirasy</label></div>
+
+        <div class="soal" data-q="b7"><div class="q">7. Syarat sah sholat meliputi... (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b7" value="a"> a. Suci badan dari najis</label>
+          <label class="opt"><input type="checkbox" name="b7" value="b"> b. Menutup aurat</label>
+          <label class="opt"><input type="checkbox" name="b7" value="c"> c. Menghadap kiblat</label>
+          <label class="opt"><input type="checkbox" name="b7" value="d"> d. Masuk waktu</label>
+          <label class="opt"><input type="checkbox" name="b7" value="e"> e. Islam</label></div>
+
+        <div class="soal" data-q="b8"><div class="q">8. Dalil kewajiban sholat lima waktu terdapat dalam... (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b8" value="a"> a. Al-Qur'an</label>
+          <label class="opt"><input type="checkbox" name="b8" value="b"> b. Hadits</label>
+          <label class="opt"><input type="checkbox" name="b8" value="c"> c. Ijma' ulama</label>
+          <label class="opt"><input type="checkbox" name="b8" value="d"> d. Qiyas</label>
+          <label class="opt"><input type="checkbox" name="b8" value="e"> e. Istihsan</label></div>
+
+        <div class="soal" data-q="b9"><div class="q">9. Sholat yang dibaca dengan jahr (keras) pada dua rakaat pertama adalah... (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b9" value="a"> a. Subuh</label>
+          <label class="opt"><input type="checkbox" name="b9" value="b"> b. Zuhur</label>
+          <label class="opt"><input type="checkbox" name="b9" value="c"> c. Ashar</label>
+          <label class="opt"><input type="checkbox" name="b9" value="d"> d. Maghrib</label>
+          <label class="opt"><input type="checkbox" name="b9" value="e"> e. Isya</label></div>
+
+        <div class="soal" data-q="b10"><div class="q">10. Penyebab sujud sahwi adalah... (Pilih semua yang benar)</div>
+          <label class="opt"><input type="checkbox" name="b10" value="a"> a. Meninggalkan sunnah ab'ad</label>
+          <label class="opt"><input type="checkbox" name="b10" value="b"> b. Ragu jumlah rakaat</label>
+          <label class="opt"><input type="checkbox" name="b10" value="c"> c. Meninggalkan sunnah hai'at</label>
+          <label class="opt"><input type="checkbox" name="b10" value="d"> d. Kelebihan gerakan</label>
+          <label class="opt"><input type="checkbox" name="b10" value="e"> e. Meninggalkan rukun</label></div>
+      </div>
+
+      <!-- BAGIAN C: BENAR/SALAH -->
+      <div class="card-uji">
+        <h3>✅ Bagian C — Benar/Salah (5 Soal)</h3>
+        <div class="warn">⚠️ Pilih Benar atau Salah untuk setiap pernyataan!</div>
+
+        <div class="soal" data-q="c1"><div class="q">1. Meninggalkan sunnah hai'at memerlukan sujud sahwi.</div>
+          <label class="opt"><input type="radio" name="c1" value="benar"> Benar</label>
+          <label class="opt"><input type="radio" name="c1" value="salah"> Salah</label></div>
+
+        <div class="soal" data-q="c2"><div class="q">2. Perempuan wajib melirihkan (sirr) suara saat sholat berjamaah di hadapan laki-laki asing.</div>
+          <label class="opt"><input type="radio" name="c2" value="benar"> Benar</label>
+          <label class="opt"><input type="radio" name="c2" value="salah"> Salah</label></div>
+
+        <div class="soal" data-q="c3"><div class="q">3. Qunut witir dibaca setiap malam sepanjang tahun.</div>
+          <label class="opt"><input type="radio" name="c3" value="benar"> Benar</label>
+          <label class="opt"><input type="radio" name="c3" value="salah"> Salah</label></div>
+
+        <div class="soal" data-q="c4"><div class="q">4. Membaca surat setelah Al-Fatihah pada rakaat pertama dan kedua hukumnya sunnah hai'at.</div>
+          <label class="opt"><input type="radio" name="c4" value="benar"> Benar</label>
+          <label class="opt"><input type="radio" name="c4" value="salah"> Salah</label></div>
+
+        <div class="soal" data-q="c5"><div class="q">5. Jika seseorang ragu apakah telah berhadats, maka sholatnya batal.</div>
+          <label class="opt"><input type="radio" name="c5" value="benar"> Benar</label>
+          <label class="opt"><input type="radio" name="c5" value="salah"> Salah</label></div>
+      </div>
+
+      <!-- BAGIAN D: MENJODOHKAN -->
+      <div class="card-uji">
+        <h3>🔗 Bagian D — Menjodohkan (5 Soal)</h3>
+        <div class="warn">⚠️ Jodohkan pernyataan di kiri dengan jawaban yang tepat di kanan!</div>
+
+        <div class="soal" data-q="d1">
+          <div class="q">Pilih jawaban yang tepat untuk setiap pernyataan:</div>
+          <div style="margin-top:10px">
+            <label style="font-weight:400">1. Rukun qalbi (rukun hati)</label>
+            <select id="d1">
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">a. Niat</option>
+              <option value="b">b. Takbiratul ihram</option>
+              <option value="c">c. Ruku'</option>
+              <option value="d">d. Sujud</option>
+              <option value="e">e. Salam</option>
+            </select>
+          </div>
+          <div style="margin-top:10px">
+            <label style="font-weight:400">2. Sunnah ab'ad yang dibaca pada separuh akhir Ramadhan</label>
+            <select id="d2">
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">a. Tasyahhud awal</option>
+              <option value="b">b. Qunut witir</option>
+              <option value="c">c. Shalawat Ibrahimiyah</option>
+              <option value="d">d. Doa iftitah</option>
+              <option value="e">e. Ta'awwudz</option>
+            </select>
+          </div>
+          <div style="margin-top:10px">
+            <label style="font-weight:400">3. Pembatal sholat karena keluar dari Islam</label>
+            <select id="d3">
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">a. Al-Kalam</option>
+              <option value="b">b. Al-Harakah</option>
+              <option value="c">c. Al-Hadats</option>
+              <option value="d">d. Ar-Riddah</option>
+              <option value="e">e. Adh-Dhahik</option>
+            </select>
+          </div>
+          <div style="margin-top:10px">
+            <label style="font-weight:400">4. Posisi duduk perempuan saat tasyahhud akhir</label>
+            <select id="d4">
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">a. Iftirasy</option>
+              <option value="b">b. Tawarruk modifikasi</option>
+              <option value="c">c. Bersila</option>
+              <option value="d">d. Tegak</option>
+              <option value="e">e. Berbaring</option>
+            </select>
+          </div>
+          <div style="margin-top:10px">
+            <label style="font-weight:400">5. Sholat yang terdiri dari 3 rakaat</label>
+            <select id="d5">
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">a. Subuh</option>
+              <option value="b">b. Zuhur</option>
+              <option value="c">c. Ashar</option>
+              <option value="d">d. Maghrib</option>
+              <option value="e">e. Isya</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasilBox">
+        <div style="color:#d9ecdf">📊 HASIL UJIAN TENGAH SEMESTER</div>
+        <div class="nilai" id="nilaiAkhir">0</div>
+        <div class="rincian" id="rincianSkor">
+          Bagian A (PG): 0/40 | Bagian B (PGK): 0/30 | Bagian C (B/S): 0/10 | Bagian D (Jodoh): 0/20
+        </div>
+        <div class="predikat" id="predikat" style="display:none">—</div>
+        <div class="feedback" id="feedback" style="display:none"></div>
+        <div class="status-kirim" id="statusKirim"></div>
+      </div>
+
+      <!-- AKSI -->
+      <div class="card-uji">
+        <button type="button" class="btn btn-kirim" onclick="kirimJawaban()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <div class="btn-group">
+          <button type="button" class="btn b-pdf" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="btn b-skor" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="btn b-dosen" onclick="kirimEmailPenulis()">✉️ KIRIM EMAIL PENULIS</button>
+          <button type="button" class="btn b-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+        </div>
+        <p style="font-size:.8rem;color:var(--abu);margin-top:12px">✉️ Hasil ujian terkirim sebagai email terformat rapi (template: table) ke <b>rahmadinadesfia@gmail.com</b> melalui formSubmit.co.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOT NAV ================= -->
+<div class="foot-nav">
+  <div class="wrap">
+    <a href="7.html">← Pertemuan 7: Pembatal Sholat</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="9.html">Pertemuan 9: Menyikapi Hal yang Tertinggal →</a>
+  </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div>© 2026 Desfia Rahmadina, S.H — Ponpes Abi Center | Buku: <b>Matan Ghayah Wa Taqrib</b></div>
+  <div style="margin-top:8px">📧 <a href="mailto:rahmadinadesfia@gmail.com">rahmadinadesfia@gmail.com</a> | <a href="index.html">Beranda</a> | <a href="index.html#respon">Respon Pembaca</a></div>
+</footer>
+
+<script>
+/* =========================================================
+   UJIAN TENGAH SEMESTER — MATAN GHAYAH WA TAQRIB
+   Email tujuan : rahmadinadesfia@gmail.com (formSubmit.co)
+   ========================================================= */
+const EMAIL_TUJUAN = "rahmadinadesfia@gmail.com";
+
+// Kunci Jawaban
+const KEY_A = { a1:"b", a2:"c", a3:"b", a4:"b", a5:"b", a6:"b", a7:"b", a8:"a", a9:"b", a10:"b", a11:"b", a12:"c", a13:"b", a14:"b", a15:"c", a16:"a", a17:"c", a18:"c", a19:"c", a20:"c" };
+const KEY_B = { 
+  b1:["a","b","c","e"], 
+  b2:["a","b","d","e"], 
+  b3:["a","b","d"], 
+  b4:["a","b","d","e"], 
+  b5:["a","b","d","e"], 
+  b6:["a","b","c","e"], 
+  b7:["a","b","c","d"], 
+  b8:["a","b","c"], 
+  b9:["a","d","e"], 
+  b10:["a","b","d"] 
+};
+const KEY_C = { c1:"salah", c2:"benar", c3:"salah", c4:"benar", c5:"salah" };
+const KEY_D = { d1:"a", d2:"b", d3:"d", d4:"b", d5:"d" };
+
+let skorA = 0, skorB = 0, skorC = 0, skorD = 0, sudahDikoreksi = false;
+
+function val(id){ return document.getElementById(id).value.trim(); }
+
+function validasi(){
+  if(!val("dNama")) return "Nama Lengkap wajib diisi!";
+  if(!val("dNim")) return "NIS / NIM wajib diisi!";
+  
+  // Validasi Bagian A
+  for(let i=1; i<=20; i++){
+    if(!document.querySelector(`input[name="a${i}"]:checked`))
+      return `Soal Pilihan Ganda No. ${i} belum dijawab!`;
+  }
+  
+  // Validasi Bagian B
+  for(let i=1; i<=10; i++){
+    if(!document.querySelectorAll(`input[name="b${i}"]:checked`).length)
+      return `Soal Pilihan Ganda Kompleks No. ${i} belum dijawab!`;
+  }
+  
+  // Validasi Bagian C
+  for(let i=1; i<=5; i++){
+    if(!document.querySelector(`input[name="c${i}"]:checked`))
+      return `Soal Benar/Salah No. ${i} belum dijawab!`;
+  }
+  
+  // Validasi Bagian D
+  for(let i=1; i<=5; i++){
+    if(!document.getElementById(`d${i}`).value)
+      return `Soal Menjodohkan No. ${i} belum dijawab!`;
+  }
+  
+  return null;
+}
+
+function koreksi(){
+  // Koreksi Bagian A (PG) - 2 poin per soal
+  skorA = 0;
+  for(let i=1; i<=20; i++){
+    const ans = document.querySelector(`input[name="a${i}"]:checked`).value;
+    if(ans === KEY_A[`a${i}`]) skorA += 2;
+  }
+  
+  // Koreksi Bagian B (PGK) - 3 poin per soal
+  skorB = 0;
+  for(let i=1; i<=10; i++){
+    const selected = Array.from(document.querySelectorAll(`input[name="b${i}"]:checked`)).map(cb => cb.value).sort();
+    const correct = KEY_B[`b${i}`].sort();
+    const isCorrect = selected.length === correct.length && selected.every((v, idx) => v === correct[idx]);
+    if(isCorrect) skorB += 3;
+  }
+  
+  // Koreksi Bagian C (B/S) - 2 poin per soal
+  skorC = 0;
+  for(let i=1; i<=5; i++){
+    const ans = document.querySelector(`input[name="c${i}"]:checked`).value;
+    if(ans === KEY_C[`c${i}`]) skorC += 2;
+  }
+  
+  // Koreksi Bagian D (Menjodohkan) - 4 poin per soal
+  skorD = 0;
+  for(let i=1; i<=5; i++){
+    const ans = document.getElementById(`d${i}`).value;
+    if(ans === KEY_D[`d${i}`]) skorD += 4;
+  }
+  
+  const totalSkor = skorA + skorB + skorC + skorD;
+  
+  document.getElementById("nilaiAkhir").textContent = totalSkor;
+  document.getElementById("rincianSkor").innerHTML = 
+    `Bagian A (PG): <b>${skorA}/40</b> | Bagian B (PGK): <b>${skorB}/30</b> | Bagian C (B/S): <b>${skorC}/10</b> | Bagian D (Jodoh): <b>${skorD}/20</b>`;
+  
+  const pred = document.getElementById("predikat");
+  pred.style.display = "inline-block";
+  if(totalSkor >= 80){ pred.textContent = "🏆 Mumtaz (Sangat Baik)"; }
+  else if(totalSkor >= 65){ pred.textContent = "👍 Jayyid Jiddan (Baik Sekali)"; }
+  else if(totalSkor >= 50){ pred.textContent = "🙂 Jayyid (Baik)"; }
+  else { pred.textContent = "📚 Perlu Remedial / Mengulang"; }
+  
+  sudahDikoreksi = true;
+}
+
+function buatData(mode){
+  const fd = new FormData();
+  const totalSkor = skorA + skorB + skorC + skorD;
+  fd.append("_subject", mode==="koreksi"
+    ? `Hasil UTS Matan Ghayah Wa Taqrib — ${val("dNama")} — Skor ${totalSkor}/100`
+    : `Kirim Ulang Skor UTS — ${val("dNama")} — Skor ${totalSkor}/100`);
+  fd.append("_template", "table");
+  fd.append("_captcha", "false");
+  fd.append("Nama", val("dNama"));
+  fd.append("NIS/NIM", val("dNim"));
+  fd.append("Tanggal Ujian", val("dTgl") || new Date().toLocaleDateString("id-ID"));
+  fd.append("Asal Pesantren/Institusi", val("dAsal") || "-");
+  fd.append("Jenjang", val("dJenjang") || "-");
+  fd.append("Kelas/Halaqah", val("dKelas") || "-");
+  
+  // Bagian A
+  for(let i=1; i<=20; i++){
+    const ans = document.querySelector(`input[name="a${i}"]:checked`).value.toUpperCase();
+    fd.append(`PG ${i}`, ans + (ans===KEY_A[`a${i}`].toUpperCase() ? " (✔)" : " (✘)"));
+  }
+  
+  // Bagian B
+  for(let i=1; i<=10; i++){
+    const selected = Array.from(document.querySelectorAll(`input[name="b${i}"]:checked`)).map(cb => cb.value.toUpperCase()).join(", ");
+    fd.append(`PG Kompleks ${i}`, selected);
+  }
+  
+  // Bagian C
+  for(let i=1; i<=5; i++){
+    const ans = document.querySelector(`input[name="c${i}"]:checked`).value;
+    fd.append(`Benar/Salah ${i}`, ans);
+  }
+  
+  // Bagian D
+  for(let i=1; i<=5; i++){
+    const ans = document.getElementById(`d${i}`).value;
+    fd.append(`Menjodohkan ${i}`, ans);
+  }
+  
+  fd.append("Skor Bagian A (PG)", skorA + " / 40");
+  fd.append("Skor Bagian B (PGK)", skorB + " / 30");
+  fd.append("Skor Bagian C (B/S)", skorC + " / 10");
+  fd.append("Skor Bagian D (Jodoh)", skorD + " / 20");
+  fd.append("Total Skor", totalSkor + " / 100");
+  fd.append("Sumber", "8.html — UTS Matan Ghayah Wa Taqrib");
+  return fd;
+}
+
+async function kirim(mode){
+  const st = document.getElementById("statusKirim");
+  st.className = "status-kirim"; st.textContent = "⏳ Mengirim jawaban...";
+  try{
+    const res = await fetch("https://formsubmit.co/ajax/" + EMAIL_TUJUAN, {
+      method:"POST", body: buatData(mode)
+    });
+    if(res.ok){ st.className="status-kirim ok"; st.textContent = "✅ Jawaban terkirim ke " + EMAIL_TUJUAN + " sebagai email baru terformat rapi."; }
+    else throw new Error();
+  }catch(e){
+    st.className="status-kirim err";
+    st.textContent = "❌ Gagal mengirim. Pastikan koneksi internet, atau aktifkan dulu email di formSubmit.co. Jawaban tetap tersimpan di layar Anda.";
+  }
+}
+
+function kirimJawaban(){
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  koreksi();
+  kirim("koreksi");
+  document.getElementById("hasilBox").scrollIntoView({behavior:"smooth"});
+}
+
+function kirimEmailPenulis(){
+  if(!sudahDikoreksi) koreksi();
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  kirim("ulang");
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  if(!sudahDikoreksi) koreksi();
+  const totalSkor = skorA + skorB + skorC + skorD;
+  const isi =
+`HASIL UJIAN TENGAH SEMESTER — MATAN GHAYAH WA TAQRIB
+Buku: Matan Ghayah Wa Taqrib — Desfia Rahmadina, S.H
+----------------------------------------------
+Nama        : ${val("dNama") || "-"}
+NIS/NIM     : ${val("dNim") || "-"}
+Tanggal     : ${val("dTgl") || new Date().toLocaleDateString("id-ID")}
+Asal        : ${val("dAsal") || "-"}
+Jenjang     : ${val("dJenjang") || "-"}
+Kelas       : ${val("dKelas") || "-"}
+----------------------------------------------
+Bagian A (Pilihan Ganda)      : ${skorA} / 40
+Bagian B (Pilihan Ganda Kompleks) : ${skorB} / 30
+Bagian C (Benar/Salah)        : ${skorC} / 10
+Bagian D (Menjodohkan)        : ${skorD} / 20
+----------------------------------------------
+TOTAL SKOR                    : ${totalSkor} / 100
+Predikat                      : ${document.getElementById("predikat").textContent}`;
+  const blob = new Blob([isi], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "Skor_UTS_" + (val("dNama") || "Peserta").replace(/\s+/g,"_") + ".txt";
+  a.click();
+}
+
+function mulaiUlang(){
+  if(!confirm("🔄 Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.getElementById("formUji").reset();
+  skorA = 0; skorB = 0; skorC = 0; skorD = 0; sudahDikoreksi = false;
+  document.getElementById("nilaiAkhir").textContent = "0";
+  document.getElementById("rincianSkor").innerHTML = "Bagian A (PG): 0/40 | Bagian B (PGK): 0/30 | Bagian C (B/S): 0/10 | Bagian D (Jodoh): 0/20";
+  document.getElementById("predikat").style.display = "none";
+  document.getElementById("feedback").style.display = "none";
+  document.getElementById("statusKirim").textContent = "";
+  document.getElementById("formUji").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>

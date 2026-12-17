@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Rukun Sholat — Matan Ghayah Wa Taqrib</title>
+<meta name="description" content="Pertemuan 3 buku Matan Ghayah Wa Taqrib: 13 rukun sholat menurut madzhab Syafi'i, pembagian rukun qalbi-fi'li-qalbi, tuma'ninah, dalil Qur'an-Hadits, tabel perbandingan, studi kasus, dan uji formatif.">
+<style>
+  :root{
+    --hijau:#0d5c46; --hijau-tua:#083b2d; --hijau-muda:#e7f3ee;
+    --emas:#c9a227; --emas-muda:#f6e9c8; --teks:#22302b; --abu:#6b7a74;
+    --merah:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--teks);background:#fbfdfc;line-height:1.7}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--hijau-tua)}
+  a{color:var(--hijau);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  section{padding:48px 0}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--hijau-tua);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 20px}
+  nav .brand{color:#fff;font-weight:700;font-size:.95rem}
+  nav .brand span{color:var(--emas)}
+  nav ul{list-style:none;display:flex;gap:16px;flex-wrap:wrap}
+  nav ul a{color:#dff0e8;font-size:.9rem}
+  nav ul a:hover{color:var(--emas);text-decoration:none}
+
+  .hero{background:linear-gradient(135deg,var(--hijau-tua),var(--hijau));color:#fff;padding:56px 0}
+  .hero .tag{display:inline-block;background:var(--emas);color:var(--hijau-tua);font-weight:700;padding:6px 16px;border-radius:30px;font-size:.85rem;letter-spacing:1px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{color:#d9ecdf;max-width:760px}
+  .hero .btns{margin-top:24px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:36px;font-weight:700;font-size:.92rem;margin:4px 8px 4px 0;transition:.25s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau-tua)}
+  .btn-emas:hover{background:#e0b83a;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #fff;color:#fff;background:transparent}
+  .btn-outline:hover{background:#fff;color:var(--hijau-tua)}
+
+  .matan{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px 28px;margin:26px 0;box-shadow:0 10px 26px rgba(8,59,45,.25)}
+  .matan .lbl{color:var(--emas);font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+  .matan .ar{direction:rtl;text-align:right;font-size:1.5rem;line-height:2.1;font-family:Georgia,'Traditional Arabic',serif;margin:12px 0;color:#fdf6e3}
+  .matan .terjemah{font-style:italic;color:#cfe6da;font-size:.95rem;border-top:1px dashed rgba(255,255,255,.3);padding-top:12px}
+  .dalil{background:#fff;border:1px solid #e2ede7;border-left:6px solid var(--emas);border-radius:10px;padding:18px 22px;margin:16px 0}
+  .dalil .ar{direction:rtl;text-align:right;font-size:1.35rem;line-height:2.1;font-family:Georgia,serif;color:var(--hijau-tua)}
+  .dalil .arti{font-style:italic;color:#3c4d45;margin:8px 0}
+  .dalil .sumber{font-size:.82rem;color:var(--abu);font-weight:700}
+
+  .box{border-radius:12px;padding:22px 24px;margin:22px 0}
+  .box h4{font-size:1.05rem;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-left:6px solid var(--hijau)}
+  .box-kasus{background:#fdf7ea;border-left:6px solid var(--emas)}
+  .box-refleksi{background:#eef6ff;border-left:6px solid #2e77b3}
+  .box-tips{background:#f0fbf4;border-left:6px solid #2f9e63}
+  .box-peringatan{background:#fdeeea;border-left:6px solid var(--merah)}
+  .box ul,.box ol{margin-left:20px}
+  .box li{margin:6px 0}
+  .video{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.35);border-radius:10px;padding:34px 16px;margin:14px 0;font-size:1.1rem}
+  .video small{color:#bcd9cd}
+
+  .sec-head{margin-bottom:18px}
+  .sec-head .kick{color:var(--emas);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+  .sec-head h2{font-size:1.6rem;margin-top:4px}
+  .sec-head h3{font-size:1.25rem;margin-top:34px;padding-bottom:6px;border-bottom:2px solid var(--emas-muda)}
+  .sec-head h4{font-size:1.05rem;margin-top:22px;color:var(--hijau)}
+  .teks p{margin-bottom:14px;color:#37473f}
+  .teks ul,.teks ol{margin:0 0 14px 22px;color:#37473f}
+  .teks li{margin:5px 0}
+  .teks b{color:var(--hijau-tua)}
+
+  .tbl-wrap{overflow-x:auto;margin:18px 0}
+  table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 4px 16px rgba(13,92,70,.08);border-radius:10px;overflow:hidden;font-size:.9rem}
+  th{background:var(--hijau);color:#fff;text-align:left;padding:11px 14px}
+  td{padding:10px 14px;border-bottom:1px solid #eef4f0;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fbf9}
+  tr:last-child td{border-bottom:none}
+
+  .foot-nav{background:var(--hijau-muda);padding:26px 0}
+  .foot-nav .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  #ujian{background:#f4f8f6;border-top:4px solid var(--emas)}
+  .ujian-head{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:24px 28px;margin-bottom:26px}
+  .ujian-head h2{color:#fff;font-size:1.4rem}
+  .ujian-head p{color:#d9ecdf;font-size:.9rem;margin-top:6px}
+  .card-uji{background:#fff;border-radius:12px;box-shadow:0 4px 16px rgba(8,59,45,.08);padding:24px;margin-bottom:22px}
+  .card-uji h3{font-size:1.15rem;margin-bottom:14px;color:var(--hijau)}
+  .warn{background:#fdeeea;color:var(--merah);border:1px solid #f3c4bb;border-radius:8px;padding:10px 14px;font-size:.88rem;font-weight:700;margin-bottom:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:700;font-size:.85rem;margin-bottom:4px;color:var(--hijau-tua)}
+  input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid #cfdcd5;border-radius:8px;font-family:inherit;font-size:.92rem;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{border:1px solid #e2ede7;border-radius:10px;padding:16px 18px;margin-bottom:14px;background:#fbfdfc}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opt{display:block;font-weight:400;font-size:.9rem;padding:7px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--hijau-muda)}
+  .opt input{width:auto;margin-right:8px}
+  .essay textarea{margin-top:4px}
+  .essay .q{font-weight:700;margin-bottom:8px}
+
+  .hasil{text-align:center;background:var(--hijau-tua);color:#fff;border-radius:14px;padding:28px;margin:22px 0}
+  .hasil .nilai{font-size:3.2rem;font-weight:800;color:var(--emas);font-family:Georgia,serif}
+  .hasil .rincian{font-size:.95rem;color:#d9ecdf;margin-top:6px}
+  .hasil .predikat{display:inline-block;margin-top:10px;background:var(--emas);color:var(--hijau-tua);font-weight:800;padding:6px 18px;border-radius:30px}
+  .feedback{text-align:left;background:#fff;border-radius:10px;padding:16px 20px;margin-top:16px;font-size:.88rem}
+  .feedback div{padding:5px 0;border-bottom:1px dashed #e2ede7}
+  .benar{color:#2f9e63;font-weight:700}
+  .salah{color:var(--merah);font-weight:700}
+  .status-kirim{margin-top:12px;font-weight:700;font-size:.9rem}
+  .status-kirim.ok{color:#2f9e63}
+  .status-kirim.err{color:var(--merah)}
+
+  .btn-kirim{background:var(--hijau);color:#fff;font-size:1rem;padding:14px 26px;width:100%}
+  .btn-kirim:hover{background:var(--hijau-tua)}
+  .btn-group{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn-group .btn{margin:0;flex:1 1 auto;text-align:center;font-size:.82rem}
+  .b-pdf{background:var(--emas);color:var(--hijau-tua)}
+  .b-skor{background:#2e77b3;color:#fff}
+  .b-dosen{background:var(--merah);color:#fff}
+  .b-reset{background:#8a9a92;color:#fff}
+
+  footer{background:#05271d;color:#9dbcb0;text-align:center;padding:28px 20px;font-size:.85rem}
+  footer a{color:var(--emas)}
+
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}.matan .ar,.dalil .ar{font-size:1.15rem}}
+  @media print{
+    nav,.hero .btns,.btn-group,.btn-kirim,.no-print,.foot-nav{display:none!important}
+    .hero{background:#fff;color:#000;padding:20px 0}
+    .hero h1,.hero p{color:#000}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="wrap">
+    <div class="brand">📖 MATAN <span>GHAYAH WA TAQRIB</span> — Pertemuan 3</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Isi</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#respon">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">PERTEMUAN 3</span>
+    <h1>Rukun Sholat</h1>
+    <p>Mengupas tuntas <b>13 rukun sholat</b> menurut madzhab Syafi'i — dari niat, takbiratul ihram, membaca Al-Fatihah, ruku', i'tidal, sujud, hingga salam — beserta pembagian rukun <i>qalbi, fi'li, qauli</i>, makna <b>tuma'ninah</b>, dalil-dalil otentik, dan contoh penerapan dalam kehidupan sehari-hari.</p>
+    <div class="btns">
+      <a class="btn btn-emas" href="#m1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline" href="#ujian">📋 Kerjakan Uji Formatif</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PENDAHULUAN ================= -->
+<section id="m1">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Pendahuluan</div>
+      <h2>Rukun Sholat: Tulang Punggung Ibadah yang Tidak Boleh Ditinggalkan</h2>
+    </div>
+    <p>Setelah memahami syarat wajib dan syarat sah (Pertemuan 2), langkah logis berikutnya dalam mempelajari fiqih sholat adalah mengenal <b>rukun-rukunnya</b>. Jika syarat adalah "prasyarat" sebelum sholat dimulai, maka <b>rukun adalah bagian dari sholat itu sendiri</b> — ia adalah "tulang punggung" yang bila satu saja ditinggalkan (sengaja maupun lupa), sholat menjadi <b>tidak sah</b> dan wajib diulang.</p>
+    <p>Imam Abu Syuja' dalam matan <i>Ghayat al-Ikhtisar</i> merumuskan rukun-rukun ini secara sistematis. Para ulama Syafi'iyah — seperti Imam an-Nawawi dalam <i>Al-Majmu'</i> dan <i>Raudhatuth Thalibin</i> — menetapkan bahwa rukun sholat ada <b>tiga belas (13)</b>, yang terbagi menjadi tiga kategori: <i>rukun qalbi</i> (hati), <i>rukun fi'li</i> (perbuatan), dan <i>rukun qauli</i> (ucapan).</p>
+
+    <div class="matan">
+      <div class="lbl">📜 Kutipan Matan — Kitab Ash-Shalah (Lanjutan)</div>
+      <div class="ar">أَرْكَانُ الصَّلَاةِ ثَلَاثَةَ عَشَرَ رُكْنًا: النِّيَّةُ، وَالْقِيَامُ فِي الْفَرْضِ، وَتَكْبِيرَةُ الْإِحْرَامِ، وَقِرَاءَةُ الْفَاتِحَةِ، وَالرُّكُوعُ، وَالِاعْتِدَالُ، وَالسُّجُودُ مَرَّتَيْنِ، وَالْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ، وَالْجُلُوسُ الْأَخِيرُ، وَالتَّشَهُّدُ الْأَخِيرُ، وَالصَّلَاةُ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَالسَّلَامُ الْأَوَّلُ، وَالتَّرْتِيبُ</div>
+      <div class="terjemah">"Rukun sholat ada tiga belas: niat, berdiri bagi sholat fardhu, takbiratul ihram, membaca Al-Fatihah, ruku', i'tidal, sujud dua kali, duduk di antara dua sujud, duduk tasyahhud akhir, membaca tasyahhud akhir, membaca shalawat atas Nabi ﷺ, salam pertama, dan tertib (berurutan)."</div>
+    </div>
+
+    <p>Pernyataan matan ini menjadi kerangka utama pembahasan kita. Setiap rukun memiliki <b>dalil khusus</b>, <b>syarat pelaksanaan</b>, dan <b>konsekuensi hukum</b> bila ditinggalkan. Pertemuan ketiga ini akan mengupas ketigabelas rukun tersebut secara rinci, lengkap dengan tabel perbandingan, studi kasus, dan tips praktis untuk santri dan muslim awam.</p>
+  </div>
+</section>
+
+<!-- ================= VIDEO ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="video">
+      <h3 style="color:var(--emas)">🎬 Video: Praktik 13 Rukun Sholat dengan Tuma'ninah</h3>
+      <div class="ph">▶️ [ Ruang untuk embed video YouTube — ganti dengan link video Anda ]</div>
+      <small>Sumber: YouTube / Kanal Ponpes Abi Center</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KONSEP KUNCI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="box box-konsep">
+      <h4>🔑 Konsep Kunci</h4>
+      <ul>
+        <li><b>Rukun (<i>rukun</i>):</b> Bagian esensial dari suatu ibadah yang bila ditinggalkan — sengaja maupun lupa — menyebabkan ibadah tersebut <b>tidak sah</b>. Berbeda dengan sunnah yang bila ditinggalkan hanya mengurangi kesempurnaan.</li>
+        <li><b>Rukun Qalbi:</b> Rukun yang dilakukan oleh <b>hati</b> (niat). Hanya satu: niat.</li>
+        <li><b>Rukun Fi'li:</b> Rukun yang berupa <b>perbuatan fisik</b>: berdiri, ruku', i'tidal, sujud, duduk, dll.</li>
+        <li><b>Rukun Qauli:</b> Rukun yang berupa <b>ucapan/lafadz</b>: takbiratul ihram, membaca Al-Fatihah, tasyahhud, shalawat, salam.</li>
+        <li><b>Tuma'ninah:</b> Tenang sejenak dalam setiap gerakan sholat hingga setiap anggota badan kembali pada posisi diam. <b>Tuma'ninah adalah rukun</b> — tanpanya, sholat tidak sah menurut jumhur ulama (termasuk Syafi'iyah).</li>
+        <li><b>Tertib:</b> Melaksanakan rukun-rukun secara <b>berurutan</b> sesuai urutan yang ditetapkan syariat.</li>
+      </ul>
+    </div>
+
+    <div class="box box-kasus">
+      <h4>📖 Studi Kasus 1: Sholat Terburu-buru Tanpa Tuma'ninah</h4>
+      <p>Di sebuah kantor, seorang karyawan bernama Pak Rudi terbiasa sholat Zuhur di musholla kantor. Karena dikejar deadline pekerjaan, ia sering sholat dengan gerakan sangat cepat — ruku' hanya 1 detik, sujud seperti "patuk ayam", i'tidal hampir tidak terlihat. Seorang rekan yang pernah belajar fiqih di pesantren menasihatinya dengan lembut: "Pak, sholat itu ada <b>tuma'ninah</b>. Kalau tidak tenang sejenak di setiap gerakan, sholatnya tidak sah menurut madzhab Syafi'i." Pak Rudi tersadar, lalu mulai memperbaiki sholatnya dengan melatih tuma'ninah minimal selama membaca <i>"Subhanallah"</i> sekali di setiap rukun fi'li.</p>
+      <p><b>Pelajaran:</b> Sholat yang sah bukan diukur dari kecepatan, tetapi dari ketenangan dan kepatuhan pada rukun. Rasulullah ﷺ bersabda: <i>"Sholatlah sebagaimana kalian melihat aku sholat."</i> (HR. Bukhari no. 631).</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <h4>💭 Refleksi untuk Santri dan Guru Indonesia</h4>
+      <p>Di Indonesia, budaya "sholat cepat" karena alasan pekerjaan atau antrian musholla masih sering dijumpai. Padahal, tuma'ninah adalah <b>rukun</b>, bukan sunnah. Guru dan dai perlu menanamkan pemahaman ini dengan bijak: bukan untuk menyalahkan, tetapi untuk <b>mengajak memperbaiki</b>. Pesantren dapat menjadikan pelatihan tuma'ninah sebagai bagian dari kurikulum tahsinul ibadah, dengan metode: hitung detik, baca tasbih pelan, dan rekam video untuk evaluasi diri.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3.1 PEMBAGIAN RUKUN ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.1</div>
+      <h2>Pembagian Rukun Sholat: Qalbi, Fi'li, dan Qauli</h2>
+    </div>
+    <p>Para ulama Syafi'iyah membagi 13 rukun sholat menjadi tiga kategori berdasarkan "organ" yang melaksanakannya. Pembagian ini membantu santri memahami <b>dimensi lahir dan batin</b> dari sholat secara utuh.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Kategori</th><th>Arti</th><th>Jumlah</th><th>Contoh Rukun</th></tr>
+        <tr><td><b>Rukun Qalbi</b> (قلبي)</td><td>Rukun yang dilakukan oleh <b>hati</b></td><td>1</td><td>Niat</td></tr>
+        <tr><td><b>Rukun Fi'li</b> (فعلي)</td><td>Rukun yang berupa <b>perbuatan fisik</b></td><td>7</td><td>Berdiri, ruku', i'tidal, sujud (2x), duduk di antara dua sujud, duduk tasyahhud akhir, tertib</td></tr>
+        <tr><td><b>Rukun Qauli</b> (قولي)</td><td>Rukun yang berupa <b>ucapan/lafadz</b></td><td>5</td><td>Takbiratul ihram, membaca Al-Fatihah, tasyahhud akhir, shalawat Nabi, salam pertama</td></tr>
+      </table>
+    </div>
+
+    <p><b>Catatan penting:</b> "Tertib" (berurutan) adalah rukun yang bersifat <i>idhafi</i> (relatif) — ia bukan perbuatan atau ucapan tersendiri, melainkan <b>cara mengurutkan</b> seluruh rukun lainnya. Inilah yang membedakan sholat dari sekadar kumpulan gerakan acak.</p>
+
+    <div class="box box-tips">
+      <h4>💡 Cara Mudah Menghafal 13 Rukun</h4>
+      <ol>
+        <li><b>1 Qalbi:</b> Niat (di hati)</li>
+        <li><b>5 Qauli:</b> Takbir → Fatihah → Tasyahhud → Shalawat → Salam</li>
+        <li><b>7 Fi'li:</b> Berdiri → Ruku' → I'tidal → Sujud 1 → Duduk → Sujud 2 → Duduk Tasyahhud Akhir</li>
+        <li><b>+ 1 Tertib:</b> Semua harus berurutan</li>
+      </ol>
+      <p>Jumlah: 1 + 5 + 7 = 13 rukun. Hafalkan dengan irama: <i>"Niat, Takbir, Fatihah, Ruku', I'tidal, Sujud, Duduk, Sujud, Duduk Akhir, Tasyahhud, Shalawat, Salam, Tertib."</i></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3.2 RUKUN QALBI ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.2</div>
+      <h2>Rukun 1: Niat (النية) — Rukun Qalbi</h2>
+    </div>
+    <p>Niat adalah <b>rukun pertama dan satu-satunya rukun qalbi</b>. Letaknya di <b>hati</b>, bukan di lisan. Mengucapkan niat dengan lisan (<i>talaffudz bin-niyyah</i>) hukumnya <b>sunnah</b> menurut madzhab Syafi'i — bukan rukun — karena membantu menghadirkan hati.</p>
+
+    <h3>3.2.1 Definisi Niat</h3>
+    <p>Secara bahasa, niat berarti <i>al-qashd</i> (keinginan/kehendak). Secara istilah fiqih, niat adalah <b>"kehendak hati untuk melakukan suatu ibadah karena Allah ﷻ"</b>. Imam an-Nawawi dalam <i>Al-Majmu'</i> menjelaskan: <i>"Niat adalah maksud hati untuk melakukan ibadah sebagai bentuk taqarrub (pendekatan diri) kepada Allah."</i></p>
+
+    <h3>3.2.2 Tiga Unsur Niat Sholat Fardhu</h3>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Unsur Niat</th><th>Keterangan</th><th>Contoh (Sholat Zuhur)</th></tr>
+        <tr><td><b>1. Qashd al-fi'l</b> (Niat melakukan perbuatan)</td><td>Menghendaki sholat</td><td>"Aku sholat..."</td></tr>
+        <tr><td><b>2. Ta'ayyun</b> (Menentukan jenis sholat)</td><td>Menyebut nama sholat</td><td>"...Zuhur..."</td></tr>
+        <tr><td><b>3. Ta'abbud</b> (Niat karena Allah)</td><td>Menyebut "fardhu" atau "lillahi ta'ala"</td><td>"...fardhu lillahi ta'ala."</td></tr>
+      </table>
+    </div>
+
+    <h3>3.2.3 Waktu Niat</h3>
+    <p>Niat harus <b>berbarengan dengan takbiratul ihram</b> — tidak boleh didahului atau diakhirkan. Inilah mengapa niat dan takbiratul ihram disebut <b>"dua rukun yang tidak terpisahkan"</b>. Jika seseorang bertakbir dulu baru berniat, atau berniat lama sebelum takbir, sholatnya tidak sah.</p>
+
+    <div class="dalil">
+      <div class="ar">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى</div>
+      <div class="arti">"Sesungguhnya amal-amal itu tergantung pada niatnya, dan sesungguhnya setiap orang akan mendapatkan apa yang ia niatkan."</div>
+      <div class="sumber">HR. Bukhari no. 1 & Muslim no. 1907 (Hadits Arbain no. 1 Imam an-Nawawi)</div>
+    </div>
+
+    <div class="box box-peringatan">
+      <h4>⚠️ Kesalahan Umum tentang Niat</h4>
+      <ul>
+        <li><b>Menganggap niat harus dilafalkan:</b> Lafadz niat hukumnya sunnah, bukan wajib. Yang wajib adalah niat di hati.</li>
+        <li><b>Niat "mengikuti imam" saja tanpa menentukan sholat:</b> Makmum harus tetap menentukan sholat apa yang ia ikuti (Zuhur, Ashar, dll.).</li>
+        <li><b>Niat di luar waktu takbir:</b> Niat harus pas saat tangan diangkat untuk takbiratul ihram.</li>
+        <li><b>Ragu-ragu dalam niat:</b> Jika ragu apakah sudah berniat atau belum, dan ragu itu muncul SETELAH sholat dimulai, maka dianggap sudah niat. Jika ragu muncul SEBELUM takbir, wajib memperbarui niat.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3.3 RUKUN QAULI ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.3</div>
+      <h2>Rukun Qauli: Takbir, Fatihah, Tasyahhud, Shalawat, Salam</h2>
+    </div>
+
+    <h3>3.3.1 Rukun 2: Takbiratul Ihram (تكبيرة الإحرام)</h3>
+    <p>Takbiratul ihram adalah <b>pintu masuk</b> ke dalam sholat. Disebut "ihram" karena setelah mengucapkannya, segala hal yang sebelumnya halal (berbicara, makan, bergerak bebas) menjadi <b>haram</b> hingga sholat selesai. Lafadz minimal: <b>"Allahu Akbar"</b>. Lafadz sempurna: <b>"Allahu Akbar al-Kabir"</b>.</p>
+    <div class="dalil">
+      <div class="ar">تَحْرِيمُهَا التَّكْبِيرُ، وَتَحْلِيلُهَا التَّسْلِيمُ</div>
+      <div class="arti">"Yang mengharamkan (dari hal-hal di luar sholat) adalah takbir, dan yang menghalalkannya (kembali) adalah salam."</div>
+      <div class="sumber">HR. Abu Dawud no. 618; at-Tirmidzi no. 3; Ibnu Majah no. 810</div>
+    </div>
+
+    <h3>3.3.2 Rukun 3: Membaca Al-Fatihah (قراءة الفاتحة)</h3>
+    <p>Membaca Al-Fatihah adalah <b>rukun pada setiap rakaat</b>, baik sholat fardhu maupun sunnah, baik imam, makmum, maupun sholat sendiri. Ini adalah pendapat <b>rajih</b> dalam madzhab Syafi'i berdasarkan hadits shahih.</p>
+    <div class="dalil">
+      <div class="ar">لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ</div>
+      <div class="arti">"Tidak sah sholat bagi orang yang tidak membaca Fatihatul Kitab (Al-Fatihah)."</div>
+      <div class="sumber">HR. Bukhari no. 756 & Muslim no. 394</div>
+    </div>
+    <div class="dalil">
+      <div class="ar">قُلْتُ: يَا رَسُولَ اللَّهِ، إِنِّي أُجَانُّ فِي نَفْسِي. قَالَ: «لَا، إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ»</div>
+      <div class="arti">"Aku berkata: 'Wahai Rasulullah, aku sering was-was dalam sholat.' Beliau bersabda: 'Tidak mengapa. Apabila engkau berdiri untuk sholat, bertakbirlah, lalu bacalah apa yang mudah bagimu dari Al-Qur'an.'"</div>
+      <div class="sumber">HR. Bukhari no. 757</div>
+    </div>
+    <p><b>Catatan untuk makmum:</b> Dalam madzhab Syafi'i, makmum <b>tetap wajib</b> membaca Al-Fatihah meskipun imam membacanya dengan jahr (keras). Inilah yang membedakan Syafi'i dari madzhab lain. Namun, jika makmum <b>masbuq</b> (terlambat) dan imam sedang ruku', ia cukup takbiratul ihram lalu langsung ruku' — bacaan Fatihah gugur karena uzur.</p>
+
+    <h3>3.3.3 Rukun 10: Tasyahhud Akhir (التشهد الأخير)</h3>
+    <p>Tasyahhud akhir adalah <b>rukun</b>, berbeda dengan tasyahhud awal yang hukumnya <b>sunnah ab'ad</b>. Lafadz minimal tasyahhud: <b>"At-tahiyyatul mubarakatus shalawatuth thayyibatu lillah"</b>. Lafadz sempurna mengikuti hadits Ibnu Mas'ud radhiyallahu 'anhu.</p>
+    <div class="dalil">
+      <div class="ar">التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</div>
+      <div class="arti">"Segala penghormatan, keberkahan, shalawat, dan kebaikan adalah milik Allah. Keselamatan atasmu wahai Nabi, rahmat Allah, dan berkah-Nya. Keselamatan atas kami dan atas hamba-hamba Allah yang shalih. Aku bersaksi bahwa tidak ada ilah selain Allah, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya."</div>
+      <div class="sumber">HR. Muslim no. 402 (dari Ibnu Mas'ud)</div>
+    </div>
+
+    <h3>3.3.4 Rukun 11: Shalawat atas Nabi ﷺ (الصلاة على النبي)</h3>
+    <p>Setelah tasyahhud akhir, wajib membaca shalawat atas Nabi ﷺ. Lafadz minimal: <b>"Allahumma shalli 'ala Muhammad"</b>. Lafadz sempurna adalah shalawat Ibrahimiyah yang dibaca dalam sholat.</p>
+    <div class="dalil">
+      <div class="ar">لَا صَلَاةَ لِمَنْ لَمْ يُصَلِّ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ</div>
+      <div class="arti">"Tidak sah sholat bagi orang yang tidak membaca shalawat atas Nabi ﷺ."</div>
+      <div class="sumber">HR. Abu Dawud no. 968; at-Tirmidzi no. 356 (dihasankan al-Albani)</div>
+    </div>
+
+    <h3>3.3.5 Rukun 12: Salam Pertama (التسليمة الأولى)</h3>
+    <p>Salam <b>pertama</b> adalah rukun; salam <b>kedua</b> hukumnya <b>sunnah</b>. Lafadz salam: <b>"Assalamu 'alaikum wa rahmatullah"</b> (ke kanan), lalu <b>"Assalamu 'alaikum wa rahmatullah"</b> (ke kiri). Salam pertama menandai <b>keluar dari sholat</b>.</p>
+    <div class="dalil">
+      <div class="ar">وَخَاتِمَتُهُ التَّسْلِيمُ</div>
+      <div class="arti">"Dan penutupnya (sholat) adalah salam."</div>
+      <div class="sumber">HR. Abu Dawud no. 618</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3.4 RUKUN FI'LI ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.4</div>
+      <h2>Rukun Fi'li: Berdiri, Ruku', I'tidal, Sujud, Duduk</h2>
+    </div>
+
+    <h3>3.4.1 Rukun 4: Berdiri bagi Sholat Fardhu (القيام في الفرض)</h3>
+    <p>Berdiri tegak adalah <b>rukun bagi yang mampu</b> dalam sholat fardhu. Bagi yang tidak mampu (sakit, lansia), boleh sholat dengan duduk, berbaring, atau isyarat kepala — sesuai kemampuan. Dalilnya:</p>
+    <div class="dalil">
+      <div class="ar">صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ</div>
+      <div class="arti">"Sholatlah dengan berdiri. Jika tidak mampu, maka dengan duduk. Jika tidak mampu, maka dengan berbaring miring."</div>
+      <div class="sumber">HR. Bukhari no. 1117</div>
+    </div>
+
+    <h3>3.4.2 Rukun 5: Ruku' dengan Tuma'ninah (الركوع)</h3>
+    <p>Ruku' adalah membungkukkan badan hingga <b>punggung lurus sejajar dengan kepala</b>, tangan memegang lutut, dan membaca <i>"Subhana Rabbiyal 'Azhim"</i> minimal sekali. Tuma'ninah (tenang sejenak) adalah <b>rukun dalam ruku'</b>.</p>
+    <div class="dalil">
+      <div class="ar">ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا</div>
+      <div class="arti">"Kemudian ruku'lah hingga engkau tenang dalam ruku'."</div>
+      <div class="sumber">HR. Bukhari no. 793 (dari hadits Abu Hurairah tentang orang yang buruk sholatnya)</div>
+    </div>
+
+    <h3>3.4.3 Rukun 6: I'tidal dengan Tuma'ninah (الاعتدال)</h3>
+    <p>I'tidal adalah <b>berdiri tegak kembali setelah ruku'</b>. Banyak orang terbiasa langsung sujud setelah ruku' tanpa i'tidal — ini <b>tidak sah</b> karena i'tidal adalah rukun tersendiri. Bacaan: <i>"Sami'allahu liman hamidah"</i> (bagi imam atau sholat sendiri), lalu <i>"Rabbana wa lakal hamd"</i>.</p>
+    <div class="dalil">
+      <div class="ar">ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا</div>
+      <div class="arti">"Kemudian angkatlah (kepala) hingga engkau berdiri tegak."</div>
+      <div class="sumber">HR. Bukhari no. 793</div>
+    </div>
+
+    <h3>3.4.4 Rukun 7 & 8: Sujud Dua Kali dengan Tuma'ninah (السجود مرتين)</h3>
+    <p>Sujud adalah <b>rukun yang dilakukan dua kali</b> dalam setiap rakaat. Sujud dilakukan dengan <b>tujuh anggota badan</b>: dahi (bersama hidung), dua telapak tangan, dua lutut, dan dua ujung jari kaki. Bacaan minimal: <i>"Subhana Rabbiyal A'la"</i> sekali.</p>
+    <div class="dalil">
+      <div class="ar">أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ: عَلَى الْجَبْهَةِ، وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ، وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ، وَأَطْرَافِ الْقَدَمَيْنِ</div>
+      <div class="arti">"Aku diperintahkan untuk sujud di atas tujuh tulang: dahi (sambil menunjuk hidung), dua telapak tangan, dua lutut, dan ujung-ujung kedua kaki."</div>
+      <div class="sumber">HR. Bukhari no. 812 & Muslim no. 490</div>
+    </div>
+    <p><b>Tuma'ninah dalam sujud:</b> Harus tenang sejenak — minimal selama membaca <i>"Subhanallah"</i> sekali — sebelum bangkit ke duduk.</p>
+
+    <h3>3.4.5 Rukun 9: Duduk di Antara Dua Sujud (الجلوس بين السجدتين)</h3>
+    <p>Duduk di antara dua sujud adalah <b>rukun tersendiri</b>, bukan sekadar "transisi". Posisi duduk: <i>iftirasy</i> (duduk di atas kaki kiri, kaki kanan tegak). Bacaan: <i>"Rabbighfirli, Rabbighfirli"</i> atau <i>"Allahummaghfirli warhamni..."</i></p>
+    <div class="dalil">
+      <div class="ar">ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا</div>
+      <div class="arti">"Kemudian sujudlah hingga engkau tenang dalam sujud, lalu angkatlah (kepala) hingga engkau tenang dalam duduk, kemudian sujudlah hingga engkau tenang dalam sujud."</div>
+      <div class="sumber">HR. Bukhari no. 793</div>
+    </div>
+
+    <h3>3.4.6 Rukun 13: Tertib (الترتيب)</h3>
+    <p>Tertib adalah <b>mengerjakan rukun-rukun secara berurutan</b> sesuai yang ditetapkan syariat. Tidak boleh mendahulukan sujud sebelum ruku', atau salam sebelum tasyahhud. Urutan ini bersifat <i>tauqifi</i> (ditetapkan oleh syariat, bukan akal).</p>
+    <div class="dalil">
+      <div class="ar">صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي</div>
+      <div class="arti">"Sholatlah kalian sebagaimana kalian melihat aku sholat."</div>
+      <div class="sumber">HR. Bukhari no. 631</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3.5 TABEL LENGKAP 13 RUKUN ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.5</div>
+      <h2>Tabel Lengkap 13 Rukun Sholat</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>No.</th><th>Rukun</th><th>Kategori</th><th>Waktu Pelaksanaan</th><th>Dalil Pokok</th></tr>
+        <tr><td>1</td><td><b>Niat</b></td><td>Qalbi</td><td>Bersamaan dengan takbiratul ihram</td><td>HR. Bukhari no. 1</td></tr>
+        <tr><td>2</td><td><b>Takbiratul Ihram</b></td><td>Qauli</td><td>Pembuka sholat</td><td>HR. Abu Dawud 618</td></tr>
+        <tr><td>3</td><td><b>Berdiri (bagi mampu)</b></td><td>Fi'li</td><td>Pada rakaat fardhu</td><td>HR. Bukhari 1117</td></tr>
+        <tr><td>4</td><td><b>Membaca Al-Fatihah</b></td><td>Qauli</td><td>Setiap rakaat</td><td>HR. Bukhari 756</td></tr>
+        <tr><td>5</td><td><b>Ruku' + tuma'ninah</b></td><td>Fi'li</td><td>Setiap rakaat</td><td>HR. Bukhari 793</td></tr>
+        <tr><td>6</td><td><b>I'tidal + tuma'ninah</b></td><td>Fi'li</td><td>Setelah ruku', setiap rakaat</td><td>HR. Bukhari 793</td></tr>
+        <tr><td>7</td><td><b>Sujud pertama + tuma'ninah</b></td><td>Fi'li</td><td>Setelah i'tidal</td><td>HR. Bukhari 812</td></tr>
+        <tr><td>8</td><td><b>Duduk di antara dua sujud + tuma'ninah</b></td><td>Fi'li</td><td>Antara sujud 1 dan 2</td><td>HR. Bukhari 793</td></tr>
+        <tr><td>9</td><td><b>Sujud kedua + tuma'ninah</b></td><td>Fi'li</td><td>Setelah duduk</td><td>HR. Bukhari 812</td></tr>
+        <tr><td>10</td><td><b>Duduk tasyahhud akhir</b></td><td>Fi'li</td><td>Rakaat terakhir</td><td>Ijma' ulama</td></tr>
+        <tr><td>11</td><td><b>Membaca tasyahhud akhir</b></td><td>Qauli</td><td>Saat duduk tasyahhud akhir</td><td>HR. Muslim 402</td></tr>
+        <tr><td>12</td><td><b>Membaca shalawat Nabi</b></td><td>Qauli</td><td>Setelah tasyahhud akhir</td><td>HR. Abu Dawud 968</td></tr>
+        <tr><td>13</td><td><b>Salam pertama</b></td><td>Qauli</td><td>Penutup sholat</td><td>HR. Abu Dawud 618</td></tr>
+        <tr><td>—</td><td><b>Tertib (berurutan)</b></td><td>Idhafi</td><td>Sepanjang sholat</td><td>HR. Bukhari 631</td></tr>
+      </table>
+    </div>
+    <p><b>Catatan:</b> "Tertib" tidak dihitung sebagai rukun ke-14 karena ia adalah <b>sifat pengikat</b> seluruh rukun, bukan rukun mandiri. Inilah mengapa jumhur ulama tetap menyebut <b>13 rukun</b>.</p>
+  </div>
+</section>
+
+<!-- ================= 3.6 TUMA'NINAH ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.6</div>
+      <h2>Tuma'ninah: Rukun yang Sering Diabaikan</h2>
+    </div>
+    <p>Tuma'ninah (الطمأنينة) berarti <b>tenang sejenak</b> setelah setiap gerakan hingga semua anggota badan kembali pada posisi diam. Dalam madzhab Syafi'i, tuma'ninah adalah <b>rukun</b> — bukan sunnah. Sholat tanpa tuma'ninah <b>tidak sah</b>.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Aspek</th><th>Tuma'ninah (Rukun)</th><th>Thul al-Qira'ah (Sunnah)</th></tr>
+        <tr><td><b>Hukum</b></td><td>Wajib — sholat tidak sah tanpa ini</td><td>Sunnah — menambah kesempurnaan</td></tr>
+        <tr><td><b>Ukuran minimal</b></td><td>Secepat membaca "Subhanallah" sekali</td><td>Bacaan panjang sesuai kemampuan</td></tr>
+        <tr><td><b>Tempat</b></td><td>Ruku', i'tidal, sujud, duduk di antara dua sujud</td><td>Bacaan Al-Fatihah dan surat</td></tr>
+        <tr><td><b>Konsekuensi ditinggalkan</b></td><td>Sholat tidak sah</td><td>Sholat sah, tapi kurang sempurna</td></tr>
+      </table>
+    </div>
+
+    <div class="dalil">
+      <div class="ar">أَسَاءَ صَلَاتَهُ، لَا صَلَاةَ لَهُ، حَتَّى يَرْكَعَ وَيَطْمَئِنَّ رَاكِعًا، وَيَرْفَعَ وَيَطْمَئِنَّ قَائِمًا، وَيَسْجُدَ وَيَطْمَئِنَّ سَاجِدًا</div>
+      <div class="arti">"Ia telah buruk sholatnya — tidak ada sholat baginya — hingga ia ruku' dan tenang dalam ruku', bangkit dan tenang dalam berdiri, sujud dan tenang dalam sujud."</div>
+      <div class="sumber">HR. Muslim no. 397 (dari Abu Hurairah)</div>
+    </div>
+
+    <div class="box box-peringatan">
+      <h4>⚠️ Tanda Sholat Kurang Tuma'ninah</h4>
+      <ul>
+        <li>Ruku' seperti "mengangguk" — kepala turun-naik cepat tanpa berhenti.</li>
+        <li>I'tidal hampir tidak terlihat — langsung sujud setelah ruku'.</li>
+        <li>Sujud seperti "patuk ayam" — dahi menyentuh lantai sekejap lalu langsung bangun.</li>
+        <li>Duduk di antara dua sujud hanya "mampir" — tidak benar-benar duduk.</li>
+        <li>Gerakan lebih cepat dari bacaan — bacaan belum selesai, badan sudah pindah gerakan.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3.7 PERBEDAAN RUKUN & SUNNAH ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.7</div>
+      <h2>Perbedaan Rukun dan Sunnah dalam Sholat</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Aspek</th><th>Rukun</th><th>Sunnah (Ab'ad & Hai'at)</th></tr>
+        <tr><td><b>Definisi</b></td><td>Bagian esensial sholat</td><td>Pelengkap yang menyempurnakan</td></tr>
+        <tr><td><b>Konsekuensi ditinggalkan sengaja</b></td><td>Sholat <b>tidak sah</b></td><td>Sholat sah, tapi berdosa (ab'ad) atau kurang sempurna (hai'at)</td></tr>
+        <tr><td><b>Konsekuensi ditinggalkan lupa</b></td><td>Wajib mengulang rukun tersebut + sujud sahwi</td><td>Sujud sahwi (ab'ad) atau tidak apa-apa (hai'at)</td></tr>
+        <tr><td><b>Jumlah</b></td><td>13</td><td>Ab'ad: 6; Hai'at: banyak</td></tr>
+        <tr><td><b>Contoh</b></td><td>Fatihah, ruku', sujud, salam</td><td>Qunut Subuh, membaca surat setelah Fatihah, mengangkat tangan saat takbir</td></tr>
+        <tr><td><b>Dalil</b></td><td>Nash qath'i (pasti)</td><td>Nash zhanni atau ijtihad ulama</td></tr>
+      </table>
+    </div>
+    <p><b>Contoh konkret:</b> Jika seseorang lupa membaca Al-Fatihah pada rakaat pertama, ia <b>wajib kembali</b> untuk membacanya (jika ingat sebelum ruku' pada rakaat kedua), lalu sujud sahwi. Namun, jika ia lupa membaca surat pendek setelah Fatihah, sholatnya <b>tetap sah</b> — cukup sujud sahwi di akhir tanpa perlu kembali.</p>
+  </div>
+</section>
+
+<!-- ================= 3.8 IMPLEMENTASI ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 3.8</div>
+      <h2>Implementasi dan Kesalahan Umum</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Kesalahan Umum</th><th>Analisis Fiqhiyah</th><th>Solusi</th></tr>
+        <tr><td>Tidak tuma'ninah dalam ruku' dan sujud</td><td>Sholat tidak sah — rukun fi'li tidak terpenuhi</td><td>Latih dengan hitungan: "Subhanallah" 1x minimal di setiap rukun</td></tr>
+        <tr><td>Lupa membaca Al-Fatihah</td><td>Rukun qauli gugur — sholat tidak sah</td><td>Segera kembali ke posisi berdiri jika ingat sebelum ruku' rakaat berikutnya</td></tr>
+        <tr><td>Salam sebelum tasyahhud akhir</td><td>Tasyahhud akhir dan shalawat gugur — sholat tidak sah</td><td>Ulangi sholat dari awal</td></tr>
+        <tr><td>Tidak tertib (sujud sebelum ruku')</td><td>Rukun tertib dilanggar — sholat tidak sah</td><td>Perbaiki urutan sesuai sunnah Nabi ﷺ</td></tr>
+        <tr><td>Niat hanya di lisan, tidak di hati</td><td>Rukun qalbi tidak terpenuhi — sholat tidak sah</td><td>Hadirkan hati saat takbir: bayangkan sholat apa yang sedang dikerjakan</td></tr>
+        <tr><td>Makmum tidak baca Fatihah saat imam diam</td><td>Menurut Syafi'i, makmum wajib baca Fatihah</td><td>Baca Fatihah pelan-pelan saat imam membaca jahr</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-tips">
+      <h4>💡 7 Tips Praktis Menjaga 13 Rukun Sholat</h4>
+      <ol>
+        <li><b>Hadirkan hati sebelum takbir:</b> Tarik napas, niatkan sholat apa, lalu takbir.</li>
+        <li><b>Latih tuma'ninah dengan tasbih:</b> "Subhanallah" 1x di ruku', i'tidal, sujud, duduk.</li>
+        <li><b>Hafalkan Al-Fatihah dengan tartil:</b> Jangan terburu-buru — baca per ayat dengan tadabbur.</li>
+        <li><b>Perhatikan 7 anggota sujud:</b> Dahi+hidung, 2 telapak tangan, 2 lutut, 2 ujung kaki.</li>
+        <li><b>Jangan lupakan i'tidal:</b> Berdiri tegak sejenak setelah ruku' — ini rukun, bukan jeda!</li>
+        <li><b>Duduk tasyahhud akhir dengan tenang:</b> Baca tasyahhud + shalawat Ibrahimiyah lengkap.</li>
+        <li><b>Salam dengan kesadaran:</b> Salam pertama adalah rukun — jangan asal menoleh.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Penutup</div>
+      <h2>Kesimpulan</h2>
+    </div>
+    <p>1) Rukun sholat ada <b>13</b>, terbagi menjadi rukun qalbi (1: niat), rukun qauli (5: takbir, Fatihah, tasyahhud, shalawat, salam), dan rukun fi'li (7: berdiri, ruku', i'tidal, sujud 2x, duduk di antara sujud, duduk tasyahhud akhir). 2) <b>Tuma'ninah</b> adalah ruh dari rukun fi'li — tanpanya, sholat tidak sah. 3) <b>Tertib</b> mengikat seluruh rukun dalam urutan yang tetap. 4) Perbedaan rukun dan sunnah penting dipahami: meninggalkan rukun = sholat batal; meninggalkan sunnah = sholat sah tapi kurang sempurna. 5) Implementasi memerlukan latihan konsisten: sholat berjamaah di masjid, rekam diri sendiri, dan minta koreksi dari guru/ustadz. 6) Pertemuan selanjutnya (Pertemuan 4) akan membahas <b>sunnah ab'ad</b> — amalan yang bila ditinggalkan disunahkan sujud sahwi.</p>
+    <p>Mari kita jadikan setiap sholat sebagai ibadah yang <b>lengkap rukunnya</b>, <b>tenang tuma'ninahnya</b>, dan <b>hadir hatinya</b>. Sebagaimana sabda Rasulullah ﷺ: <i>"Sholatlah kalian sebagaimana kalian melihat aku sholat."</i> (HR. Bukhari).</p>
+  </div>
+</section>
+
+<!-- ================= REFERENSI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kick">Referensi</div>
+      <h2>📚 Daftar Pustaka</h2>
+    </div>
+    <div class="teks" style="font-size:.92rem;color:#4a5a52">
+      <ul>
+        <li>Al-Qur'an al-Karim dan Terjemahnya, Kementerian Agama RI.</li>
+        <li>Abu Syuja', Ahmad bin al-Husain. <i>Ghayat al-Ikhtisar</i> (Matan Abu Syuja').</li>
+        <li>Al-Bukhari, Muhammad bin Ismail. <i>Shahih al-Bukhari</i>.</li>
+        <li>Muslim bin al-Hajjaj. <i>Shahih Muslim</i>.</li>
+        <li>Abu Dawud, Sulaiman bin al-Asy'ats. <i>Sunan Abu Dawud</i>.</li>
+        <li>At-Tirmidzi, Muhammad bin Isa. <i>Sunan at-Tirmidzi</i>.</li>
+        <li>An-Nawawi, Yahya bin Syaraf. <i>Al-Majmu' Syarh al-Muhadzdzab</i>; <i>Raudhatuth Thalibin</i>; <i>Riyadhus Shalihin</i>.</li>
+        <li>Ibnu Qudamah, Abdullah. <i>Al-Mughni</i>.</li>
+        <li>Az-Zuhaili, Wahbah. <i>Al-Fiqh al-Islami wa Adillatuh</i>.</li>
+        <li>Tim Khatib, Muhammad. <i>Fiqh al-Manhaji 'ala Madzhab al-Imam asy-Syafi'i</i>.</li>
+        <li>Sabiq, Sayyid. <i>Fiqhus Sunnah</i>.</li>
+        <li>Al-Jaziri, Abdurrahman. <i>Al-Fiqh 'ala al-Madzahib al-Arba'ah</i>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOT NAV ================= -->
+<div class="foot-nav">
+  <div class="wrap">
+    <a href="index.html">← Kembali ke Daftar Isi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="4.html">Pertemuan 4: Sunnah Sholat →</a>
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="ujian">
+  <div class="wrap">
+    <div class="ujian-head">
+      <h2>📋 Uji Formatif 3 — Rukun Sholat</h2>
+      <p>📝 <b>Bagian A:</b> Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ <b>Bagian B:</b> Essay (5 soal, skor 20/soal)<br>📚 Materi: 13 rukun sholat, pembagian qalbi-fi'li-qauli, tuma'ninah, dalil, studi kasus, dan implementasi.<br>⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</p>
+    </div>
+
+    <form id="formUji" onsubmit="return false;">
+
+      <!-- DATA PESERTA -->
+      <div class="card-uji">
+        <h3>👤 Data Peserta Uji</h3>
+        <div class="warn">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+        <div class="grid2">
+          <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+          <div><label>NIS / NIM *</label><input type="text" id="dNim" placeholder="Nomor induk santri / mahasiswa"></div>
+          <div><label>📅 Tanggal Uji</label><input type="date" id="dTgl"></div>
+          <div><label>Asal Pesantren / Institusi</label><input type="text" id="dAsal" placeholder="Nama pesantren / sekolah / lembaga"></div>
+          <div>
+            <label>Jenjang</label>
+            <select id="dJenjang">
+              <option value="">— Pilih Jenjang —</option>
+              <option>Ibtidaiyah (Ula)</option>
+              <option>Tsanawiyah (Wustha)</option>
+              <option>Aliyah (Ulya)</option>
+              <option>Umum / Belajar Mandiri</option>
+            </select>
+          </div>
+          <div><label>Kelas / Halaqah</label><input type="text" id="dKelas" placeholder="Contoh: Halaqah 3 / Kelas 10"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="card-uji">
+        <h3>📋 Bagian A — Pilihan Ganda</h3>
+        <div class="warn">⚠️ Mohon jawab semua 10 soal pilihan ganda terlebih dahulu!</div>
+
+        <div class="soal" data-q="q1"><div class="q">1. Menurut madzhab Syafi'i, jumlah rukun sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q1" value="a"> a. 10 rukun</label>
+          <label class="opt"><input type="radio" name="q1" value="b"> b. 13 rukun</label>
+          <label class="opt"><input type="radio" name="q1" value="c"> c. 15 rukun</label>
+          <label class="opt"><input type="radio" name="q1" value="d"> d. 17 rukun</label></div>
+
+        <div class="soal" data-q="q2"><div class="q">2. Satu-satunya rukun qalbi (rukun hati) dalam sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q2" value="a"> a. Niat</label>
+          <label class="opt"><input type="radio" name="q2" value="b"> b. Takbiratul ihram</label>
+          <label class="opt"><input type="radio" name="q2" value="c"> c. Membaca Al-Fatihah</label>
+          <label class="opt"><input type="radio" name="q2" value="d"> d. Tuma'ninah</label></div>
+
+        <div class="soal" data-q="q3"><div class="q">3. Takbiratul ihram termasuk dalam kategori rukun...</div>
+          <label class="opt"><input type="radio" name="q3" value="a"> a. Qalbi</label>
+          <label class="opt"><input type="radio" name="q3" value="b"> b. Qauli</label>
+          <label class="opt"><input type="radio" name="q3" value="c"> c. Fi'li</label>
+          <label class="opt"><input type="radio" name="q3" value="d"> d. Idhafi</label></div>
+
+        <div class="soal" data-q="q4"><div class="q">4. Makna "tuma'ninah" dalam sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q4" value="a"> a. Membaca doa panjang</label>
+          <label class="opt"><input type="radio" name="q4" value="b"> b. Menundukkan kepala</label>
+          <label class="opt"><input type="radio" name="q4" value="c"> c. Tenang sejenak hingga anggota badan diam</label>
+          <label class="opt"><input type="radio" name="q4" value="d"> d. Mengucapkan zikir keras</label></div>
+
+        <div class="soal" data-q="q5"><div class="q">5. Rukun yang harus dilakukan pada SETIAP rakaat sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q5" value="a"> a. Tasyahhud akhir</label>
+          <label class="opt"><input type="radio" name="q5" value="b"> b. Membaca Al-Fatihah</label>
+          <label class="opt"><input type="radio" name="q5" value="c"> c. Shalawat Ibrahimiyah</label>
+          <label class="opt"><input type="radio" name="q5" value="d"> d. Salam</label></div>
+
+        <div class="soal" data-q="q6"><div class="q">6. Hadits «لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ» diriwayatkan oleh...</div>
+          <label class="opt"><input type="radio" name="q6" value="a"> a. Abu Dawud saja</label>
+          <label class="opt"><input type="radio" name="q6" value="b"> b. Bukhari & Muslim</label>
+          <label class="opt"><input type="radio" name="q6" value="c"> c. Ibnu Majah saja</label>
+          <label class="opt"><input type="radio" name="q6" value="d"> d. An-Nasa'i saja</label></div>
+
+        <div class="soal" data-q="q7"><div class="q">7. Sujud dilakukan dengan berapa anggota badan menurut hadits shahih?</div>
+          <label class="opt"><input type="radio" name="q7" value="a"> a. 5 anggota badan</label>
+          <label class="opt"><input type="radio" name="q7" value="b"> b. 6 anggota badan</label>
+          <label class="opt"><input type="radio" name="q7" value="c"> c. 7 anggota badan</label>
+          <label class="opt"><input type="radio" name="q7" value="d"> d. 8 anggota badan</label></div>
+
+        <div class="soal" data-q="q8"><div class="q">8. Yang merupakan rukun qauli adalah...</div>
+          <label class="opt"><input type="radio" name="q8" value="a"> a. Ruku' dengan tuma'ninah</label>
+          <label class="opt"><input type="radio" name="q8" value="b"> b. Duduk di antara dua sujud</label>
+          <label class="opt"><input type="radio" name="q8" value="c"> c. Membaca shalawat atas Nabi ﷺ</label>
+          <label class="opt"><input type="radio" name="q8" value="d"> d. Berdiri bagi yang mampu</label></div>
+
+        <div class="soal" data-q="q9"><div class="q">9. Hukum salam pertama dan salam kedua dalam sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q9" value="a"> a. Keduanya rukun</label>
+          <label class="opt"><input type="radio" name="q9" value="b"> b. Pertama rukun, kedua sunnah</label>
+          <label class="opt"><input type="radio" name="q9" value="c"> c. Pertama sunnah, kedua rukun</label>
+          <label class="opt"><input type="radio" name="q9" value="d"> d. Keduanya sunnah</label></div>
+
+        <div class="soal" data-q="q10"><div class="q">10. "Tertib" dalam rukun sholat berarti...</div>
+          <label class="opt"><input type="radio" name="q10" value="a"> a. Membaca dengan tartil</label>
+          <label class="opt"><input type="radio" name="q10" value="b"> b. Sholat berjamaah</label>
+          <label class="opt"><input type="radio" name="q10" value="c"> c. Mengerjakan rukun secara berurutan</label>
+          <label class="opt"><input type="radio" name="q10" value="d"> d. Mengulang sholat yang batal</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="card-uji">
+        <h3>✍️ Bagian B — Essay</h3>
+        <div class="warn">⚠️ Mohon isi semua 5 soal essay! (Akan dikoreksi langsung oleh penulis)</div>
+        <div class="soal essay"><div class="q">1. Jelaskan pembagian 13 rukun sholat menjadi rukun qalbi, fi'li, dan qauli beserta contoh masing-masing!</div><textarea id="e1" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">2. Mengapa tuma'ninah dianggap sebagai rukun yang sering diabaikan? Jelaskan dalil dan konsekuensi hukumnya!</div><textarea id="e2" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">3. Analisis studi kasus Pak Rudi yang sholat terburu-buru: rukun apa saja yang kemungkinan tidak ia penuhi? Bagaimana solusi memperbaikinya?</div><textarea id="e3" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">4. Bedakan antara rukun dan sunnah dalam sholat beserta konsekuensi hukum jika masing-masing ditinggalkan!</div><textarea id="e4" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">5. Rancang tips praktis untuk santri agar dapat menjaga 13 rukun sholat dengan tuma'ninah dalam kehidupan sehari-hari!</div><textarea id="e5" placeholder="Tulis jawaban Anda..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasilBox">
+        <div style="color:#d9ecdf">📊 HASIL UJI FORMATIF</div>
+        <div class="nilai" id="nilaiAkhir">0</div>
+        <div class="rincian" id="rincianSkor">Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)</div>
+        <div class="predikat" id="predikat" style="display:none">—</div>
+        <div class="feedback" id="feedback" style="display:none"></div>
+        <div class="status-kirim" id="statusKirim"></div>
+      </div>
+
+      <!-- AKSI -->
+      <div class="card-uji">
+        <button type="button" class="btn btn-kirim" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <div class="btn-group">
+          <button type="button" class="btn b-pdf" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="btn b-skor" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="btn b-dosen" onclick="kirimEmailPenulis()">✉️ KIRIM EMAIL PENULIS</button>
+          <button type="button" class="btn b-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+        </div>
+        <p style="font-size:.8rem;color:var(--abu);margin-top:12px">✉️ Hasil ujian terkirim sebagai email terformat rapi (template: table) ke <b>rahmadinadesfia@gmail.com</b> melalui formSubmit.co. Bagian essay dikoreksi manual oleh penulis.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div>© 2026 Desfia Rahmadina, S.H — Ponpes Abi Center | Buku: <b>Matan Ghayah Wa Taqrib</b></div>
+  <div style="margin-top:8px">📧 <a href="mailto:rahmadinadesfia@gmail.com">rahmadinadesfia@gmail.com</a> | <a href="index.html">Beranda</a> | <a href="index.html#respon">Respon Pembaca</a></div>
+</footer>
+
+<script>
+/* =========================================================
+   UJI FORMATIF 3 — RUKUN SHOLAT
+   Email tujuan : rahmadinadesfia@gmail.com (formSubmit.co)
+   ========================================================= */
+const EMAIL_TUJUAN = "rahmadinadesfia@gmail.com";
+const KEY = { q1:"b", q2:"a", q3:"b", q4:"c", q5:"b", q6:"b", q7:"c", q8:"c", q9:"b", q10:"c" };
+let skorPG = 0, sudahDikoreksi = false;
+
+function val(id){ return document.getElementById(id).value.trim(); }
+
+function validasi(){
+  if(!val("dNama")) return "Nama Lengkap wajib diisi!";
+  if(!val("dNim"))  return "NIS / NIM wajib diisi!";
+  for(const q in KEY){
+    if(!document.querySelector(`input[name="${q}"]:checked`))
+      return `Soal Pilihan Ganda No. ${q.replace("q","")} belum dijawab!`;
+  }
+  return null;
+}
+
+function koreksi(){
+  skorPG = 0; let fb = "";
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value;
+    const benar = ans === KEY[q];
+    if(benar) skorPG += 10;
+    fb += `<div>No. ${q.replace("q","")}: Jawaban Anda: <b>${ans.toUpperCase()}</b> — ${benar ? '<span class="benar">✔ Benar</span>' : '<span class="salah">✘ Salah</span>'} &nbsp;|&nbsp; Kunci: <b>${KEY[q].toUpperCase()}</b></div>`;
+  }
+  document.getElementById("nilaiAkhir").textContent = skorPG;
+  document.getElementById("rincianSkor").innerHTML =
+    "Bagian A (PG): <b>"+skorPG+"/100</b> &nbsp;|&nbsp; Bagian B (Essay): <b>menunggu koreksi penulis</b>";
+  const pred = document.getElementById("predikat");
+  pred.style.display = "inline-block";
+  if(skorPG >= 80){ pred.textContent = "🏆 Mumtaz (Sangat Baik)"; }
+  else if(skorPG >= 65){ pred.textContent = "👍 Jayyid Jiddan (Baik Sekali)"; }
+  else if(skorPG >= 50){ pred.textContent = "🙂 Jayyid (Baik)"; }
+  else { pred.textContent = "📚 Perlu Remedial / Mengulang"; }
+  const fbd = document.getElementById("feedback");
+  fbd.style.display = "block";
+  fbd.innerHTML = "<b>Rincian Koreksi Pilihan Ganda:</b>" + fb;
+  sudahDikoreksi = true;
+}
+
+function buatData(mode){
+  const fd = new FormData();
+  fd.append("_subject", mode==="koreksi"
+    ? `Hasil Uji Formatif 3 (Rukun Sholat) — ${val("dNama")} — Skor PG ${skorPG}/100`
+    : `Kirim Ulang Skor ke Penulis — ${val("dNama")} — Skor PG ${skorPG}/100`);
+  fd.append("_template", "table");
+  fd.append("_captcha", "false");
+  fd.append("Nama", val("dNama"));
+  fd.append("NIS/NIM", val("dNim"));
+  fd.append("Tanggal Uji", val("dTgl") || new Date().toLocaleDateString("id-ID"));
+  fd.append("Asal Pesantren/Institusi", val("dAsal") || "-");
+  fd.append("Jenjang", val("dJenjang") || "-");
+  fd.append("Kelas/Halaqah", val("dKelas") || "-");
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value.toUpperCase();
+    fd.append(`Jawaban PG ${q.replace("q","")}`, ans + (ans===KEY[q].toUpperCase() ? " (✔)" : " (✘ — kunci: "+KEY[q].toUpperCase()+")"));
+  }
+  for(let i=1;i<=5;i++) fd.append(`Essay ${i}`, val("e"+i) || "(tidak diisi)");
+  fd.append("Skor Bagian A (PG)", skorPG + " / 100");
+  fd.append("Skor Bagian B (Essay)", "Menunggu koreksi penulis");
+  fd.append("Sumber", "3.html — Matan Ghayah Wa Taqrib, Pertemuan 3");
+  return fd;
+}
+
+async function kirim(mode){
+  const st = document.getElementById("statusKirim");
+  st.className = "status-kirim"; st.textContent = "⏳ Mengirim jawaban...";
+  try{
+    const res = await fetch("https://formsubmit.co/ajax/" + EMAIL_TUJUAN, {
+      method:"POST", body: buatData(mode)
+    });
+    if(res.ok){ st.className="status-kirim ok"; st.textContent = "✅ Jawaban terkirim ke " + EMAIL_TUJUAN + " sebagai email baru terformat rapi."; }
+    else throw new Error();
+  }catch(e){
+    st.className="status-kirim err";
+    st.textContent = "❌ Gagal mengirim. Pastikan koneksi internet, atau aktifkan dulu email di formSubmit.co. Jawaban tetap tersimpan di layar Anda.";
+  }
+}
+
+function kirimJawaban(){
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  koreksi();
+  kirim("koreksi");
+  document.getElementById("hasilBox").scrollIntoView({behavior:"smooth"});
+}
+
+function kirimEmailPenulis(){
+  if(!sudahDikoreksi) koreksi();
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  kirim("ulang");
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  if(!sudahDikoreksi) koreksi();
+  const isi =
+`HASIL UJI FORMATIF 3 — RUKUN SHOLAT
+Buku: Matan Ghayah Wa Taqrib — Desfia Rahmadina, S.H
+----------------------------------------------
+Nama        : ${val("dNama") || "-"}
+NIS/NIM     : ${val("dNim") || "-"}
+Tanggal     : ${val("dTgl") || new Date().toLocaleDateString("id-ID")}
+Asal        : ${val("dAsal") || "-"}
+Jenjang     : ${val("dJenjang") || "-"}
+Kelas       : ${val("dKelas") || "-"}
+----------------------------------------------
+Skor Bagian A (PG)    : ${skorPG} / 100
+Skor Bagian B (Essay) : Menunggu koreksi penulis
+Predikat              : ${document.getElementById("predikat").textContent}`;
+  const blob = new Blob([isi], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "Skor_UjiFormatif3_" + (val("dNama") || "Peserta").replace(/\s+/g,"_") + ".txt";
+  a.click();
+}
+
+function mulaiUlang(){
+  if(!confirm("🔄 Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.getElementById("formUji").reset();
+  skorPG = 0; sudahDikoreksi = false;
+  document.getElementById("nilaiAkhir").textContent = "0";
+  document.getElementById("rincianSkor").innerHTML = "Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)";
+  document.getElementById("predikat").style.display = "none";
+  document.getElementById("feedback").style.display = "none";
+  document.getElementById("statusKirim").textContent = "";
+  document.getElementById("formUji").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>

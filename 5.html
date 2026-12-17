@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: Sunnah Hai'at — Matan Ghayah Wa Taqrib</title>
+<meta name="description" content="Pertemuan 5 buku Matan Ghayah Wa Taqrib: sunnah hai'at secara mendalam — dari takbiratul ihram hingga salam, dalil Qur'an-Hadits, tabel perbandingan, studi kasus, dan uji formatif.">
+<style>
+  :root{
+    --hijau:#0d5c46; --hijau-tua:#083b2d; --hijau-muda:#e7f3ee;
+    --emas:#c9a227; --emas-muda:#f6e9c8; --teks:#22302b; --abu:#6b7a74;
+    --merah:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--teks);background:#fbfdfc;line-height:1.7}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--hijau-tua)}
+  a{color:var(--hijau);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  section{padding:48px 0}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--hijau-tua);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 20px}
+  nav .brand{color:#fff;font-weight:700;font-size:.95rem}
+  nav .brand span{color:var(--emas)}
+  nav ul{list-style:none;display:flex;gap:16px;flex-wrap:wrap}
+  nav ul a{color:#dff0e8;font-size:.9rem}
+  nav ul a:hover{color:var(--emas);text-decoration:none}
+
+  .hero{background:linear-gradient(135deg,var(--hijau-tua),var(--hijau));color:#fff;padding:56px 0}
+  .hero .tag{display:inline-block;background:var(--emas);color:var(--hijau-tua);font-weight:700;padding:6px 16px;border-radius:30px;font-size:.85rem;letter-spacing:1px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{color:#d9ecdf;max-width:760px}
+  .hero .btns{margin-top:24px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:36px;font-weight:700;font-size:.92rem;margin:4px 8px 4px 0;transition:.25s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau-tua)}
+  .btn-emas:hover{background:#e0b83a;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #fff;color:#fff;background:transparent}
+  .btn-outline:hover{background:#fff;color:var(--hijau-tua)}
+
+  .matan{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px 28px;margin:26px 0;box-shadow:0 10px 26px rgba(8,59,45,.25)}
+  .matan .lbl{color:var(--emas);font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+  .matan .ar{direction:rtl;text-align:right;font-size:1.5rem;line-height:2.1;font-family:Georgia,'Traditional Arabic',serif;margin:12px 0;color:#fdf6e3}
+  .matan .terjemah{font-style:italic;color:#cfe6da;font-size:.95rem;border-top:1px dashed rgba(255,255,255,.3);padding-top:12px}
+  .dalil{background:#fff;border:1px solid #e2ede7;border-left:6px solid var(--emas);border-radius:10px;padding:18px 22px;margin:16px 0}
+  .dalil .ar{direction:rtl;text-align:right;font-size:1.35rem;line-height:2.1;font-family:Georgia,serif;color:var(--hijau-tua)}
+  .dalil .arti{font-style:italic;color:#3c4d45;margin:8px 0}
+  .dalil .sumber{font-size:.82rem;color:var(--abu);font-weight:700}
+
+  .box{border-radius:12px;padding:22px 24px;margin:22px 0}
+  .box h4{font-size:1.05rem;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-left:6px solid var(--hijau)}
+  .box-kasus{background:#fdf7ea;border-left:6px solid var(--emas)}
+  .box-refleksi{background:#eef6ff;border-left:6px solid #2e77b3}
+  .box-tips{background:#f0fbf4;border-left:6px solid #2f9e63}
+  .box-peringatan{background:#fdeeea;border-left:6px solid var(--merah)}
+  .box ul,.box ol{margin-left:20px}
+  .box li{margin:6px 0}
+  .video{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.35);border-radius:10px;padding:34px 16px;margin:14px 0;font-size:1.1rem}
+  .video small{color:#bcd9cd}
+
+  .sec-head{margin-bottom:18px}
+  .sec-head .kick{color:var(--emas);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+  .sec-head h2{font-size:1.6rem;margin-top:4px}
+  .sec-head h3{font-size:1.25rem;margin-top:34px;padding-bottom:6px;border-bottom:2px solid var(--emas-muda)}
+  .sec-head h4{font-size:1.05rem;margin-top:22px;color:var(--hijau)}
+  .teks p{margin-bottom:14px;color:#37473f}
+  .teks ul,.teks ol{margin:0 0 14px 22px;color:#37473f}
+  .teks li{margin:5px 0}
+  .teks b{color:var(--hijau-tua)}
+
+  .tbl-wrap{overflow-x:auto;margin:18px 0}
+  table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 4px 16px rgba(13,92,70,.08);border-radius:10px;overflow:hidden;font-size:.9rem}
+  th{background:var(--hijau);color:#fff;text-align:left;padding:11px 14px}
+  td{padding:10px 14px;border-bottom:1px solid #eef4f0;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fbf9}
+  tr:last-child td{border-bottom:none}
+
+  .foot-nav{background:var(--hijau-muda);padding:26px 0}
+  .foot-nav .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  #ujian{background:#f4f8f6;border-top:4px solid var(--emas)}
+  .ujian-head{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:24px 28px;margin-bottom:26px}
+  .ujian-head h2{color:#fff;font-size:1.4rem}
+  .ujian-head p{color:#d9ecdf;font-size:.9rem;margin-top:6px}
+  .card-uji{background:#fff;border-radius:12px;box-shadow:0 4px 16px rgba(8,59,45,.08);padding:24px;margin-bottom:22px}
+  .card-uji h3{font-size:1.15rem;margin-bottom:14px;color:var(--hijau)}
+  .warn{background:#fdeeea;color:var(--merah);border:1px solid #f3c4bb;border-radius:8px;padding:10px 14px;font-size:.88rem;font-weight:700;margin-bottom:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:700;font-size:.85rem;margin-bottom:4px;color:var(--hijau-tua)}
+  input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid #cfdcd5;border-radius:8px;font-family:inherit;font-size:.92rem;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{border:1px solid #e2ede7;border-radius:10px;padding:16px 18px;margin-bottom:14px;background:#fbfdfc}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opt{display:block;font-weight:400;font-size:.9rem;padding:7px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--hijau-muda)}
+  .opt input{width:auto;margin-right:8px}
+  .essay textarea{margin-top:4px}
+  .essay .q{font-weight:700;margin-bottom:8px}
+
+  .hasil{text-align:center;background:var(--hijau-tua);color:#fff;border-radius:14px;padding:28px;margin:22px 0}
+  .hasil .nilai{font-size:3.2rem;font-weight:800;color:var(--emas);font-family:Georgia,serif}
+  .hasil .rincian{font-size:.95rem;color:#d9ecdf;margin-top:6px}
+  .hasil .predikat{display:inline-block;margin-top:10px;background:var(--emas);color:var(--hijau-tua);font-weight:800;padding:6px 18px;border-radius:30px}
+  .feedback{text-align:left;background:#fff;border-radius:10px;padding:16px 20px;margin-top:16px;font-size:.88rem}
+  .feedback div{padding:5px 0;border-bottom:1px dashed #e2ede7}
+  .benar{color:#2f9e63;font-weight:700}
+  .salah{color:var(--merah);font-weight:700}
+  .status-kirim{margin-top:12px;font-weight:700;font-size:.9rem}
+  .status-kirim.ok{color:#2f9e63}
+  .status-kirim.err{color:var(--merah)}
+
+  .btn-kirim{background:var(--hijau);color:#fff;font-size:1rem;padding:14px 26px;width:100%}
+  .btn-kirim:hover{background:var(--hijau-tua)}
+  .btn-group{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn-group .btn{margin:0;flex:1 1 auto;text-align:center;font-size:.82rem}
+  .b-pdf{background:var(--emas);color:var(--hijau-tua)}
+  .b-skor{background:#2e77b3;color:#fff}
+  .b-dosen{background:var(--merah);color:#fff}
+  .b-reset{background:#8a9a92;color:#fff}
+
+  footer{background:#05271d;color:#9dbcb0;text-align:center;padding:28px 20px;font-size:.85rem}
+  footer a{color:var(--emas)}
+
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}.matan .ar,.dalil .ar{font-size:1.15rem}}
+  @media print{
+    nav,.hero .btns,.btn-group,.btn-kirim,.no-print,.foot-nav{display:none!important}
+    .hero{background:#fff;color:#000;padding:20px 0}
+    .hero h1,.hero p{color:#000}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="wrap">
+    <div class="brand">📖 MATAN <span>GHAYAH WA TAQRIB</span> — Pertemuan 5</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Isi</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#respon">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">PERTEMUAN 5</span>
+    <h1>Sunnah Hai'at</h1>
+    <p>Mendalami <b>sunnah hai'at</b> — amalan penyempurna sholat yang berupa bentuk dan sifat gerakan — dari takbiratul ihram hingga salam, beserta dalil-dalil otentik, tabel perbandingan, studi kasus, dan contoh penerapan dalam kehidupan sehari-hari.</p>
+    <div class="btns">
+      <a class="btn btn-emas" href="#m1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline" href="#ujian">📋 Kerjakan Uji Formatif</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PENDAHULUAN ================= -->
+<section id="m1">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Pendahuluan</div>
+      <h2>Sunnah Hai'at: Perhiasan Sholat yang Menyempurnakan Ibadah</h2>
+    </div>
+    <p>Pada Pertemuan 4, kita telah mempelajari perbedaan mendasar antara <b>sunnah ab'ad</b> dan <b>sunnah hai'at</b>. Pertemuan 5 ini akan mendalami <b>sunnah hai'at</b> secara komprehensif — mulai dari definisi, landasan dalil, rincian amalan pada setiap gerakan sholat, hingga implementasi praktis.</p>
+    <p>Jika rukun adalah "tulang punggung" dan sunnah ab'ad adalah "bagian penyempurna", maka <b>sunnah hai'at adalah "perhiasan"</b> yang membuat sholat menjadi indah, khusyuk, dan sesuai dengan tuntunan Rasulullah ﷺ secara utuh. Meskipun meninggalkan sunnah hai'at <b>tidak membatalkan sholat</b> dan <b>tidak memerlukan sujud sahwi</b>, mengerjakannya menambah <b>pahala, kekhusyukan, dan kesempurnaan</b> ibadah.</p>
+
+    <div class="matan">
+      <div class="lbl">📜 Kutipan Matan — Kitab Ash-Shalah (Lanjutan)</div>
+      <div class="ar">وَالْهَيْئَاتُ كَثِيرَةٌ: مِنْهَا رَفْعُ الْيَدَيْنِ حَذْوَ مَنْكِبَيْهِ عِنْدَ تَكْبِيرَةِ الْإِحْرَامِ وَعِنْدَ الرُّكُوعِ وَعِنْدَ الرَّفْعِ مِنْهُ، وَوَضْعُ الْيَدِ الْيُمْنَى عَلَى الْيُسْرَى تَحْتَ السُّرَّةِ، وَقِرَاءَةُ الْفَاتِحَةِ وَمَا تَيَسَّرَ مِنَ الْقُرْآنِ بَعْدَهَا فِي الرَّكْعَتَيْنِ الْأُولَيَيْنِ، وَالتَّأْمِينُ، وَالْجَهْرُ فِي مَوَاضِعِهِ، وَالْإِسْرَارُ فِي مَوَاضِعِهِ، وَغَيْرُ ذَلِكَ مِمَّا سَيَأْتِي بَيَانُهُ</div>
+      <div class="terjemah">"Sunnah hai'at banyak sekali, di antaranya: mengangkat kedua tangan sejajar bahu saat takbiratul ihram, saat ruku', dan saat bangun dari ruku'; meletakkan tangan kanan di atas tangan kiri di bawah pusar; membaca Al-Fatihah dan surat yang mudah dari Al-Qur'an setelahnya pada dua rakaat pertama; membaca amin; mengeraskan bacaan pada tempatnya; melirihkan bacaan pada tempatnya; dan lain-lain yang akan dijelaskan rinciannya."</div>
+    </div>
+
+    <p>Pernyataan matan ini menunjukkan bahwa sunnah hai'at <b>sangat banyak</b> dan tersebar di <b>setiap gerakan sholat</b>. Mempelajarinya secara sistematis akan membantu santri dan muslim awam untuk <b>meningkatkan kualitas sholat</b> dari sekadar "gugur kewajiban" menjadi "ibadah yang khusyuk dan sempurna".</p>
+  </div>
+</section>
+
+<!-- ================= VIDEO ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="video">
+      <h3 style="color:var(--emas)">🎬 Video: Praktik Sunnah Hai'at dari Takbir hingga Salam</h3>
+      <div class="ph">▶️ [ Ruang untuk embed video YouTube — ganti dengan link video Anda ]</div>
+      <small>Sumber: YouTube / Kanal Ponpes Abi Center</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KONSEP KUNCI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="box box-konsep">
+      <h4>🔑 Konsep Kunci</h4>
+      <ul>
+        <li><b>Sunnah Hai'at (هيئات):</b> Amalan-amalan yang merupakan <b>bentuk, sifat, atau cara</b> melaksanakan gerakan sholat. Bukan bagian substansial, melainkan "hiasan" yang menyempurnakan.</li>
+        <li><b>Hukum:</b> Sunnah muakkadah (ditekankan) atau sunnah ghairu muakkadah (tidak terlalu ditekankan). Meninggalkannya <b>tidak berdosa</b> dan <b>tidak perlu sujud sahwi</b>.</li>
+        <li><b>Fungsi:</b> Menambah pahala, meningkatkan kekhusyukan, dan meneladani Rasulullah ﷺ secara utuh.</li>
+        <li><b>Perbedaan dengan Ab'ad:</b> Ab'ad = "bagian" yang butuh sujud sahwi jika lupa; Hai'at = "bentuk" yang tidak butuh sujud sahwi.</li>
+        <li><b>Perbedaan dengan Rukun:</b> Rukun = wajib, batal jika ditinggalkan; Hai'at = sunnah, sah jika ditinggalkan.</li>
+      </ul>
+    </div>
+
+    <div class="box box-kasus">
+      <h4>📖 Studi Kasus 1: Sholat Sempurna vs Sholat Minimal</h4>
+      <p>Dua santri, Ahmad dan Budi, sholat berjamaah di masjid pesantren. <b>Ahmad</b> melaksanakan sholat dengan lengkap: mengangkat tangan saat takbir, bersedekap, membaca doa iftitah, ta'awwudz, amin dengan jahr, membaca surat setelah Fatihah, tasbih 3x di ruku' dan sujud, doa i'tidal lengkap, duduk iftirasy dan tawarruk dengan benar, serta menoleh sempurna saat salam. <b>Budi</b> hanya melaksanakan rukun-rukun wajib: takbir, Fatihah, ruku', i'tidal, sujud, duduk, salam — tanpa sunnah hai'at.</p>
+      <p><b>Analisis fiqhiyah:</b> Sholat keduanya <b>sah</b> karena rukun terpenuhi. Namun, sholat Ahmad <b>lebih sempurna</b> dan <b>lebih besar pahalanya</b> karena meneladani Rasulullah ﷺ secara utuh. Sholat Budi sah tapi "kering" dari kesempurnaan sunnah.</p>
+      <p><b>Pelajaran:</b> Memahami sunnah hai'at memotivasi kita untuk tidak hanya "menggugurkan kewajiban" tetapi <b>mencari kesempurnaan</b> dalam ibadah.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <h4>💭 Refleksi untuk Santri dan Guru Indonesia</h4>
+      <p>Di Indonesia, banyak muslim yang sholatnya "sah secara hukum" tetapi <b>kurang sempurna secara kualitas</b>. Mereka tidak tahu atau tidak terbiasa dengan sunnah hai'at. Tugas guru dan dai adalah <b>mengajarkan dengan hikmah</b>: bukan untuk menyalahkan yang belum sempurna, tetapi untuk <b>mengajak bertahap</b> menuju sholat yang lebih khusyuk dan sesuai sunnah. Pesantren dapat menjadikan pelatihan sunnah hai'at sebagai bagian dari kurikulum <i>tahsinul ibadah</i> (perbaikan ibadah).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.1 SUNNAH HAI'AT SEBELUM TAKBIR ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.1</div>
+      <h2>Sunnah Hai'at Sebelum Takbiratul Ihram</h2>
+    </div>
+
+    <h3>5.1.1 Menghadap Kiblat dengan Tubuh Sepenuhnya</h3>
+    <p>Menghadap kiblat adalah <b>syarat sah</b>, namun menghadap dengan <b>tubuh sepenuhnya</b> (bukan hanya wajah) adalah <b>sunnah hai'at</b>. Tubuh harus lurus menghadap kiblat, tidak miring ke kiri atau kanan.</p>
+
+    <h3>5.1.2 Niat di Hati (Sunnah Melafalkan)</h3>
+    <p>Niat di hati adalah <b>rukun</b>. Melafalkan niat dengan lisan (<i>"ushalli fardha..."</i>) hukumnya <b>sunnah hai'at</b> menurut jumhur Syafi'iyah — membantu menghadirkan hati. Lafadz niat disesuaikan dengan sholat yang akan dikerjakan.</p>
+
+    <h3>5.1.3 Mengangkat Kedua Tangan (Raf'ul Yadain)</h3>
+    <p>Mengangkat kedua tangan saat takbiratul ihram adalah <b>sunnah hai'at muakkadah</b>. Posisi tangan: <b>sejajar bahu</b> (menurut riwayat yang paling shahih) atau <b>sejajar telinga</b> (menurut sebagian riwayat). Jari-jari tangan dirapatkan, telapak tangan menghadap kiblat.</p>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا قَامَ إِلَى الصَّلَاةِ رَفَعَ يَدَيْهِ حَتَّى يَكُونَا حَذْوَ مَنْكِبَيْهِ ثُمَّ كَبَّرَ</div>
+      <div class="arti">"Rasulullah ﷺ apabila berdiri untuk sholat, mengangkat kedua tangannya hingga sejajar dengan kedua bahunya, lalu bertakbir."</div>
+      <div class="sumber">HR. Bukhari no. 735 & Muslim no. 390 (dari Abdullah bin Umar)</div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Posisi Raf'ul Yadain</th><th>Kapan Dilakukan</th><th>Dalil</th></tr>
+        <tr><td>Saat takbiratul ihram</td><td>Pembuka sholat</td><td>HR. Bukhari 735</td></tr>
+        <tr><td>Saat akan ruku'</td><td>Sebelum turun ruku'</td><td>HR. Bukhari 736</td></tr>
+        <tr><td>Saat bangun dari ruku' (i'tidal)</td><td>Setelah "Sami'allahu liman hamidah"</td><td>HR. Bukhari 737</td></tr>
+        <tr><td>Saat bangun dari tasyahhud awal</td><td>Menuju rakaat ketiga</td><td>HR. Bukhari 738</td></tr>
+      </table>
+    </div>
+
+    <h3>5.1.4 Bersedekap (Wad'ul Yadain)</h3>
+    <p>Setelah takbiratul ihram, kedua tangan <b>disedekapkan</b> di dada. Tangan kanan di atas tangan kiri, pergelangan tangan kanan menggenggam lengan kiri. Posisi: <b>di atas dada</b> (menurut riwayat shahih) atau <b>di bawah pusar</b> (menurut sebagian ulama Syafi'iyah).</p>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَضَعُ يَدَهُ الْيُمْنَى عَلَى يَدِهِ الْيُسْرَى عَلَى صَدْرِهِ</div>
+      <div class="arti">"Rasulullah ﷺ meletakkan tangan kanannya di atas tangan kirinya di atas dada."</div>
+      <div class="sumber">HR. Abu Dawud no. 759; Ibnu Khuzaimah no. 479 (dihasankan al-Albani)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.2 SUNNAH HAI'AT SETELAH TAKBIR ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.2</div>
+      <h2>Sunnah Hai'at Setelah Takbiratul Ihram</h2>
+    </div>
+
+    <h3>5.2.1 Membaca Doa Iftitah</h3>
+    <p>Setelah takbiratul ihram dan bersedekap, disunahkan membaca <b>doa iftitah</b> sebelum ta'awwudz dan Al-Fatihah. Doa iftitah ada beberapa riwayat, yang masyhur:</p>
+    <div class="dalil">
+      <div class="ar">اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ</div>
+      <div class="arti">"Ya Allah, jauhkanlah antara aku dan dosa-dosaku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, bersihkanlah aku dari dosa-dosaku sebagaimana baju putih dibersihkan dari kotoran. Ya Allah, cucilah aku dari dosa-dosaku dengan air, salju, dan embun."</div>
+      <div class="sumber">HR. Bukhari no. 744 & Muslim no. 598 (dari Abu Hurairah)</div>
+    </div>
+
+    <h3>5.2.2 Membaca Ta'awwudz</h3>
+    <p>Sebelum membaca Al-Fatihah, disunahkan membaca <b>ta'awwudz</b> (isti'adzah):</p>
+    <div class="dalil">
+      <div class="ar">أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ</div>
+      <div class="arti">"Aku berlindung kepada Allah dari godaan setan yang terkutuk."</div>
+      <div class="sumber">QS. An-Nahl: 98; HR. Bukhari no. 743</div>
+    </div>
+
+    <h3>5.2.3 Membaca Al-Fatihah (Rukun) + Surat Setelahnya (Sunnah)</h3>
+    <p>Membaca Al-Fatihah adalah <b>rukun</b>. Setelah Al-Fatihah, disunahkan membaca <b>surat atau ayat Al-Qur'an</b> pada <b>rakaat pertama dan kedua</b> (baik sholat fardhu maupun sunnah). Pada rakaat ketiga dan keempat, hanya Al-Fatihah (tanpa surat tambahan).</p>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقْرَأُ فِي الرَّكْعَتَيْنِ الْأُولَيَيْنِ مِنْ صَلَاةِ الظُّهْرِ بِفَاتِحَةِ الْكِتَابِ وَسُورَةٍ</div>
+      <div class="arti">"Rasulullah ﷺ membaca Al-Fatihah dan satu surat pada dua rakaat pertama sholat Zuhur."</div>
+      <div class="sumber">HR. Bukhari no. 776 & Muslim no. 451</div>
+    </div>
+
+    <h3>5.2.4 Membaca Amin</h3>
+    <p>Setelah selesai membaca Al-Fatihah (dan surat jika ada), disunahkan membaca <b>"Amin"</b> dengan <b>jahr (keras)</b> jika sholat jahr (Subuh, Maghrib 2 rakaat pertama, Isya 2 rakaat pertama), atau <b>sirr (pelan)</b> jika sholat sirr (Zuhur, Ashar, rakaat 3-4).</p>
+    <div class="dalil">
+      <div class="ar">إِذَا قَالَ الْإِمَامُ «آمِينَ» فَقُولُوا «آمِينَ»، فَإِنَّهُ مَنْ وَافَقَ قَوْلُهُ قَوْلَ الْمَلَائِكَةِ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ</div>
+      <div class="arti">"Apabila imam membaca 'Amin', maka bacalah 'Amin'. Sesungguhnya barangsiapa yang ucapannya bertepatan dengan ucapan malaikat, diampuni dosa-dosanya yang telah lalu."</div>
+      <div class="sumber">HR. Bukhari no. 781 & Muslim no. 410</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.3 SUNNAH HAI'AT RUKU' & I'TIDAL ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.3</div>
+      <h2>Sunnah Hai'at Ruku' dan I'tidal</h2>
+    </div>
+
+    <h3>5.3.1 Takbir Intiqal ke Ruku'</h3>
+    <p>Saat akan turun ruku', disunahkan membaca <b>takbir intiqal</b>: <i>"Allahu Akbar"</i>. Ini berbeda dengan takbiratul ihram — takbir intiqal hukumnya <b>sunnah hai'at</b>, bukan rukun.</p>
+
+    <h3>5.3.2 Posisi Ruku' yang Sempurna</h3>
+    <ul>
+      <li><b>Punggung lurus sejajar kepala:</b> Tidak terlalu mendongak, tidak terlalu menunduk.</li>
+      <li><b>Tangan memegang lutut:</b> Jari-jari direnggangkan, siku tidak menempel di badan.</li>
+      <li><b>Kepala sejajar punggung:</b> Tidak menunduk terlalu dalam, tidak mendongak.</li>
+      <li><b>Pandangan ke tempat sujud:</b> Mata melihat ke arah kaki/sujud.</li>
+    </ul>
+    <div class="dalil">
+      <div class="ar">إِذَا رَكَعْتَ فَضَعْ يَدَيْكَ عَلَى رُكْبَتَيْكَ، وَامْدَدْ ظَهْرَكَ، وَامْكُثْ حَتَّى يَرْجِعَ كُلُّ فَقَارٍ إِلَى مَكَانِهِ</div>
+      <div class="arti">"Apabila engkau ruku', letakkan kedua tangan di lutut, luruskan punggung, dan diamkanlah hingga setiap ruas tulang kembali pada posisinya."</div>
+      <div class="sumber">HR. Abu Dawud no. 860; Ibnu Hibban no. 1860</div>
+    </div>
+
+    <h3>5.3.3 Bacaan Ruku' (Tasbih)</h3>
+    <p>Bacaan minimal: <i>"Subhana Rabbiyal 'Azhim"</i> sekali. Bacaan sempurna: <b>3x, 5x, 7x, atau 9x</b> (ganjil). Disunahkan menambah: <i>"Subhana Rabbiyal 'Azhim wa bihamdih"</i>.</p>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ فِي رُكُوعِهِ: سُبْحَانَ رَبِّيَ الْعَظِيمِ</div>
+      <div class="arti">"Rasulullah ﷺ membaca dalam ruku'nya: Subhana Rabbiyal 'Azhim (Maha Suci Tuhanku Yang Maha Agung)."</div>
+      <div class="sumber">HR. Muslim no. 772 (dari 'Aisyah)</div>
+    </div>
+
+    <h3>5.3.4 Bangun dari Ruku' (I'tidal)</h3>
+    <p>Saat bangun dari ruku', disunahkan:</p>
+    <ol>
+      <li>Mengangkat kedua tangan (raf'ul yadain) — sunnah hai'at.</li>
+      <li>Membaca: <i>"Sami'allahu liman hamidah"</i> (bagi imam atau sholat sendiri).</li>
+      <li>Setelah tegak, membaca: <i>"Rabbana wa lakal hamd"</i> atau doa i'tidal yang lebih panjang.</li>
+    </ol>
+    <div class="dalil">
+      <div class="ar">رَبَّنَا وَلَكَ الْحَمْدُ، حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ</div>
+      <div class="arti">"Ya Rabb kami, bagi-Mu segala puji, pujian yang banyak, baik, dan penuh berkah di dalamnya."</div>
+      <div class="sumber">HR. Bukhari no. 796 (dari Rifaa'ah bin Rafi')</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.4 SUNNAH HAI'AT SUJUD ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.4</div>
+      <h2>Sunnah Hai'at Sujud</h2>
+    </div>
+
+    <h3>5.4.1 Takbir Intiqal ke Sujud</h3>
+    <p>Saat turun sujud, disunahkan membaca <i>"Allahu Akbar"</i>. Ini sunnah hai'at, bukan rukun.</p>
+
+    <h3>5.4.2 Posisi Sujud yang Sempurna</h3>
+    <ul>
+      <li><b>Tujuh anggota badan menempel lantai:</b> Dahi (bersama hidung), dua telapak tangan, dua lutut, dua ujung jari kaki.</li>
+      <li><b>Jari-jari tangan dirapatkan:</b> Menghadap kiblat, tidak terlalu renggang.</li>
+      <li><b>Siku tidak menempel di lantai:</b> Terangkat, tidak merapat ke badan.</li>
+      <li><b>Perut tidak menempel paha:</b> Ada jarak antara perut dan paha.</li>
+      <li><b>Punggung lurus:</b> Tidak terlalu mendongak, tidak terlalu menunduk.</li>
+    </ul>
+    <div class="dalil">
+      <div class="ar">أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ: عَلَى الْجَبْهَةِ، وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ، وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ، وَأَطْرَافِ الْقَدَمَيْنِ</div>
+      <div class="arti">"Aku diperintahkan untuk sujud di atas tujuh tulang: dahi (sambil menunjuk hidung), dua telapak tangan, dua lutut, dan ujung-ujung kedua kaki."</div>
+      <div class="sumber">HR. Bukhari no. 812 & Muslim no. 490 (dari Ibnu Abbas)</div>
+    </div>
+
+    <h3>5.4.3 Bacaan Sujud (Tasbih)</h3>
+    <p>Bacaan minimal: <i>"Subhana Rabbiyal A'la"</i> sekali. Bacaan sempurna: <b>3x, 5x, 7x, atau 9x</b> (ganjil). Disunahkan menambah: <i>"Subhana Rabbiyal A'la wa bihamdih"</i>.</p>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ فِي سُجُودِهِ: سُبْحَانَ رَبِّيَ الْأَعْلَى</div>
+      <div class="arti">"Rasulullah ﷺ membaca dalam sujudnya: Subhana Rabbiyal A'la (Maha Suci Tuhanku Yang Maha Tinggi)."</div>
+      <div class="sumber">HR. Muslim no. 772 (dari 'Aisyah)</div>
+    </div>
+
+    <h3>5.4.4 Doa dalam Sujud</h3>
+    <p>Sujud adalah <b>waktu paling dekat</b> antara hamba dengan Rabb-nya. Disunahkan memperbanyak doa, terutama doa-doa akhirat.</p>
+    <div class="dalil">
+      <div class="ar">أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ</div>
+      <div class="arti">"Keadaan paling dekat seorang hamba dengan Rabb-nya adalah ketika ia sujud, maka perbanyaklah doa."</div>
+      <div class="sumber">HR. Muslim no. 482 (dari Abu Hurairah)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.5 SUNNAH HAI'AT DUDUK ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.5</div>
+      <h2>Sunnah Hai'at Duduk dalam Sholat</h2>
+    </div>
+
+    <h3>5.5.1 Duduk Iftirasy (Duduk di Atas Kaki Kiri)</h3>
+    <p><b>Duduk iftirasy</b> adalah duduk di atas <b>kaki kiri</b> yang dibentangkan, sementara <b>kaki kanan tegak</b> dengan jari-jari menghadap kiblat. Posisi ini dilakukan pada:</p>
+    <ul>
+      <li>Duduk di antara dua sujud</li>
+      <li>Duduk tasyahhud awal</li>
+    </ul>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا جَلَسَ فِي الصَّلَاةِ جَلَسَ عَلَى رِجْلِهِ الْيُسْرَى وَنَصَبَ الْيُمْنَى</div>
+      <div class="arti">"Rasulullah ﷺ apabila duduk dalam sholat, duduk di atas kaki kirinya dan menegakkan kaki kanannya."</div>
+      <div class="sumber">HR. Muslim no. 579 (dari Abu Humaid as-Sa'idi)</div>
+    </div>
+
+    <h3>5.5.2 Duduk Tawarruk (Duduk dengan Kaki Kiri Keluar)</h3>
+    <p><b>Duduk tawarruk</b> adalah duduk dengan <b>kaki kiri dikeluarkan dari bawah kaki kanan</b>, dan <b>pantat menempel lantai</b>. Posisi ini dilakukan pada:</p>
+    <ul>
+      <li>Duduk tasyahhud akhir</li>
+    </ul>
+    <div class="dalil">
+      <div class="ar">ثُمَّ نَفَرَ رِجْلَهُ الْيُسْرَى وَقَعَدَ مُتَوَرِّكًا</div>
+      <div class="arti">"Kemudian ia meluruskan kaki kirinya dan duduk tawarruk."</div>
+      <div class="sumber">HR. Bukhari no. 828 (dari Abu Humaid as-Sa'idi)</div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Jenis Duduk</th><th>Posisi</th><th>Dilakukan Saat</th><th>Hukum</th></tr>
+        <tr><td><b>Iftirasy</b></td><td>Duduk di atas kaki kiri, kaki kanan tegak</td><td>Di antara dua sujud, tasyahhud awal</td><td>Sunnah hai'at</td></tr>
+        <tr><td><b>Tawarruk</b></td><td>Kaki kiri keluar dari bawah kaki kanan, pantat di lantai</td><td>Tasyahhud akhir</td><td>Sunnah hai'at</td></tr>
+      </table>
+    </div>
+
+    <h3>5.5.3 Posisi Tangan Saat Duduk</h3>
+    <ul>
+      <li><b>Tangan kanan:</b> Diletakkan di paha kanan, jari-jari menggenggam (seperti memegang tasbih), jari telunjuk menunjuk ke kiblat saat tasyahhud.</li>
+      <li><b>Tangan kiri:</b> Diletakkan di paha kiri, jari-jari diratakan.</li>
+    </ul>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا جَلَسَ فِي التَّشَهُّدِ وَضَعَ يَدَهُ الْيُسْرَى عَلَى فَخِذِهِ الْيُسْرَى، وَيَدَهُ الْيُمْنَى عَلَى فَخِذِهِ الْيُمْنَى، وَعَقَدَ خَمْسِينَ وَأَشَارَ بِالسَّبَّابَةِ</div>
+      <div class="arti">"Rasulullah ﷺ apabila duduk tasyahhud, meletakkan tangan kiri di paha kiri, tangan kanan di paha kanan, menggenggam lima jari (tangan kanan), dan menunjuk dengan jari telunjuk."</div>
+      <div class="sumber">HR. Muslim no. 580 (dari Abdullah bin Zubair)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.6 JAHR & SIR ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.6</div>
+      <h2>Jahr (Mengeraskan) dan Sirr (Melirihkan) Bacaan</h2>
+    </div>
+    <p>Mengeraskan atau melirihkan bacaan adalah <b>sunnah hai'at</b> yang berkaitan dengan <b>waktu dan jenis sholat</b>. Ini berbeda dengan madzhab lain yang mungkin memiliki ketentuan berbeda.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Sholat</th><th>Rakaat</th><th>Hukum Bacaan</th><th>Keterangan</th></tr>
+        <tr><td rowspan="2"><b>Subuh</b></td><td>1 & 2</td><td><b>Jahr</b> (keras)</td><td>Imam dan munfarid (sholat sendiri) sama-sama jahr</td></tr>
+        <tr><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td rowspan="2"><b>Zuhur</b></td><td>1-4</td><td><b>Sirr</b> (pelan)</td><td>Semua rakaat sirr</td></tr>
+        <tr><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td rowspan="2"><b>Ashar</b></td><td>1-4</td><td><b>Sirr</b> (pelan)</td><td>Semua rakaat sirr</td></tr>
+        <tr><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td rowspan="2"><b>Maghrib</b></td><td>1 & 2</td><td><b>Jahr</b> (keras)</td><td>Rakaat 1 & 2 jahr</td></tr>
+        <tr><td>3</td><td><b>Sirr</b> (pelan)</td><td>Rakaat 3 sirr</td></tr>
+        <tr><td rowspan="2"><b>Isya</b></td><td>1 & 2</td><td><b>Jahr</b> (keras)</td><td>Rakaat 1 & 2 jahr</td></tr>
+        <tr><td>3 & 4</td><td><b>Sirr</b> (pelan)</td><td>Rakaat 3 & 4 sirr</td></tr>
+      </table>
+    </div>
+
+    <div class="dalil">
+      <div class="ar">جَهَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي صَلَاةِ الْفَجْرِ وَفِي الرَّكْعَتَيْنِ الْأُولَيَيْنِ مِنْ صَلَاةِ الْمَغْرِبِ وَالْعِشَاءِ، وَأَسَرَّ فِي صَلَاةِ الظُّهْرِ وَالْعَصْرِ وَفِي الرَّكْعَةِ الثَّالِثَةِ مِنَ الْمَغْرِبِ وَالرَّكْعَتَيْنِ الْأَخِيرَتَيْنِ مِنَ الْعِشَاءِ</div>
+      <div class="arti">"Rasulullah ﷺ mengeraskan bacaan pada sholat Subuh, dua rakaat pertama Maghrib dan Isya, serta melirihkan bacaan pada Zuhur, Ashar, rakaat ketiga Maghrib, dan dua rakaat terakhir Isya."</div>
+      <div class="sumber">HR. Muslim no. 450 (dari Abu Qatadah)</div>
+    </div>
+
+    <div class="box box-peringatan">
+      <h4>⚠️ Kesalahan Umum tentang Jahr dan Sirr</h4>
+      <ul>
+        <li><b>Makmum membaca jahr mengikuti imam:</b> Makmum <b>tidak boleh</b> membaca jahr lebih keras dari imam. Cukup baca pelan atau dalam hati.</li>
+        <li><b>Sholat sendiri tidak jahr:</b> Sholat sendiri (munfarid) <b>boleh jahr atau sirr</b> — bebas memilih. Namun, jahr lebih utama untuk sholat-sholat yang memang disyariatkan jahr.</li>
+        <li><b>Jahr pada Zuhur/Ashar:</b> Ini <b>khilaf dengan sunnah</b>. Zuhur dan Ashar adalah sholat sirr.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.7 SALAM ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.7</div>
+      <h2>Sunnah Hai'at Salam</h2>
+    </div>
+
+    <h3>5.7.1 Posisi Tangan Saat Salam</h3>
+    <p>Saat salam, tangan tetap <b>berada di paha</b> (tidak diangkat). Jari telunjuk kanan tetap <b>menunjuk kiblat</b> hingga salam selesai.</p>
+
+    <h3>5.7.2 Menoleh Saat Salam</h3>
+    <p>Salam dilakukan dengan <b>menoleh ke kanan</b> lalu <b>ke kiri</b>. Penolehannya <b>sempurna</b> — hingga <b>pipi kanan/kiri terlihat dari belakang</b>. Ini adalah sunnah hai'at.</p>
+    <div class="dalil">
+      <div class="ar">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُسَلِّمُ عَنْ يَمِينِهِ حَتَّى يُرَى بَيَاضُ خَدِّهِ الْأَيْمَنِ، وَعَنْ يَسَارِهِ حَتَّى يُرَى بَيَاضُ خَدِّهِ الْأَيْسَرِ</div>
+      <div class="arti">"Rasulullah ﷺ salam ke kanan hingga terlihat putih pipi kanannya, dan ke kiri hingga terlihat putih pipi kirinya."</div>
+      <div class="sumber">HR. Muslim no. 582 (dari Sa'd bin Abi Waqqash)</div>
+    </div>
+
+    <h3>5.7.3 Lafadz Salam</h3>
+    <p>Lafadz salam: <i>"Assalamu 'alaikum wa rahmatullah"</i> (ke kanan), lalu <i>"Assalamu 'alaikum wa rahmatullah"</i> (ke kiri). Ini sunnah hai'at — lafadz minimal cukup <i>"Assalamu 'alaikum"</i>.</p>
+  </div>
+</section>
+
+<!-- ================= 5.8 TABEL LENGKAP ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.8</div>
+      <h2>Tabel Lengkap Sunnah Hai'at dalam Sholat</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>No.</th><th>Sunnah Hai'at</th><th>Posisi</th><th>Dalil Pokok</th></tr>
+        <tr><td>1</td><td>Menghadap kiblat dengan tubuh sepenuhnya</td><td>Sebelum takbir</td><td>QS. Al-Baqarah: 144</td></tr>
+        <tr><td>2</td><td>Melafalkan niat</td><td>Sebelum takbir</td><td>Ijtihad ulama Syafi'iyah</td></tr>
+        <tr><td>3</td><td>Mengangkat tangan (raf'ul yadain)</td><td>Takbir, ruku', i'tidal, bangun tasyahhud awal</td><td>HR. Bukhari 735</td></tr>
+        <tr><td>4</td><td>Bersedekap (wad'ul yadain)</td><td>Setelah takbir</td><td>HR. Abu Dawud 759</td></tr>
+        <tr><td>5</td><td>Membaca doa iftitah</td><td>Setelah bersedekap</td><td>HR. Bukhari 744</td></tr>
+        <tr><td>6</td><td>Membaca ta'awwudz</td><td>Sebelum Fatihah</td><td>QS. An-Nahl: 98</td></tr>
+        <tr><td>7</td><td>Membaca surat setelah Fatihah</td><td>Rakaat 1 & 2</td><td>HR. Bukhari 776</td></tr>
+        <tr><td>8</td><td>Membaca amin</td><td>Setelah Fatihah (+ surat)</td><td>HR. Bukhari 781</td></tr>
+        <tr><td>9</td><td>Jahr/sirr sesuai tempat</td><td>Sesuai jenis sholat</td><td>HR. Muslim 450</td></tr>
+        <tr><td>10</td><td>Takbir intiqal</td><td>Pindah gerakan</td><td>HR. Bukhari 793</td></tr>
+        <tr><td>11</td><td>Posisi ruku' sempurna</td><td>Saat ruku'</td><td>HR. Abu Dawud 860</td></tr>
+        <tr><td>12</td><td>Tasbih ruku' 3x/5x/7x</td><td>Saat ruku'</td><td>HR. Muslim 772</td></tr>
+        <tr><td>13</td><td>Doa i'tidal panjang</td><td>Saat i'tidal</td><td>HR. Bukhari 796</td></tr>
+        <tr><td>14</td><td>Posisi sujud sempurna (7 anggota)</td><td>Saat sujud</td><td>HR. Bukhari 812</td></tr>
+        <tr><td>15</td><td>Tasbih sujud 3x/5x/7x</td><td>Saat sujud</td><td>HR. Muslim 772</td></tr>
+        <tr><td>16</td><td>Doa dalam sujud</td><td>Saat sujud</td><td>HR. Muslim 482</td></tr>
+        <tr><td>17</td><td>Duduk iftirasy</td><td>Antara dua sujud, tasyahhud awal</td><td>HR. Muslim 579</td></tr>
+        <tr><td>18</td><td>Duduk tawarruk</td><td>Tasyahhud akhir</td><td>HR. Bukhari 828</td></tr>
+        <tr><td>19</td><td>Posisi tangan saat duduk</td><td>Saat tasyahhud</td><td>HR. Muslim 580</td></tr>
+        <tr><td>20</td><td>Menunjuk dengan jari telunjuk</td><td>Saat tasyahhud</td><td>HR. Muslim 580</td></tr>
+        <tr><td>21</td><td>Menoleh sempurna saat salam</td><td>Saat salam</td><td>HR. Muslim 582</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5.9 IMPLEMENTASI ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 5.9</div>
+      <h2>Implementasi dan Kesalahan Umum</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Kesalahan Umum</th><th>Analisis Fiqhiyah</th><th>Solusi</th></tr>
+        <tr><td>Tidak mengangkat tangan saat takbir/ruku'/i'tidal</td><td>Meninggalkan sunnah hai'at — sholat sah tapi kurang sempurna</td><td>Latih raf'ul yadain di setiap posisi yang disyariatkan</td></tr>
+        <tr><td>Tidak bersedekap atau posisi salah</td><td>Meninggalkan sunnah hai'at</td><td>Latih bersedekap di dada dengan tangan kanan di atas kiri</td></tr>
+        <tr><td>Tidak membaca surat setelah Fatihah</td><td>Meninggalkan sunnah hai'at (rakaat 1 & 2)</td><td>Hafalkan surat pendek (Al-Ikhlas, Al-Falaq, An-Nas, Al-Kafirun, Al-Ma'un)</td></tr>
+        <tr><td>Tidak membaca amin atau pelan sekali</td><td>Meninggalkan sunnah jahr pada sholat jahr</td><td>Baca amin dengan jahr setelah imam selesai Fatihah</td></tr>
+        <tr><td>Sujud tidak sempurna (5 anggota badan)</td><td>Meninggalkan sunnah hai'at — 7 anggota badan yang benar</td><td>Latih sujud dengan dahi+hidung, 2 tangan, 2 lutut, 2 ujung kaki</td></tr>
+        <tr><td>Duduk tasyahhud akhir dengan iftirasy</td><td>Keliru — seharusnya tawarruk</td><td>Latih duduk tawarruk: kaki kiri keluar, pantat di lantai</td></tr>
+        <tr><td>Salam tidak menoleh sempurna</td><td>Meninggalkan sunnah hai'at</td><td>Latih menoleh hingga pipi terlihat dari belakang</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-tips">
+      <h4>💡 7 Tips Praktis Menerapkan Sunnah Hai'at</h4>
+      <ol>
+        <li><b>Mulai bertahap:</b> Jangan langsung semua — mulai dari raf'ul yadain dan bersedekap.</li>
+        <li><b>Hafalkan bacaan:</b> Doa iftitah, ta'awwudz, amin, tasbih 3x, doa i'tidal, doa sujud.</li>
+        <li><b>Latih posisi duduk:</b> Iftirasy untuk tasyahhud awal, tawarruk untuk tasyahhud akhir.</li>
+        <li><b>Perhatikan jahr/sirr:</b> Subuh, Maghrib (2 rakaat), Isya (2 rakaat) = jahr; Zuhur, Ashar = sirr.</li>
+        <li><b>Rekam sholat sendiri:</b> Video sholat untuk evaluasi posisi dan gerakan.</li>
+        <li><b>Sholat berjamaah di masjid:</b> Perhatikan imam yang baik, tiru gerakannya.</li>
+        <li><b>Minta koreksi guru/ustadz:</b> Mintalah ustadz atau santri senior mengoreksi sholat Anda.</li>
+      </ol>
+    </div>
+
+    <div class="box box-peringatan">
+      <h4>⚠️ Sikap yang Benar</h4>
+      <ul>
+        <li><b>Jangan berlebihan (ghuluw):</b> Menuntut orang lain sempurna sunnah hai'at adalah ghuluw. Ajak dengan hikmah.</li>
+        <li><b>Jangan meremehkan (tafriith):</b> Menganggap sunnah hai'at tidak penting adalah tafriith. Ia menambah kesempurnaan.</li>
+        <li><b>Utamakan rukun:</b> Pastikan rukun sempurna dulu, baru sempurnakan dengan sunnah hai'at.</li>
+        <li><b>Bertahap:</b> Tidak perlu langsung sempurna — yang penting konsisten dan terus belajar.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Penutup</div>
+      <h2>Kesimpulan</h2>
+    </div>
+    <p>1) Sunnah hai'at adalah amalan penyempurna sholat yang berupa <b>bentuk dan sifat gerakan</b> — bukan bagian substansial. 2) Meninggalkannya <b>tidak membatalkan sholat</b> dan <b>tidak perlu sujud sahwi</b>, namun mengerjakannya menambah <b>pahala dan kesempurnaan</b>. 3) Sunnah hai'at tersebar di <b>setiap gerakan sholat</b>: dari takbir (raf'ul yadain, bersedekap, doa iftitah), ruku' (posisi sempurna, tasbih 3x), i'tidal (doa panjang), sujud (7 anggota badan, tasbih, doa), duduk (iftirasy/tawarruk), hingga salam (menoleh sempurna). 4) <b>Jahr dan sirr</b> adalah sunnah hai'at yang berkaitan dengan waktu dan jenis sholat. 5) Implementasi memerlukan <b>latihan bertahap</b>: mulai dari yang mudah, konsisten, dan minta koreksi guru. 6) Pertemuan selanjutnya (Pertemuan 6) akan membahas <b>perbedaan sholat laki-laki dan perempuan</b>.</p>
+    <p>Mari kita jadikan setiap sholat sebagai ibadah yang <b>sempurna lahir dan batin</b> — rukunnya terjaga, sunnah ab'adnya ditunaikan, dan sunnah hai'atnya diamalkan. Sebagaimana sabda Rasulullah ﷺ: <i>"Sholatlah kalian sebagaimana kalian melihat aku sholat."</i> (HR. Bukhari).</p>
+  </div>
+</section>
+
+<!-- ================= REFERENSI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kick">Referensi</div>
+      <h2>📚 Daftar Pustaka</h2>
+    </div>
+    <div class="teks" style="font-size:.92rem;color:#4a5a52">
+      <ul>
+        <li>Al-Qur'an al-Karim dan Terjemahnya, Kementerian Agama RI.</li>
+        <li>Abu Syuja', Ahmad bin al-Husain. <i>Ghayat al-Ikhtisar</i> (Matan Abu Syuja').</li>
+        <li>Al-Bukhari, Muhammad bin Ismail. <i>Shahih al-Bukhari</i>.</li>
+        <li>Muslim bin al-Hajjaj. <i>Shahih Muslim</i>.</li>
+        <li>Abu Dawud, Sulaiman bin al-Asy'ats. <i>Sunan Abu Dawud</i>.</li>
+        <li>At-Tirmidzi, Muhammad bin Isa. <i>Sunan at-Tirmidzi</i>.</li>
+        <li>An-Nasa'i, Ahmad bin Syu'aib. <i>Sunan an-Nasa'i</i>.</li>
+        <li>Ibnu Majah, Muhammad bin Yazid. <i>Sunan Ibnu Majah</i>.</li>
+        <li>An-Nawawi, Yahya bin Syaraf. <i>Al-Majmu' Syarh al-Muhadzdzab</i>; <i>Raudhatuth Thalibin</i>; <i>Riyadhus Shalihin</i>.</li>
+        <li>Ibnu Qudamah, Abdullah. <i>Al-Mughni</i>.</li>
+        <li>Az-Zuhaili, Wahbah. <i>Al-Fiqh al-Islami wa Adillatuh</i>.</li>
+        <li>Tim Khatib, Muhammad. <i>Fiqh al-Manhaji 'ala Madzhab al-Imam asy-Syafi'i</i>.</li>
+        <li>Sabiq, Sayyid. <i>Fiqhus Sunnah</i>.</li>
+        <li>Al-Albani, Muhammad Nashiruddin. <i>Sifat Shalat Nabi ﷺ</i>.</li>
+        <li>Al-Jaziri, Abdurrahman. <i>Al-Fiqh 'ala al-Madzahib al-Arba'ah</i>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOT NAV ================= -->
+<div class="foot-nav">
+  <div class="wrap">
+    <a href="index.html">← Kembali ke Daftar Isi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="6.html">Pertemuan 6: Perbedaan Sholat Laki-laki dan Perempuan →</a>
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="ujian">
+  <div class="wrap">
+    <div class="ujian-head">
+      <h2>📋 Uji Formatif 5 — Sunnah Hai'at</h2>
+      <p>📝 <b>Bagian A:</b> Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ <b>Bagian B:</b> Essay (5 soal, skor 20/soal)<br>📚 Materi: sunnah hai'at dari takbir hingga salam, dalil, posisi gerakan, jahr/sirr, studi kasus, dan implementasi.<br>⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</p>
+    </div>
+
+    <form id="formUji" onsubmit="return false;">
+
+      <!-- DATA PESERTA -->
+      <div class="card-uji">
+        <h3>👤 Data Peserta Uji</h3>
+        <div class="warn">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+        <div class="grid2">
+          <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+          <div><label>NIS / NIM *</label><input type="text" id="dNim" placeholder="Nomor induk santri / mahasiswa"></div>
+          <div><label>📅 Tanggal Uji</label><input type="date" id="dTgl"></div>
+          <div><label>Asal Pesantren / Institusi</label><input type="text" id="dAsal" placeholder="Nama pesantren / sekolah / lembaga"></div>
+          <div>
+            <label>Jenjang</label>
+            <select id="dJenjang">
+              <option value="">— Pilih Jenjang —</option>
+              <option>Ibtidaiyah (Ula)</option>
+              <option>Tsanawiyah (Wustha)</option>
+              <option>Aliyah (Ulya)</option>
+              <option>Umum / Belajar Mandiri</option>
+            </select>
+          </div>
+          <div><label>Kelas / Halaqah</label><input type="text" id="dKelas" placeholder="Contoh: Halaqah 3 / Kelas 10"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="card-uji">
+        <h3>📋 Bagian A — Pilihan Ganda</h3>
+        <div class="warn">⚠️ Mohon jawab semua 10 soal pilihan ganda terlebih dahulu!</div>
+
+        <div class="soal" data-q="q1"><div class="q">1. Hukum meninggalkan sunnah hai'at dalam sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q1" value="a"> a. Sholat tidak sah</label>
+          <label class="opt"><input type="radio" name="q1" value="b"> b. Sholat sah, tidak perlu sujud sahwi</label>
+          <label class="opt"><input type="radio" name="q1" value="c"> c. Sholat sah, tapi perlu sujud sahwi</label>
+          <label class="opt"><input type="radio" name="q1" value="d"> d. Harus mengulang sholat</label></div>
+
+        <div class="soal" data-q="q2"><div class="q">2. Sunnah hai'at berbeda dengan sunnah ab'ad karena sunnah hai'at merupakan...</div>
+          <label class="opt"><input type="radio" name="q2" value="a"> a. Bagian substansial sholat</label>
+          <label class="opt"><input type="radio" name="q2" value="b"> b. Rukun yang wajib</label>
+          <label class="opt"><input type="radio" name="q2" value="c"> c. Bentuk/sifat gerakan sholat</label>
+          <label class="opt"><input type="radio" name="q2" value="d"> d. Syarat sah sholat</label></div>
+
+        <div class="soal" data-q="q3"><div class="q">3. Mengangkat kedua tangan saat takbiratul ihram, ruku', dan i'tidal disebut...</div>
+          <label class="opt"><input type="radio" name="q3" value="a"> a. Wad'ul yadain</label>
+          <label class="opt"><input type="radio" name="q3" value="b"> b. Raf'ul yadain</label>
+          <label class="opt"><input type="radio" name="q3" value="c"> c. Qunut</label>
+          <label class="opt"><input type="radio" name="q3" value="d"> d. Tasyahhud</label></div>
+
+        <div class="soal" data-q="q4"><div class="q">4. Posisi bersedekap yang benar menurut hadits shahih adalah...</div>
+          <label class="opt"><input type="radio" name="q4" value="a"> a. Di atas dada</label>
+          <label class="opt"><input type="radio" name="q4" value="b"> b. Di bawah pusar</label>
+          <label class="opt"><input type="radio" name="q4" value="c"> c. Di samping badan</label>
+          <label class="opt"><input type="radio" name="q4" value="d"> d. Di belakang punggung</label></div>
+
+        <div class="soal" data-q="q5"><div class="q">5. Membaca "Amin" setelah Al-Fatihah hukumnya...</div>
+          <label class="opt"><input type="radio" name="q5" value="a"> a. Rukun</label>
+          <label class="opt"><input type="radio" name="q5" value="b"> b. Sunnah hai'at</label>
+          <label class="opt"><input type="radio" name="q5" value="c"> c. Sunnah ab'ad</label>
+          <label class="opt"><input type="radio" name="q5" value="d"> d. Wajib</label></div>
+
+        <div class="soal" data-q="q6"><div class="q">6. Membaca surat setelah Al-Fatihah pada rakaat pertama dan kedua hukumnya...</div>
+          <label class="opt"><input type="radio" name="q6" value="a"> a. Rukun</label>
+          <label class="opt"><input type="radio" name="q6" value="b"> b. Sunnah ab'ad</label>
+          <label class="opt"><input type="radio" name="q6" value="c"> c. Sunnah hai'at</label>
+          <label class="opt"><input type="radio" name="q6" value="d"> d. Mubah</label></div>
+
+        <div class="soal" data-q="q7"><div class="q">7. Sholat yang dibaca dengan jahr (keras) pada dua rakaat pertama adalah...</div>
+          <label class="opt"><input type="radio" name="q7" value="a"> a. Zuhur dan Ashar</label>
+          <label class="opt"><input type="radio" name="q7" value="b"> b. Subuh, Maghrib, dan Isya</label>
+          <label class="opt"><input type="radio" name="q7" value="c"> c. Semua sholat fardhu</label>
+          <label class="opt"><input type="radio" name="q7" value="d"> d. Hanya sholat Subuh</label></div>
+
+        <div class="soal" data-q="q8"><div class="q">8. Duduk iftirasy dilakukan pada...</div>
+          <label class="opt"><input type="radio" name="q8" value="a"> a. Tasyahhud akhir</label>
+          <label class="opt"><input type="radio" name="q8" value="b"> b. Di antara dua sujud dan tasyahhud awal</label>
+          <label class="opt"><input type="radio" name="q8" value="c"> c. Setelah salam</label>
+          <label class="opt"><input type="radio" name="q8" value="d"> d. Sebelum takbiratul ihram</label></div>
+
+        <div class="soal" data-q="q9"><div class="q">9. Duduk tawarruk dilakukan pada...</div>
+          <label class="opt"><input type="radio" name="q9" value="a"> a. Tasyahhud awal</label>
+          <label class="opt"><input type="radio" name="q9" value="b"> b. Tasyahhud akhir</label>
+          <label class="opt"><input type="radio" name="q9" value="c"> c. Di antara dua sujud</label>
+          <label class="opt"><input type="radio" name="q9" value="d"> d. Sebelum ruku'</label></div>
+
+        <div class="soal" data-q="q10"><div class="q">10. Menoleh saat salam yang sempurna adalah hingga...</div>
+          <label class="opt"><input type="radio" name="q10" value="a"> a. Dahi terlihat dari belakang</label>
+          <label class="opt"><input type="radio" name="q10" value="b"> b. Pipi terlihat dari belakang</label>
+          <label class="opt"><input type="radio" name="q10" value="c"> c. Telinga terlihat dari belakang</label>
+          <label class="opt"><input type="radio" name="q10" value="d"> d. Leher terlihat dari belakang</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="card-uji">
+        <h3>✍️ Bagian B — Essay</h3>
+        <div class="warn">⚠️ Mohon isi semua 5 soal essay! (Akan dikoreksi langsung oleh penulis)</div>
+        <div class="soal essay"><div class="q">1. Jelaskan perbedaan mendasar antara sunnah hai'at, sunnah ab'ad, dan rukun sholat beserta konsekuensi hukum jika masing-masing ditinggalkan!</div><textarea id="e1" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">2. Sebutkan dan jelaskan sunnah hai'at yang dilakukan sebelum takbiratul ihram hingga setelah takbiratul ihram beserta dalilnya!</div><textarea id="e2" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">3. Analisis studi kasus Ahmad dan Budi: mengapa sholat Ahmad lebih sempurna meskipun keduanya sah? Jelaskan dari perspektif fiqih Syafi'iyah!</div><textarea id="e3" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">4. Jelaskan perbedaan duduk iftirasy dan tawarruk beserta posisi dan waktu pelaksanaannya dalam sholat!</div><textarea id="e4" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">5. Rancang tips praktis untuk santri agar dapat menerapkan sunnah hai'at secara bertahap dalam kehidupan sehari-hari!</div><textarea id="e5" placeholder="Tulis jawaban Anda..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasilBox">
+        <div style="color:#d9ecdf">📊 HASIL UJI FORMATIF</div>
+        <div class="nilai" id="nilaiAkhir">0</div>
+        <div class="rincian" id="rincianSkor">Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)</div>
+        <div class="predikat" id="predikat" style="display:none">—</div>
+        <div class="feedback" id="feedback" style="display:none"></div>
+        <div class="status-kirim" id="statusKirim"></div>
+      </div>
+
+      <!-- AKSI -->
+      <div class="card-uji">
+        <button type="button" class="btn btn-kirim" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <div class="btn-group">
+          <button type="button" class="btn b-pdf" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="btn b-skor" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="btn b-dosen" onclick="kirimEmailPenulis()">✉️ KIRIM EMAIL PENULIS</button>
+          <button type="button" class="btn b-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+        </div>
+        <p style="font-size:.8rem;color:var(--abu);margin-top:12px">✉️ Hasil ujian terkirim sebagai email terformat rapi (template: table) ke <b>rahmadinadesfia@gmail.com</b> melalui formSubmit.co. Bagian essay dikoreksi manual oleh penulis.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div>© 2026 Desfia Rahmadina, S.H — Ponpes Abi Center | Buku: <b>Matan Ghayah Wa Taqrib</b></div>
+  <div style="margin-top:8px">📧 <a href="mailto:rahmadinadesfia@gmail.com">rahmadinadesfia@gmail.com</a> | <a href="index.html">Beranda</a> | <a href="index.html#respon">Respon Pembaca</a></div>
+</footer>
+
+<script>
+/* =========================================================
+   UJI FORMATIF 5 — SUNNAH HAI'AT
+   Email tujuan : rahmadinadesfia@gmail.com (formSubmit.co)
+   ========================================================= */
+const EMAIL_TUJUAN = "rahmadinadesfia@gmail.com";
+const KEY = { q1:"b", q2:"c", q3:"b", q4:"a", q5:"b", q6:"c", q7:"b", q8:"b", q9:"b", q10:"b" };
+let skorPG = 0, sudahDikoreksi = false;
+
+function val(id){ return document.getElementById(id).value.trim(); }
+
+function validasi(){
+  if(!val("dNama")) return "Nama Lengkap wajib diisi!";
+  if(!val("dNim"))  return "NIS / NIM wajib diisi!";
+  for(const q in KEY){
+    if(!document.querySelector(`input[name="${q}"]:checked`))
+      return `Soal Pilihan Ganda No. ${q.replace("q","")} belum dijawab!`;
+  }
+  return null;
+}
+
+function koreksi(){
+  skorPG = 0; let fb = "";
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value;
+    const benar = ans === KEY[q];
+    if(benar) skorPG += 10;
+    fb += `<div>No. ${q.replace("q","")}: Jawaban Anda: <b>${ans.toUpperCase()}</b> — ${benar ? '<span class="benar">✔ Benar</span>' : '<span class="salah">✘ Salah</span>'} &nbsp;|&nbsp; Kunci: <b>${KEY[q].toUpperCase()}</b></div>`;
+  }
+  document.getElementById("nilaiAkhir").textContent = skorPG;
+  document.getElementById("rincianSkor").innerHTML =
+    "Bagian A (PG): <b>"+skorPG+"/100</b> &nbsp;|&nbsp; Bagian B (Essay): <b>menunggu koreksi penulis</b>";
+  const pred = document.getElementById("predikat");
+  pred.style.display = "inline-block";
+  if(skorPG >= 80){ pred.textContent = "🏆 Mumtaz (Sangat Baik)"; }
+  else if(skorPG >= 65){ pred.textContent = "👍 Jayyid Jiddan (Baik Sekali)"; }
+  else if(skorPG >= 50){ pred.textContent = "🙂 Jayyid (Baik)"; }
+  else { pred.textContent = "📚 Perlu Remedial / Mengulang"; }
+  const fbd = document.getElementById("feedback");
+  fbd.style.display = "block";
+  fbd.innerHTML = "<b>Rincian Koreksi Pilihan Ganda:</b>" + fb;
+  sudahDikoreksi = true;
+}
+
+function buatData(mode){
+  const fd = new FormData();
+  fd.append("_subject", mode==="koreksi"
+    ? `Hasil Uji Formatif 5 (Sunnah Hai'at) — ${val("dNama")} — Skor PG ${skorPG}/100`
+    : `Kirim Ulang Skor ke Penulis — ${val("dNama")} — Skor PG ${skorPG}/100`);
+  fd.append("_template", "table");
+  fd.append("_captcha", "false");
+  fd.append("Nama", val("dNama"));
+  fd.append("NIS/NIM", val("dNim"));
+  fd.append("Tanggal Uji", val("dTgl") || new Date().toLocaleDateString("id-ID"));
+  fd.append("Asal Pesantren/Institusi", val("dAsal") || "-");
+  fd.append("Jenjang", val("dJenjang") || "-");
+  fd.append("Kelas/Halaqah", val("dKelas") || "-");
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value.toUpperCase();
+    fd.append(`Jawaban PG ${q.replace("q","")}`, ans + (ans===KEY[q].toUpperCase() ? " (✔)" : " (✘ — kunci: "+KEY[q].toUpperCase()+")"));
+  }
+  for(let i=1;i<=5;i++) fd.append(`Essay ${i}`, val("e"+i) || "(tidak diisi)");
+  fd.append("Skor Bagian A (PG)", skorPG + " / 100");
+  fd.append("Skor Bagian B (Essay)", "Menunggu koreksi penulis");
+  fd.append("Sumber", "5.html — Matan Ghayah Wa Taqrib, Pertemuan 5");
+  return fd;
+}
+
+async function kirim(mode){
+  const st = document.getElementById("statusKirim");
+  st.className = "status-kirim"; st.textContent = "⏳ Mengirim jawaban...";
+  try{
+    const res = await fetch("https://formsubmit.co/ajax/" + EMAIL_TUJUAN, {
+      method:"POST", body: buatData(mode)
+    });
+    if(res.ok){ st.className="status-kirim ok"; st.textContent = "✅ Jawaban terkirim ke " + EMAIL_TUJUAN + " sebagai email baru terformat rapi."; }
+    else throw new Error();
+  }catch(e){
+    st.className="status-kirim err";
+    st.textContent = "❌ Gagal mengirim. Pastikan koneksi internet, atau aktifkan dulu email di formSubmit.co. Jawaban tetap tersimpan di layar Anda.";
+  }
+}
+
+function kirimJawaban(){
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  koreksi();
+  kirim("koreksi");
+  document.getElementById("hasilBox").scrollIntoView({behavior:"smooth"});
+}
+
+function kirimEmailPenulis(){
+  if(!sudahDikoreksi) koreksi();
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  kirim("ulang");
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  if(!sudahDikoreksi) koreksi();
+  const isi =
+`HASIL UJI FORMATIF 5 — SUNNAH HAI'AT
+Buku: Matan Ghayah Wa Taqrib — Desfia Rahmadina, S.H
+----------------------------------------------
+Nama        : ${val("dNama") || "-"}
+NIS/NIM     : ${val("dNim") || "-"}
+Tanggal     : ${val("dTgl") || new Date().toLocaleDateString("id-ID")}
+Asal        : ${val("dAsal") || "-"}
+Jenjang     : ${val("dJenjang") || "-"}
+Kelas       : ${val("dKelas") || "-"}
+----------------------------------------------
+Skor Bagian A (PG)    : ${skorPG} / 100
+Skor Bagian B (Essay) : Menunggu koreksi penulis
+Predikat              : ${document.getElementById("predikat").textContent}`;
+  const blob = new Blob([isi], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "Skor_UjiFormatif5_" + (val("dNama") || "Peserta").replace(/\s+/g,"_") + ".txt";
+  a.click();
+}
+
+function mulaiUlang(){
+  if(!confirm("🔄 Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.getElementById("formUji").reset();
+  skorPG = 0; sudahDikoreksi = false;
+  document.getElementById("nilaiAkhir").textContent = "0";
+  document.getElementById("rincianSkor").innerHTML = "Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)";
+  document.getElementById("predikat").style.display = "none";
+  document.getElementById("feedback").style.display = "none";
+  document.getElementById("statusKirim").textContent = "";
+  document.getElementById("formUji").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>

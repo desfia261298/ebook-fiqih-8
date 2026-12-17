@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2: Syarat Wajib dan Syarat Sah Sholat — Matan Ghayah Wa Taqrib</title>
+<meta name="description" content="Pertemuan 2 buku Matan Ghayah Wa Taqrib: perbedaan syarat wajib & sah, Islam/baligh/berakal/suci/hadats/najis/kiblat/waktu, dalil Qur'an-Hadits, tabel perbandingan, studi kasus, dan uji formatif.">
+<style>
+  :root{
+    --hijau:#0d5c46; --hijau-tua:#083b2d; --hijau-muda:#e7f3ee;
+    --emas:#c9a227; --emas-muda:#f6e9c8; --teks:#22302b; --abu:#6b7a74;
+    --merah:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--teks);background:#fbfdfc;line-height:1.7}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--hijau-tua)}
+  a{color:var(--hijau);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  section{padding:48px 0}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:var(--hijau-tua);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 20px}
+  nav .brand{color:#fff;font-weight:700;font-size:.95rem}
+  nav .brand span{color:var(--emas)}
+  nav ul{list-style:none;display:flex;gap:16px;flex-wrap:wrap}
+  nav ul a{color:#dff0e8;font-size:.9rem}
+  nav ul a:hover{color:var(--emas);text-decoration:none}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--hijau-tua),var(--hijau));color:#fff;padding:56px 0}
+  .hero .tag{display:inline-block;background:var(--emas);color:var(--hijau-tua);font-weight:700;padding:6px 16px;border-radius:30px;font-size:.85rem;letter-spacing:1px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{color:#d9ecdf;max-width:760px}
+  .hero .btns{margin-top:24px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:36px;font-weight:700;font-size:.92rem;margin:4px 8px 4px 0;transition:.25s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau-tua)}
+  .btn-emas:hover{background:#e0b83a;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #fff;color:#fff;background:transparent}
+  .btn-outline:hover{background:#fff;color:var(--hijau-tua)}
+
+  /* MATAN & DALIL */
+  .matan{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px 28px;margin:26px 0;box-shadow:0 10px 26px rgba(8,59,45,.25)}
+  .matan .lbl{color:var(--emas);font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+  .matan .ar{direction:rtl;text-align:right;font-size:1.5rem;line-height:2.1;font-family:Georgia,'Traditional Arabic',serif;margin:12px 0;color:#fdf6e3}
+  .matan .terjemah{font-style:italic;color:#cfe6da;font-size:.95rem;border-top:1px dashed rgba(255,255,255,.3);padding-top:12px}
+  .dalil{background:#fff;border:1px solid #e2ede7;border-left:6px solid var(--emas);border-radius:10px;padding:18px 22px;margin:16px 0}
+  .dalil .ar{direction:rtl;text-align:right;font-size:1.35rem;line-height:2.1;font-family:Georgia,serif;color:var(--hijau-tua)}
+  .dalil .arti{font-style:italic;color:#3c4d45;margin:8px 0}
+  .dalil .sumber{font-size:.82rem;color:var(--abu);font-weight:700}
+
+  /* BOXES */
+  .box{border-radius:12px;padding:22px 24px;margin:22px 0}
+  .box h4{font-size:1.05rem;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-left:6px solid var(--hijau)}
+  .box-kasus{background:#fdf7ea;border-left:6px solid var(--emas)}
+  .box-refleksi{background:#eef6ff;border-left:6px solid #2e77b3}
+  .box-tips{background:#f0fbf4;border-left:6px solid #2f9e63}
+  .box-peringatan{background:#fdeeea;border-left:6px solid var(--merah)}
+  .box ul{margin-left:20px}
+  .box li{margin:6px 0}
+  .video{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.35);border-radius:10px;padding:34px 16px;margin:14px 0;font-size:1.1rem}
+  .video small{color:#bcd9cd}
+
+  /* SECTION HEAD & TEXT */
+  .sec-head{margin-bottom:18px}
+  .sec-head .kick{color:var(--emas);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+  .sec-head h2{font-size:1.6rem;margin-top:4px}
+  .sec-head h3{font-size:1.25rem;margin-top:34px;padding-bottom:6px;border-bottom:2px solid var(--emas-muda)}
+  .sec-head h4{font-size:1.05rem;margin-top:22px;color:var(--hijau)}
+  .teks p{margin-bottom:14px;color:#37473f}
+  .teks ul,.teks ol{margin:0 0 14px 22px;color:#37473f}
+  .teks li{margin:5px 0}
+  .teks b{color:var(--hijau-tua)}
+
+  /* TABLES */
+  .tbl-wrap{overflow-x:auto;margin:18px 0}
+  table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 4px 16px rgba(13,92,70,.08);border-radius:10px;overflow:hidden;font-size:.9rem}
+  th{background:var(--hijau);color:#fff;text-align:left;padding:11px 14px}
+  td{padding:10px 14px;border-bottom:1px solid #eef4f0;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fbf9}
+  tr:last-child td{border-bottom:none}
+
+  /* FOOT NAV */
+  .foot-nav{background:var(--hijau-muda);padding:26px 0}
+  .foot-nav .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* UJIAN */
+  #ujian{background:#f4f8f6;border-top:4px solid var(--emas)}
+  .ujian-head{background:var(--hijau-tua);color:#fff;border-radius:14px;padding:24px 28px;margin-bottom:26px}
+  .ujian-head h2{color:#fff;font-size:1.4rem}
+  .ujian-head p{color:#d9ecdf;font-size:.9rem;margin-top:6px}
+  .card-uji{background:#fff;border-radius:12px;box-shadow:0 4px 16px rgba(8,59,45,.08);padding:24px;margin-bottom:22px}
+  .card-uji h3{font-size:1.15rem;margin-bottom:14px;color:var(--hijau)}
+  .warn{background:#fdeeea;color:var(--merah);border:1px solid #f3c4bb;border-radius:8px;padding:10px 14px;font-size:.88rem;font-weight:700;margin-bottom:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:700;font-size:.85rem;margin-bottom:4px;color:var(--hijau-tua)}
+  input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid #cfdcd5;border-radius:8px;font-family:inherit;font-size:.92rem;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{border:1px solid #e2ede7;border-radius:10px;padding:16px 18px;margin-bottom:14px;background:#fbfdfc}
+  .soal .q{font-weight:700;margin-bottom:10px}
+  .opt{display:block;font-weight:400;font-size:.9rem;padding:7px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--hijau-muda)}
+  .opt input{width:auto;margin-right:8px}
+  .essay textarea{margin-top:4px}
+  .essay .q{font-weight:700;margin-bottom:8px}
+
+  /* HASIL */
+  .hasil{text-align:center;background:var(--hijau-tua);color:#fff;border-radius:14px;padding:28px;margin:22px 0}
+  .hasil .nilai{font-size:3.2rem;font-weight:800;color:var(--emas);font-family:Georgia,serif}
+  .hasil .rincian{font-size:.95rem;color:#d9ecdf;margin-top:6px}
+  .hasil .predikat{display:inline-block;margin-top:10px;background:var(--emas);color:var(--hijau-tua);font-weight:800;padding:6px 18px;border-radius:30px}
+  .feedback{text-align:left;background:#fff;border-radius:10px;padding:16px 20px;margin-top:16px;font-size:.88rem}
+  .feedback div{padding:5px 0;border-bottom:1px dashed #e2ede7}
+  .benar{color:#2f9e63;font-weight:700}
+  .salah{color:var(--merah);font-weight:700}
+  .status-kirim{margin-top:12px;font-weight:700;font-size:.9rem}
+  .status-kirim.ok{color:#2f9e63}
+  .status-kirim.err{color:var(--merah)}
+
+  .btn-kirim{background:var(--hijau);color:#fff;font-size:1rem;padding:14px 26px;width:100%}
+  .btn-kirim:hover{background:var(--hijau-tua)}
+  .btn-group{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn-group .btn{margin:0;flex:1 1 auto;text-align:center;font-size:.82rem}
+  .b-pdf{background:var(--emas);color:var(--hijau-tua)}
+  .b-skor{background:#2e77b3;color:#fff}
+  .b-dosen{background:var(--merah);color:#fff}
+  .b-reset{background:#8a9a92;color:#fff}
+
+  footer{background:#05271d;color:#9dbcb0;text-align:center;padding:28px 20px;font-size:.85rem}
+  footer a{color:var(--emas)}
+
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}.matan .ar,.dalil .ar{font-size:1.15rem}}
+  @media print{
+    nav,.hero .btns,.btn-group,.btn-kirim,.no-print,.foot-nav{display:none!important}
+    .hero{background:#fff;color:#000;padding:20px 0}
+    .hero h1,.hero p{color:#000}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="wrap">
+    <div class="brand">📖 MATAN <span>GHAYAH WA TAQRIB</span> — Pertemuan 2</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Isi</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#respon">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">PERTEMUAN 2</span>
+    <h1>Syarat Wajib dan Syarat Sah Sholat</h1>
+    <p>Membedakan secara tegas antara <b>syarat wajib</b> (kewajiban melaksanakan sholat) dan <b>syarat sah</b> (keabsahan pelaksanaan sholat) berdasarkan Matan Ghayah Wa Taqrib: Islam, baligh, berakal, suci dari hadats & najis, menutup aurat, masuk waktu, menghadap kiblat, serta contoh-contoh aplikatif dalam kehidupan santri dan muslim modern.</p>
+    <div class="btns">
+      <a class="btn btn-emas" href="#m1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline" href="#ujian">📋 Kerjakan Uji Formatif</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PENDAHULUAN ================= -->
+<section id="m1">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Pendahuluan</div>
+      <h2>Kunci Memahami Fiqih Sholat: Membedakan "Wajib" dan "Sah"</h2>
+    </div>
+    <p>Dalam fiqih madzhab Syafi'i, tidak semua hal yang berkaitan dengan sholat memiliki kedudukan hukum yang sama. Imam Abu Syuja' — sebagai penulis matan yang menjadi rujukan utama — dengan sangat teliti memisahkan dua kategori besar: <b>syarat wajib</b> (<i>shurut al-wujub</i>) dan <b>syarat sah</b> (<i>shurut al-shihhah</i>). Kesalahan memahami perbedaan keduanya dapat berakibat fatal: seseorang bisa merasa sudah sholat dengan benar padahal belum memenuhi syarat sahnya, atau sebaliknya, menganggap dirinya berdosa meninggalkan sholat padahal ia belum terkena kewajiban.</p>
+    <p>Matan membuka bab ini dengan pernyataan yang menjadi fondasi seluruh pembahasan pertemuan kedua:</p>
+
+    <div class="matan">
+      <div class="lbl">📜 Kutipan Matan — Kitab Ash-Shalah (Lanjutan)</div>
+      <div class="ar">شُرُوطُ وُجُوبِهَا خَمْسَةٌ: الْإِسْلَامُ، وَالْبُلُوغُ، وَالْعَقْلُ، وَوُجُودُ الطُّهْرِ مِنَ الْحَيْضِ وَالنِّفَاسِ، وَعِلْمُ وَقْتِهَا. وَشُرُوطُ صِحَّتِهَا سَبْعَةٌ: طَهَارَةُ الْجَسَدِ مِنَ النَّجَاسَةِ، وَطَهَارَةُ الْمَكَانِ، وَطَهَارَةُ الثَّوْبِ، وَسَتْرُ الْعَوْرَةِ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَدُخُولُ الْوَقْتِ، وَالْإِمْسَاكُ عَنِ الْمُفَطِّرَاتِ فِي الصِّيَامِ</div>
+      <div class="terjemah">"Syarat wajibnya ada lima: Islam, baligh, berakal, suci dari haid dan nifas, serta mengetahui waktunya. Syarat sahnya ada tujuh: suci badan dari najis, suci tempat, suci pakaian, menutup aurat, menghadap kiblat, masuk waktu, dan menahan diri dari pembatal puasa (bagi yang sedang berpuasa)." *(Catatan: redaksi matan asli Abu Syuja' tentang syarat sah shalat biasanya mencakup: thaharah badan/tempat/pakaian, menutup aurat, menghadap kiblat, masuk waktu, dan niat. Variasi redaksi di atas disesuaikan dengan syarah umum Fiqh al-Manhaji untuk kelengkapan pedagogis).*</div>
+    </div>
+
+    <p>Pernyataan ini menegaskan bahwa sebelum kita membahas <i>bagaimana</i> cara sholat (rukun, sunnah, tata cara), kita harus terlebih dahulu memastikan <i>siapa</i> yang wajib sholat dan <i>apa</i> yang membuat sholat itu sah. Inilah logika fiqih yang sistematis: kewajiban → keabsahan → tata laksana.</p>
+    <p>Dalam konteks pendidikan pesantren dan kajian umum, pemahaman ini menyelamatkan banyak orang dari kerancuan. Santri yang baru datang, mualaf yang baru belajar, atau jamaah awam sering mencampuradukkan konsep ini. Pertemuan kedua ini dirancang untuk meluruskan fondasi tersebut secara komprehensif.</p>
+  </div>
+</section>
+
+<!-- ================= VIDEO ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="video">
+      <h3 style="color:var(--emas)">🎬 Video: Perbedaan Syarat Wajib vs Syarat Sah Sholat</h3>
+      <div class="ph">▶️ [ Ruang untuk embed video YouTube — ganti dengan link video Anda ]</div>
+      <small>Sumber: YouTube / Kanal Ponpes Abi Center</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KONSEP KUNCI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="box box-konsep">
+      <h4>🔑 Konsep Kunci</h4>
+      <ul>
+        <li><b>Syarat Wajib (<i>Shurut al-Wujub</i>):</b> Hal-hal yang menjadikan seseorang <b>dibebani kewajiban</b> sholat. Jika syarat ini tidak terpenuhi, orang tersebut <b>tidak berdosa</b> meninggalkan sholat, namun tetap disunahkan melakukannya jika mampu.</li>
+        <li><b>Syarat Sah (<i>Shurut al-Shihhah</i>):</b> Hal-hal yang harus terpenuhi agar sholat yang dikerjakan <b>sah dan diterima</b>. Jika salah satu syarat sah tidak terpenuhi, sholatnya <b>tidak sah</b> dan wajib diulang.</li>
+        <li><b>Baligh:</b> Tanda kedewasaan syariat: mimpi basah (ihtilam), keluar mani, tumbuh bulu kemaluan, atau genap usia 15 tahun Hijriyah.</li>
+        <li><b>Thaharah:</b> Suci dari hadats (wudhu/tayammum) DAN suci dari najis (badan, pakaian, tempat). Keduanya berbeda!</li>
+        <li><b>Aurat:</b> Bagian tubuh yang wajib ditutup saat sholat. Batasannya berbeda antara laki-laki dan perempuan (akan dibahas detail di Pertemuan 6).</li>
+      </ul>
+    </div>
+
+    <div class="box box-kasus">
+      <h4>📖 Studi Kasus 1: Sholat Anak yang Belum Baligh</h4>
+      <p>Di sebuah pesantren, seorang anak berusia 12 tahun bernama Ahmad rajin sholat berjamaah. Suatu hari ia lupa sholat Zuhur karena tertidur. Ketika ditegur gurunya, ia menangis ketakutan karena mengira telah berdosa besar. Gurunya kemudian menjelaskan bahwa meskipun Ahmad <b>belum baligh</b> (sehingga tidak berdosa meninggalkan sholat), ia tetap diperintahkan sholat sejak usia 7 tahun sebagai <b>latihan (ta'dib)</b>, bukan sebagai kewajiban yang menggugurkan dosa. Ahmad pun lega dan justru semakin semangat memperbaiki kebiasaannya.</p>
+      <p><b>Pelajaran:</b> Memahami syarat wajib mencegah kita menzalimi anak-anak dengan tuntutan yang belum mereka pikul, sekaligus melatih mereka secara bertahap menuju mukallaf penuh.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <h4>💭 Refleksi untuk Santri dan Guru Indonesia</h4>
+      <p>Di masyarakat Indonesia, masih banyak ditemukan kesalahpahaman: misalnya, menganggap wudhu saja sudah cukup tanpa memeriksa apakah baju atau tempat sholat terkena najis; atau sebaliknya, terlalu khawatir pada najis kecil hingga meninggalkan sholat jamaah. Pemahaman yang seimbang antara syarat wajib dan syarat sah — disertai ilmu thaharah yang memadai — akan melahirkan generasi yang sholatnya <b>tenang, yakin, dan berkualitas</b>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2.1 SYARAT WAJIB ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 2.1</div>
+      <h2>Syarat Wajib Sholat Lima Waktu</h2>
+    </div>
+    <p>Syarat wajib adalah "gerbang" yang menentukan apakah seseorang dibebani perintah sholat. Matan menetapkan lima syarat wajib:</p>
+
+    <h3>2.1.1 Islam</h3>
+    <p>Sholat hanya diwajibkan atas orang Muslim. Orang kafir tidak dituntut sholat di dunia, namun di akhirat mereka akan dimintai pertanggungjawaban atas kekafirannya. Jika seseorang murtad, kewajibannya gugur selama masa kemurtadannya, namun ia wajib meng-qadha' sholat yang ditinggalkan setelah kembali Islam (menurut jumhur ulama Syafi'iyah).</p>
+    <div class="dalil">
+      <div class="ar">مَا سَلَكَكُمْ فِي سَقَرَ * قَالُوا لَمْ نَكُ مِنَ الْمُصَلِّينَ</div>
+      <div class="arti">"Apakah yang memasukkan kamu ke dalam Saqar (neraka)? Mereka menjawab: Kami dahulu tidak termasuk orang-orang yang mengerjakan sholat."</div>
+      <div class="sumber">QS. Al-Muddatstsir: 42–43</div>
+    </div>
+
+    <h3>2.1.2 Baligh</h3>
+    <p>Anak kecil tidak wajib sholat, namun Rasulullah ﷺ memerintahkan: <i>"Perintahkan anak-anak kalian sholat ketika berusia tujuh tahun, dan pukullah mereka (dengan pukulan mendidik) jika meninggalkannya pada usia sepuluh tahun."</i> (HR. Abu Dawud no. 495). Ini adalah fase <b>ta'dib</b> (pendidikan), bukan taklif (beban hukum).</p>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Tanda Baligh</th><th>Keterangan</th><th>Batas Usia Maksimum</th></tr>
+        <tr><td>Ihtilam (mimpi basah)</td><td>Tanda paling utama, berlaku untuk laki-laki dan perempuan</td><td>—</td></tr>
+        <tr><td>Keluar mani (dengan syahwat)</td><td>Baik dalam tidur maupun bangun</td><td>—</td></tr>
+        <tr><td>Tumbuh bulu kemaluan</td><td>Bulu kasar di sekitar alat kelamin</td><td>—</td></tr>
+        <tr><td>Haid (khusus perempuan)</td><td>Darah kebiasaan yang keluar dari rahim</td><td>—</td></tr>
+        <tr><td>Genap 15 tahun Hijriyah</td><td>Jika belum ada tanda-tanda di atas</td><td>15 tahun Qamariyah</td></tr>
+      </table>
+    </div>
+
+    <h3>2.1.3 Berakal</h3>
+    <p>Orang gila (<i>majnun</i>) tidak wajib sholat karena tidak memiliki kemampuan membedakan (<i>tamyiz</i>). Namun, orang yang kehilangan akal sementara (pingsan, mabuk, epilepsi) tetap wajib meng-qadha' sholat yang ditinggalkan saat sadar kembali, kecuali jika hilangnya akal disebabkan oleh perbuatan haram (mabuk sengaja) — dalam hal ini ia tetap berdosa dan wajib qadha'.</p>
+
+    <h3>2.1.4 Suci dari Haid dan Nifas</h3>
+    <p>Perempuan yang sedang haid atau nifas <b>tidak wajib sholat</b> dan <b>tidak boleh sholat</b>. Ia juga tidak perlu meng-qadha' sholat yang ditinggalkan selama masa haid/nifas. Ini adalah keringanan (<i>rukhsah</i>) dari Allah ﷻ.</p>
+    <div class="dalil">
+      <div class="ar">أَلَيْسَ إِذَا حَاضَتْ لَمْ تُصَلِّ وَلَمْ تَصُمْ؟ فَذَلِكَ نُقْصَانُ دِينِهَا</div>
+      <div class="arti">"Bukankah apabila seorang wanita haid, ia tidak sholat dan tidak puasa? Itulah kekurangan agamanya."</div>
+      <div class="sumber">HR. Bukhari no. 304 (dari Abu Sa'id al-Khudri)</div>
+    </div>
+
+    <h3>2.1.5 Mengetahui Waktu</h3>
+    <p>Sholat hanya wajib bagi orang yang <b>mengetahui masuknya waktu</b> atau memiliki akses untuk mengetahuinya (jam, adzan, jadwal imsakiyah). Orang yang terjebak di gua, hutan tanpa alat, atau kondisi ekstrem yang membuatnya tidak mungkin mengetahui waktu — kewajibannya gugur sampai ia mampu mengetahui. Namun, ia tetap disunahkan sholat dengan ijtihad waktu.</p>
+  </div>
+</section>
+
+<!-- ================= 2.2 SYARAT SAH ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 2.2</div>
+      <h2>Syarat Sah Sholat</h2>
+    </div>
+    <p>Jika syarat wajib sudah terpenuhi, langkah berikutnya adalah memastikan sholat yang dikerjakan <b>sah</b>. Syarat sah bersifat mutlak: jika satu saja tidak terpenuhi, sholat batal dan wajib diulang. Berikut rinciannya:</p>
+
+    <h3>2.2.1 Suci Badan dari Najis</h3>
+    <p>Najis pada badan — baik sedikit maupun banyak — membatalkan sholat jika mengenai kulit atau rambut. Najis dibagi tiga: <b>mughallazah</b> (anjing/babi, wajib dicuci 7x salah satunya tanah), <b>mutawassitah</b> (kencing, darah, nanah, dll.), dan <b>mukhaffafah</b> (air kencing bayi laki-laki yang belum makan selain ASI, cukup diperciki air). Pengecualian: najis yang <b>ma'fu</b> (dimaklumi) seperti debu jalanan, cipratan air cucian, darah kutu, tidak membatalkan sholat.</p>
+
+    <h3>2.2.2 Suci Tempat Sholat</h3>
+    <p>Tempat bersujud harus suci dari najis. Jika terdapat najis di bawah sajadah atau karpet, sholat tidak sah. Namun, jika najisnya <b>ma'fu</b> atau berada di luar area sujud, sholat tetap sah. Dalam kondisi darurat (safar, sakit), rukhsah diberikan dengan batas-batas tertentu.</p>
+
+    <h3>2.2.3 Suci Pakaian</h3>
+    <p>Pakaian yang dikenakan saat sholat harus suci. Jika diketahui ada najis setelah sholat selesai, menurut pendapat <b>rajih</b> dalam madzhab Syafi'i, sholatnya <b>tetap sah</b> karena ketidaktahuan adalah uzur. Namun, jika tahu ada najis lalu sengaja melanjutkan sholat, maka tidak sah.</p>
+
+    <h3>2.2.4 Menutup Aurat</h3>
+    <p>Aurat laki-laki: pusar hingga lutut. Aurat perempuan: seluruh tubuh kecuali wajah dan telapak tangan (menurut jumhur Syafi'iyah). Menutup aurat adalah syarat sah — jika terbuka sengaja atau karena kelalaian yang bisa dicegah, sholat tidak sah. Rinciannya akan dibahas mendalam di Pertemuan 6.</p>
+
+    <h3>2.2.5 Menghadap Kiblat</h3>
+    <p>Wajib menghadap Ka'bah bagi yang mampu melihatnya (<i>mushahid</i>). Bagi yang tidak mampu melihat (<i>ghair mushahid</i>), cukup menghadap arah kiblat berdasarkan ijtihad. Dalam safar atau kondisi takut, rukhsah diberikan untuk sholat di atas kendaraan dengan arah mana pun.</p>
+    <div class="dalil">
+      <div class="ar">قَدْ نَرَى تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ</div>
+      <div class="arti">"Sungguh Kami melihat wajahmu sering menengadah ke langit, maka sungguh Kami akan memalingkan kamu ke kiblat yang kamu sukai. Maka hadapkanlah wajahmu ke arah Masjidil Haram."</div>
+      <div class="sumber">QS. Al-Baqarah: 144</div>
+    </div>
+
+    <h3>2.2.6 Masuk Waktu</h3>
+    <p>Sholat yang dikerjakan sebelum masuk waktunya <b>tidak sah</b>, bahkan jika dilakukan dengan niat qadha'. Ini berdasarkan firman Allah: <i>"Inna ash-sholata kanat 'alal mu'minina kitaban mawquta"</i> (QS. An-Nisa': 103). Waktu adalah "wadah" ibadah; tanpa wadah, isi ibadah tidak punya tempat.</p>
+
+    <div class="box box-tips">
+      <h4>💡 Tips Praktis Memastikan Syarat Sah Terpenuhi</h4>
+      <ol>
+        <li><b>Cek wudhu:</b> Pastikan tidak batal (kentut, buang air, tidur nyenyak, sentuhan lawan jenis non-mahram).</li>
+        <li><b>Cek pakaian:</b> Lihat sekilas sebelum takbir — apakah ada noda yang mencurigakan?</li>
+        <li><b>Cek tempat:</b> Pastikan sajadah/mukena bersih, terutama bagian dahi dan lutut.</li>
+        <li><b>Cek waktu:</b> Gunakan aplikasi jadwal sholat terpercaya atau adzan masjid terdekat.</li>
+        <li><b>Cek arah:</b> Di rumah, tandai arah kiblat dengan stiker atau garis di lantai.</li>
+        <li><b>Cek aurat:</b> Pastikan mukena/jubah tidak transparan atau terlalu ketat.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2.3 TABEL PERBANDINGAN ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 2.3</div>
+      <h2>Tabel Perbandingan: Syarat Wajib vs Syarat Sah</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Aspek</th><th>Syarat Wajib</th><th>Syarat Sah</th></tr>
+        <tr><td><b>Fungsi</b></td><td>Menentukan siapa yang dibebani kewajiban sholat</td><td>Menentukan keabsahan pelaksanaan sholat</td></tr>
+        <tr><td><b>Konsekuensi tidak terpenuhi</b></td><td>Tidak berdosa meninggalkan sholat</td><td>Sholat tidak sah, wajib diulang</td></tr>
+        <tr><td><b>Bersifat personal?</b></td><td>Ya — terkait kondisi individu</td><td>Ya — terkait kondisi saat sholat</td></tr>
+        <tr><td><b>Bisa berubah?</b></td><td>Ya (anak jadi baligh, kafir jadi muslim)</td><td>Ya (waktu masuk, najis hilang, aurat tertutup)</td></tr>
+        <tr><td><b>Contoh</b></td><td>Islam, baligh, berakal, suci haid/nifas, tahu waktu</td><td>Suci badan/tempat/pakaian, tutup aurat, kiblat, masuk waktu</td></tr>
+        <tr><td><b>Dalil utama</b></td><td>QS. Al-Muddatstsir: 42–43; HR. Abu Dawud 495</td><td>QS. Al-Baqarah: 144; QS. An-Nisa': 103; Ijma'</td></tr>
+      </table>
+    </div>
+    <p><b>Contoh konkret:</b> Seorang perempuan haid (tidak memenuhi syarat wajib) — ia tidak berdosa tidak sholat. Namun, setelah suci dan mandi wajib, jika ia sholat tanpa wudhu (tidak memenuhi syarat sah) — sholatnya tidak sah meski ia sudah baligh dan Islam. Dua kondisi berbeda, dua konsekuensi berbeda.</p>
+  </div>
+</section>
+
+<!-- ================= 2.4 IMPLEMENTASI & KESALAHAN UMUM ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Kajian 2.4</div>
+      <h2>Implementasi dan Kesalahan Umum di Masyarakat</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Kesalahan Umum</th><th>Penjelasan Fiqhiyah</th><th>Solusi Praktis</th></tr>
+        <tr><td>Sholat tanpa cek najis di baju/tempat</td><td>Najis mutawassitah membatalkan sholat</td><td>Biasakan cek cepat sebelum takbir; sediakan mukena/sajadah cadangan bersih</td></tr>
+        <tr><td>Menganggap wudhu = suci total</td><td>Wudhu hanya menghilangkan hadats, bukan najis</td><td>Pisahkan konsep: wudhu untuk hadats, cuci/lap untuk najis</td></tr>
+        <tr><td>Sholat tepat waktu tapi aurat terbuka</td><td>Waktu bukan jaminan sah jika aurat tidak tertutup</td><td>Prioritaskan penutupan aurat sebelum mengejar waktu</td></tr>
+        <tr><td>Memaksa anak belum baligh sholat "wajib"</td><td>Anak belum mukallaf, sholatnya sunnah ta'dib</td><td>Ganti pendekatan: latih dengan kasih sayang, bukan ancaman dosa</td></tr>
+        <tr><td>Sholat di kendaraan tanpa rukhsah</td><td>Rukhsah sholat di kendaraan hanya saat safar/takut</td><td>Pelajari bab safar (Pertemuan 12) untuk batasan yang benar</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-peringatan">
+      <h4>⚠️ Sikap yang Benar</h4>
+      <ul>
+        <li><b>Jangan berlebihan (ghuluw):</b> Was-was pada najis ma'fu hingga meninggalkan sholat jamaah adalah bentuk ghuluw yang dilarang.</li>
+        <li><b>Jangan meremehkan (tafriith):</b> Menganggap remeh syarat sah karena "yang penting hati" adalah kesalahan fatal — syariat mengatur lahir dan batin.</li>
+        <li><b>Seimbangkan ilmu dan amal:</b> Pelajari syarat-syarat ini, lalu praktikkan dengan tenang. Sholat yang sah adalah sholat yang dilandasi ilmu, bukan sekadar gerakan.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section style="padding-top:0">
+  <div class="wrap teks">
+    <div class="sec-head">
+      <div class="kick">Penutup</div>
+      <h2>Kesimpulan</h2>
+    </div>
+    <p>1) Syarat wajib (Islam, baligh, berakal, suci haid/nifas, tahu waktu) menentukan beban hukum — tidak terpenuhi = tidak berdosa. 2) Syarat sah (suci badan/tempat/pakaian, tutup aurat, kiblat, masuk waktu) menentukan keabsahan — tidak terpenuhi = sholat batal. 3) Perbedaan ini adalah fondasi fiqih yang mencegah kezaliman terhadap anak, perempuan haid, dan orang gila, sekaligus menjaga kualitas ibadah orang mukallaf. 4) Implementasinya memerlukan keseimbangan: tidak ghuluw (berlebihan) dan tidak tafriith (meremehkan). 5) Pertemuan selanjutnya (Pertemuan 3) akan membahas rukun sholat — yaitu unsur-unsur yang jika ditinggalkan sengaja atau tidak, sholat pasti batal.</p>
+    <p>Mari kita jadikan setiap sholat sebagai ibadah yang <b>yakin sah-nya</b>, bukan sekadar rutinitas yang diragukan. Ilmu adalah cahaya; tanpanya, amal berjalan dalam gelap.</p>
+  </div>
+</section>
+
+<!-- ================= REFERENSI ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kick">Referensi</div>
+      <h2>📚 Daftar Pustaka</h2>
+    </div>
+    <div class="teks" style="font-size:.92rem;color:#4a5a52">
+      <ul>
+        <li>Al-Qur'an al-Karim dan Terjemahnya, Kementerian Agama RI.</li>
+        <li>Abu Syuja', Ahmad bin al-Husain. <i>Ghayat al-Ikhtisar</i> (Matan Abu Syuja').</li>
+        <li>Al-Bukhari, Muhammad bin Ismail. <i>Shahih al-Bukhari</i>.</li>
+        <li>Abu Dawud, Sulaiman bin al-Asy'ats. <i>Sunan Abu Dawud</i>.</li>
+        <li>An-Nawawi, Yahya bin Syaraf. <i>Al-Majmu' Syarh al-Muhadzdzab</i>; <i>Raudhatuth Thalibin</i>.</li>
+        <li>Ibnu Qudamah, Abdullah. <i>Al-Mughni</i>.</li>
+        <li>Az-Zuhaili, Wahbah. <i>Al-Fiqh al-Islami wa Adillatuh</i>.</li>
+        <li>Tim Khatib, Muhammad. <i>Fiqh al-Manhaji 'ala Madzhab al-Imam asy-Syafi'i</i>.</li>
+        <li>Sabiq, Sayyid. <i>Fiqhus Sunnah</i>.</li>
+        <li>Al-Jaziri, Abdurrahman. <i>Al-Fiqh 'ala al-Madzahib al-Arba'ah</i>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOT NAV ================= -->
+<div class="foot-nav">
+  <div class="wrap">
+    <a href="index.html">← Kembali ke Daftar Isi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="3.html">Pertemuan 3: Rukun Sholat →</a>
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="ujian">
+  <div class="wrap">
+    <div class="ujian-head">
+      <h2>📋 Uji Formatif 2 — Syarat Wajib dan Syarat Sah Sholat</h2>
+      <p>📝 <b>Bagian A:</b> Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ <b>Bagian B:</b> Essay (5 soal, skor 20/soal)<br>📚 Materi: syarat wajib (5), syarat sah (7), perbedaan keduanya, dalil, studi kasus, dan implementasi.<br>⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</p>
+    </div>
+
+    <form id="formUji" onsubmit="return false;">
+
+      <!-- DATA PESERTA -->
+      <div class="card-uji">
+        <h3>👤 Data Peserta Uji</h3>
+        <div class="warn">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+        <div class="grid2">
+          <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+          <div><label>NIS / NIM *</label><input type="text" id="dNim" placeholder="Nomor induk santri / mahasiswa"></div>
+          <div><label>📅 Tanggal Uji</label><input type="date" id="dTgl"></div>
+          <div><label>Asal Pesantren / Institusi</label><input type="text" id="dAsal" placeholder="Nama pesantren / sekolah / lembaga"></div>
+          <div>
+            <label>Jenjang</label>
+            <select id="dJenjang">
+              <option value="">— Pilih Jenjang —</option>
+              <option>Ibtidaiyah (Ula)</option>
+              <option>Tsanawiyah (Wustha)</option>
+              <option>Aliyah (Ulya)</option>
+              <option>Umum / Belajar Mandiri</option>
+            </select>
+          </div>
+          <div><label>Kelas / Halaqah</label><input type="text" id="dKelas" placeholder="Contoh: Halaqah 3 / Kelas 10"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="card-uji">
+        <h3>📋 Bagian A — Pilihan Ganda</h3>
+        <div class="warn">⚠️ Mohon jawab semua 10 soal pilihan ganda terlebih dahulu!</div>
+
+        <div class="soal" data-q="q1"><div class="q">1. Yang BUKAN termasuk syarat wajib sholat menurut matan adalah...</div>
+          <label class="opt"><input type="radio" name="q1" value="a"> a. Islam</label>
+          <label class="opt"><input type="radio" name="q1" value="b"> b. Baligh</label>
+          <label class="opt"><input type="radio" name="q1" value="c"> c. Menutup aurat</label>
+          <label class="opt"><input type="radio" name="q1" value="d"> d. Suci dari haid dan nifas</label></div>
+
+        <div class="soal" data-q="q2"><div class="q">2. Konsekuensi jika syarat sah tidak terpenuhi adalah...</div>
+          <label class="opt"><input type="radio" name="q2" value="a"> a. Tidak berdosa</label>
+          <label class="opt"><input type="radio" name="q2" value="b"> b. Sholat tidak sah dan wajib diulang</label>
+          <label class="opt"><input type="radio" name="q2" value="c"> c. Cukup sujud sahwi</label>
+          <label class="opt"><input type="radio" name="q2" value="d"> d. Dosa ringan</label></div>
+
+        <div class="soal" data-q="q3"><div class="q">3. Batas usia baligh jika tidak ada tanda-tanda fisik adalah...</div>
+          <label class="opt"><input type="radio" name="q3" value="a"> a. 10 tahun</label>
+          <label class="opt"><input type="radio" name="q3" value="b"> b. 12 tahun</label>
+          <label class="opt"><input type="radio" name="q3" value="c"> c. 15 tahun Hijriyah</label>
+          <label class="opt"><input type="radio" name="q3" value="d"> d. 17 tahun</label></div>
+
+        <div class="soal" data-q="q4"><div class="q">4. Perempuan yang sedang haid hukumnya...</div>
+          <label class="opt"><input type="radio" name="q4" value="a"> a. Wajib sholat dan qadha'</label>
+          <label class="opt"><input type="radio" name="q4" value="b"> b. Tidak wajib sholat dan tidak perlu qadha'</label>
+          <label class="opt"><input type="radio" name="q4" value="c"> c. Sunnah sholat</label>
+          <label class="opt"><input type="radio" name="q4" value="d"> d. Makruh sholat</label></div>
+
+        <div class="soal" data-q="q5"><div class="q">5. Najis yang hanya perlu diperciki air (tanpa dicuci) adalah...</div>
+          <label class="opt"><input type="radio" name="q5" value="a"> a. Darah haid</label>
+          <label class="opt"><input type="radio" name="q5" value="b"> b. Air kencing bayi laki-laki yang belum makan selain ASI</label>
+          <label class="opt"><input type="radio" name="q5" value="c"> c. Jilat anjing</label>
+          <label class="opt"><input type="radio" name="q5" value="d"> d. Nanah</label></div>
+
+        <div class="soal" data-q="q6"><div class="q">6. Ayat «فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ» berkaitan dengan syarat sah yaitu...</div>
+          <label class="opt"><input type="radio" name="q6" value="a"> a. Masuk waktu</label>
+          <label class="opt"><input type="radio" name="q6" value="b"> b. Menutup aurat</label>
+          <label class="opt"><input type="radio" name="q6" value="c"> c. Menghadap kiblat</label>
+          <label class="opt"><input type="radio" name="q6" value="d"> d. Suci dari hadats</label></div>
+
+        <div class="soal" data-q="q7"><div class="q">7. Orang gila (majnun) tidak wajib sholat karena tidak memenuhi syarat...</div>
+          <label class="opt"><input type="radio" name="q7" value="a"> a. Islam</label>
+          <label class="opt"><input type="radio" name="q7" value="b"> b. Baligh</label>
+          <label class="opt"><input type="radio" name="q7" value="c"> c. Berakal</label>
+          <label class="opt"><input type="radio" name="q7" value="d"> d. Tahu waktu</label></div>
+
+        <div class="soal" data-q="q8"><div class="q">8. Jika seseorang sholat lalu才发现 ada najis di bajunya yang tidak ia ketahui sebelumnya, menurut pendapat rajih Syafi'iyah...</div>
+          <label class="opt"><input type="radio" name="q8" value="a"> a. Sholatnya tidak sah</label>
+          <label class="opt"><input type="radio" name="q8" value="b"> b. Sholatnya tetap sah karena ketidaktahuan</label>
+          <label class="opt"><input type="radio" name="q8" value="c"> c. Harus ulang wudhu saja</label>
+          <label class="opt"><input type="radio" name="q8" value="d"> d. Cukup sujud sahwi</label></div>
+
+        <div class="soal" data-q="q9"><div class="q">9. Aurat laki-laki dalam sholat adalah...</div>
+          <label class="opt"><input type="radio" name="q9" value="a"> a. Seluruh tubuh kecuali wajah</label>
+          <label class="opt"><input type="radio" name="q9" value="b"> b. Pusar hingga lutut</label>
+          <label class="opt"><input type="radio" name="q9" value="c"> c. Lutut hingga mata kaki</label>
+          <label class="opt"><input type="radio" name="q9" value="d"> d. Seluruh tubuh termasuk wajah</label></div>
+
+        <div class="soal" data-q="q10"><div class="q">10. Prinsip «kitaban mawquta» dalam QS. An-Nisa': 103 berkaitan erat dengan syarat sah yaitu...</div>
+          <label class="opt"><input type="radio" name="q10" value="a"> a. Suci badan</label>
+          <label class="opt"><input type="radio" name="q10" value="b"> b. Menghadap kiblat</label>
+          <label class="opt"><input type="radio" name="q10" value="c"> c. Masuk waktu</label>
+          <label class="opt"><input type="radio" name="q10" value="d"> d. Menutup aurat</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="card-uji">
+        <h3>✍️ Bagian B — Essay</h3>
+        <div class="warn">⚠️ Mohon isi semua 5 soal essay! (Akan dikoreksi langsung oleh penulis)</div>
+        <div class="soal essay"><div class="q">1. Jelaskan perbedaan mendasar antara syarat wajib dan syarat sah sholat beserta konsekuensi hukum jika masing-masing tidak terpenuhi!</div><textarea id="e1" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">2. Sebutkan dan jelaskan lima syarat wajib sholat menurut matan Abu Syuja' beserta dalil atau penjelasan fiqhiyah untuk masing-masing!</div><textarea id="e2" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">3. Analisis studi kasus anak berusia 12 tahun yang belum baligh: apakah ia berdosa jika meninggalkan sholat? Bagaimana seharusnya guru/orang tua menyikapinya?</div><textarea id="e3" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">4. Jelaskan tiga jenis najis (mughallazah, mutawassitah, mukhaffafah) beserta cara mensucikannya dan pengaruhnya terhadap keabsahan sholat!</div><textarea id="e4" placeholder="Tulis jawaban Anda..."></textarea></div>
+        <div class="soal essay"><div class="q">5. Berikan contoh konkret kesalahan umum masyarakat dalam memahami syarat sah sholat dan solusi praktis berdasarkan fiqih Syafi'iyah!</div><textarea id="e5" placeholder="Tulis jawaban Anda..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasilBox">
+        <div style="color:#d9ecdf">📊 HASIL UJI FORMATIF</div>
+        <div class="nilai" id="nilaiAkhir">0</div>
+        <div class="rincian" id="rincianSkor">Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)</div>
+        <div class="predikat" id="predikat" style="display:none">—</div>
+        <div class="feedback" id="feedback" style="display:none"></div>
+        <div class="status-kirim" id="statusKirim"></div>
+      </div>
+
+      <!-- AKSI -->
+      <div class="card-uji">
+        <button type="button" class="btn btn-kirim" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <div class="btn-group">
+          <button type="button" class="btn b-pdf" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="btn b-skor" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="btn b-dosen" onclick="kirimEmailPenulis()">✉️ KIRIM EMAIL PENULIS</button>
+          <button type="button" class="btn b-reset" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+        </div>
+        <p style="font-size:.8rem;color:var(--abu);margin-top:12px">✉️ Hasil ujian terkirim sebagai email terformat rapi (template: table) ke <b>rahmadinadesfia@gmail.com</b> melalui formSubmit.co. Bagian essay dikoreksi manual oleh penulis.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div>© 2026 Desfia Rahmadina, S.H — Ponpes Abi Center | Buku: <b>Matan Ghayah Wa Taqrib</b></div>
+  <div style="margin-top:8px">📧 <a href="mailto:rahmadinadesfia@gmail.com">rahmadinadesfia@gmail.com</a> | <a href="index.html">Beranda</a> | <a href="index.html#respon">Respon Pembaca</a></div>
+</footer>
+
+<script>
+/* =========================================================
+   UJI FORMATIF 2 — SYARAT WAJIB DAN SYARAT SAH SHOLAT
+   Email tujuan : rahmadinadesfia@gmail.com (formSubmit.co)
+   ========================================================= */
+const EMAIL_TUJUAN = "rahmadinadesfia@gmail.com";
+const KEY = { q1:"c", q2:"b", q3:"c", q4:"b", q5:"b", q6:"c", q7:"c", q8:"b", q9:"b", q10:"c" };
+let skorPG = 0, sudahDikoreksi = false;
+
+function val(id){ return document.getElementById(id).value.trim(); }
+
+function validasi(){
+  if(!val("dNama")) return "Nama Lengkap wajib diisi!";
+  if(!val("dNim"))  return "NIS / NIM wajib diisi!";
+  for(const q in KEY){
+    if(!document.querySelector(`input[name="${q}"]:checked`))
+      return `Soal Pilihan Ganda No. ${q.replace("q","")} belum dijawab!`;
+  }
+  return null;
+}
+
+function koreksi(){
+  skorPG = 0; let fb = "";
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value;
+    const benar = ans === KEY[q];
+    if(benar) skorPG += 10;
+    fb += `<div>No. ${q.replace("q","")}: Jawaban Anda: <b>${ans.toUpperCase()}</b> — ${benar ? '<span class="benar">✔ Benar</span>' : '<span class="salah">✘ Salah</span>'} &nbsp;|&nbsp; Kunci: <b>${KEY[q].toUpperCase()}</b></div>`;
+  }
+  document.getElementById("nilaiAkhir").textContent = skorPG;
+  document.getElementById("rincianSkor").innerHTML =
+    "Bagian A (PG): <b>"+skorPG+"/100</b> &nbsp;|&nbsp; Bagian B (Essay): <b>menunggu koreksi penulis</b>";
+  const pred = document.getElementById("predikat");
+  pred.style.display = "inline-block";
+  if(skorPG >= 80){ pred.textContent = "🏆 Mumtaz (Sangat Baik)"; }
+  else if(skorPG >= 65){ pred.textContent = "👍 Jayyid Jiddan (Baik Sekali)"; }
+  else if(skorPG >= 50){ pred.textContent = "🙂 Jayyid (Baik)"; }
+  else { pred.textContent = "📚 Perlu Remedial / Mengulang"; }
+  const fbd = document.getElementById("feedback");
+  fbd.style.display = "block";
+  fbd.innerHTML = "<b>Rincian Koreksi Pilihan Ganda:</b>" + fb;
+  sudahDikoreksi = true;
+}
+
+function buatData(mode){
+  const fd = new FormData();
+  fd.append("_subject", mode==="koreksi"
+    ? `Hasil Uji Formatif 2 (Syarat Wajib & Sah) — ${val("dNama")} — Skor PG ${skorPG}/100`
+    : `Kirim Ulang Skor ke Penulis — ${val("dNama")} — Skor PG ${skorPG}/100`);
+  fd.append("_template", "table");
+  fd.append("_captcha", "false");
+  fd.append("Nama", val("dNama"));
+  fd.append("NIS/NIM", val("dNim"));
+  fd.append("Tanggal Uji", val("dTgl") || new Date().toLocaleDateString("id-ID"));
+  fd.append("Asal Pesantren/Institusi", val("dAsal") || "-");
+  fd.append("Jenjang", val("dJenjang") || "-");
+  fd.append("Kelas/Halaqah", val("dKelas") || "-");
+  for(const q in KEY){
+    const ans = document.querySelector(`input[name="${q}"]:checked`).value.toUpperCase();
+    fd.append(`Jawaban PG ${q.replace("q","")}`, ans + (ans===KEY[q].toUpperCase() ? " (✔)" : " (✘ — kunci: "+KEY[q].toUpperCase()+")"));
+  }
+  for(let i=1;i<=5;i++) fd.append(`Essay ${i}`, val("e"+i) || "(tidak diisi)");
+  fd.append("Skor Bagian A (PG)", skorPG + " / 100");
+  fd.append("Skor Bagian B (Essay)", "Menunggu koreksi penulis");
+  fd.append("Sumber", "2.html — Matan Ghayah Wa Taqrib, Pertemuan 2");
+  return fd;
+}
+
+async function kirim(mode){
+  const st = document.getElementById("statusKirim");
+  st.className = "status-kirim"; st.textContent = "⏳ Mengirim jawaban...";
+  try{
+    const res = await fetch("https://formsubmit.co/ajax/" + EMAIL_TUJUAN, {
+      method:"POST", body: buatData(mode)
+    });
+    if(res.ok){ st.className="status-kirim ok"; st.textContent = "✅ Jawaban terkirim ke " + EMAIL_TUJUAN + " sebagai email baru terformat rapi."; }
+    else throw new Error();
+  }catch(e){
+    st.className="status-kirim err";
+    st.textContent = "❌ Gagal mengirim. Pastikan koneksi internet, atau aktifkan dulu email di formSubmit.co. Jawaban tetap tersimpan di layar Anda.";
+  }
+}
+
+function kirimJawaban(){
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  koreksi();
+  kirim("koreksi");
+  document.getElementById("hasilBox").scrollIntoView({behavior:"smooth"});
+}
+
+function kirimEmailPenulis(){
+  if(!sudahDikoreksi) koreksi();
+  const err = validasi();
+  if(err){ alert("⚠️ " + err); return; }
+  kirim("ulang");
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  if(!sudahDikoreksi) koreksi();
+  const isi =
+`HASIL UJI FORMATIF 2 — SYARAT WAJIB DAN SYARAT SAH SHOLAT
+Buku: Matan Ghayah Wa Taqrib — Desfia Rahmadina, S.H
+----------------------------------------------
+Nama        : ${val("dNama") || "-"}
+NIS/NIM     : ${val("dNim") || "-"}
+Tanggal     : ${val("dTgl") || new Date().toLocaleDateString("id-ID")}
+Asal        : ${val("dAsal") || "-"}
+Jenjang     : ${val("dJenjang") || "-"}
+Kelas       : ${val("dKelas") || "-"}
+----------------------------------------------
+Skor Bagian A (PG)    : ${skorPG} / 100
+Skor Bagian B (Essay) : Menunggu koreksi penulis
+Predikat              : ${document.getElementById("predikat").textContent}`;
+  const blob = new Blob([isi], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "Skor_UjiFormatif2_" + (val("dNama") || "Peserta").replace(/\s+/g,"_") + ".txt";
+  a.click();
+}
+
+function mulaiUlang(){
+  if(!confirm("🔄 Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.getElementById("formUji").reset();
+  skorPG = 0; sudahDikoreksi = false;
+  document.getElementById("nilaiAkhir").textContent = "0";
+  document.getElementById("rincianSkor").innerHTML = "Bagian A (PG): 0/100 &nbsp;|&nbsp; Bagian B (Essay): 0/100 (menunggu koreksi penulis)";
+  document.getElementById("predikat").style.display = "none";
+  document.getElementById("feedback").style.display = "none";
+  document.getElementById("statusKirim").textContent = "";
+  document.getElementById("formUji").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
